@@ -138,6 +138,7 @@ export type FigureLook = {
   hat?: 'turban' | 'doppi' | 'cap' | 'helmet-snow' | 'none'; hatColor?: string;
   hair?: string; beard?: 'long' | 'short' | 'none'; beardColor?: string; glasses?: boolean;
   long?: boolean; // knee-length robe
+  bandage?: boolean; // white bandage over the left side of the face
   height?: number;
 };
 export type Pose = {
@@ -239,6 +240,12 @@ export const Figure: React.FC<{look: FigureLook; pose?: Pose; position?: V3; rot
           )}
           {L.beard !== 'none' && (
             <mesh position={[0, -0.04, 0.035]} scale={[1, 0.7, 0.9]}><sphereGeometry args={[0.1, 20, 14, 0, Math.PI * 2, Math.PI * 0.45, Math.PI * 0.55]} /><meshStandardMaterial color={L.beardColor} roughness={0.95} side={THREE.DoubleSide} /></mesh>
+          )}
+          {L.bandage && (
+            <group>
+              <mesh position={[0.01, 0.06, 0.005]} rotation={[0.35, 0, 0.55]} scale={[1, 1, 1.02]}><torusGeometry args={[0.118, 0.016, 10, 32]} /><meshStandardMaterial color="#f4f1ea" roughness={0.95} /></mesh>
+              <mesh position={[0.07, -0.01, 0.075]} scale={[0.7, 1, 0.55]}><sphereGeometry args={[0.07, 16, 12]} /><meshStandardMaterial color="#f1ede4" roughness={0.95} /></mesh>
+            </group>
           )}
           {/* hair / hats */}
           {L.hat === 'none' || L.hat === 'cap' ? (

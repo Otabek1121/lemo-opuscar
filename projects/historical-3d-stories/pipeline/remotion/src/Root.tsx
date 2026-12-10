@@ -4,6 +4,7 @@ import {Short} from './Short';
 import {LANGS, STORIES} from './stories';
 import {ShortProps, Timeline} from './types';
 import {TemurFilm, TIMELINES as TEMUR} from './films/temur/Film';
+import {YamaguchiFilm, TIMELINES as YAMA} from './films/yamaguchi/Film';
 
 const calculateMetadata: CalculateMetadataFunction<ShortProps> = async ({props}) => {
   const res = await fetch(staticFile(`stories/${props.storyId}/timeline_${props.lang}.json`));
@@ -35,6 +36,10 @@ export const RemotionRoot: React.FC = () => (
     {LANGS.map((lang) => (
       <Composition key={'film-temur-' + lang} id={`Film-temur-${lang}`} component={TemurFilm} width={1080} height={1920} fps={30}
         durationInFrames={TEMUR[lang].durationInFrames} defaultProps={{lang}} />
+    ))}
+    {LANGS.map((lang) => (
+      <Composition key={'film-yamaguchi-' + lang} id={`Film-yamaguchi-${lang}`} component={YamaguchiFilm} width={1080} height={1920} fps={30}
+        durationInFrames={YAMA[lang].durationInFrames} defaultProps={{lang}} />
     ))}
   </>
 );
