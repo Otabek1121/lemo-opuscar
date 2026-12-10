@@ -3,7 +3,7 @@
  "lang": "uz",
  "title": "Ikki atom bombasidan omon qolgan odam",
  "fps": 30,
- "durationInFrames": 1682,
+ "durationInFrames": 1680,
  "music": null,
  "shots": [
   {
@@ -225,8 +225,8 @@
   {
    "index": 12,
    "start": 45.2,
-   "duration": 5.88,
-   "text": "2009-yilda Yaponiya uni ikkala bombardimondan omon qolgan yagona odam deb rasman tan oldi.",
+   "duration": 5.81,
+   "text": "2009-yilda u ikkala bombardimondan omon qolgan deb rasman tan olingan yagona odam bo'ldi.",
    "clip": null,
    "keyframe": null,
    "voice": null,
@@ -244,7 +244,7 @@
   },
   {
    "index": 13,
-   "start": 51.08,
+   "start": 51.01,
    "duration": 5.0,
    "text": "U 93 yoshgacha yashadi va umrining oxirigacha yadro quroliga qarshi gapirdi.",
    "clip": null,

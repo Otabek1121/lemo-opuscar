@@ -111,25 +111,29 @@ Yana markazdan uch kilometr
 narida. Va yana tirik qoldi.
 
 29
-00:00:45,300 --> 00:00:47,219
-2009-yilda Yaponiya uni ikkala
+00:00:45,300 --> 00:00:46,528
+2009-yilda u ikkala
 
 30
-00:00:47,219 --> 00:00:48,883
-bombardimondan omon qolgan
+00:00:46,528 --> 00:00:48,468
+bombardimondan omon qolgan deb
 
 31
-00:00:48,883 --> 00:00:50,930
-yagona odam deb rasman tan oldi.
+00:00:48,468 --> 00:00:50,407
+rasman tan olingan yagona odam
 
 32
-00:00:51,180 --> 00:00:52,785
-U 93 yoshgacha yashadi va
+00:00:50,407 --> 00:00:50,860
+bo'ldi.
 
 33
-00:00:52,785 --> 00:00:54,389
-umrining oxirigacha yadro
+00:00:51,110 --> 00:00:52,715
+U 93 yoshgacha yashadi va
 
 34
-00:00:54,389 --> 00:00:55,930
+00:00:52,715 --> 00:00:54,319
+umrining oxirigacha yadro
+
+35
+00:00:54,319 --> 00:00:55,860
 quroliga qarshi gapirdi.
