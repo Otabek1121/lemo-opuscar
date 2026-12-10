@@ -2,7 +2,7 @@
 
 > Engineer Tsutomu Yamaguchi survives Hiroshima, takes the train home to Nagasaki, and is explaining the bomb to his boss when the second one falls.
 
-Длительность по оценке: UZ ≈ 56.1 c, RU ≈ 50.5 c, EN ≈ 51.3 c
+Длительность по оценке: UZ ≈ 56.0 c, RU ≈ 51.1 c, EN ≈ 52.2 c
 
 ## 1. Проверенные факты
 
@@ -51,7 +51,7 @@
 9. U boshlig'iga bitta bomba butun shaharni yo'q qilganini aytdi. Boshlig'i uni telba deb atadi.
 10. Aynan shu payt o'sha oppoq chaqnash.
 11. Yana markazdan uch kilometr narida. Va yana tirik qoldi.
-12. 2009-yilda Yaponiya uni ikkala bombardimondan omon qolgan yagona odam deb rasman tan oldi.
+12. 2009-yilda u ikkala bombardimondan omon qolgan deb rasman tan olingan yagona odam bo'ldi.
 13. U 93 yoshgacha yashadi va umrining oxirigacha yadro quroliga qarshi gapirdi.
 
 ## 5. Русская озвучка
@@ -67,7 +67,7 @@
 9. Он рассказал начальнику, что одна бомба уничтожила целый город. Тот назвал его сумасшедшим.
 10. И в этот момент та же белая вспышка.
 11. Снова в трёх километрах от эпицентра. И снова выжил.
-12. В 2009 году Япония официально признала его единственным выжившим после обеих бомбардировок.
+12. В 2009 году он стал единственным, кого Япония официально признала выжившим после обеих бомбардировок.
 13. Он дожил до 93 лет и до конца выступал против ядерного оружия.
 
 ## 6. Английская озвучка
@@ -83,7 +83,7 @@
 9. He told his boss one bomb had destroyed a whole city. The boss called him crazy.
 10. At that moment, the same white flash.
 11. Again three kilometres from the centre. And again he survived.
-12. In 2009, Japan officially recognised him as the only survivor of both bombings.
+12. In 2009, he became the only person Japan officially recognised as a survivor of both bombings.
 13. He lived to 93, and until the end he spoke out against nuclear weapons.
 
 ## 7. Раскадровка
@@ -101,8 +101,8 @@
 | 9 | 32.9–39.0 | over-the-shoulder two-shot | slow arc between the two faces | Yamaguchi gestures with his good hand explaining, the boss shakes his head with a scornful smile, cigarette smoke curls |
 | 10 | 39.0–41.5 | wide | static, then shake as glass shatters | the harbor windows blaze pure white, silhouettes of both men frozen, blueprints blown into the air |
 | 11 | 41.5–45.2 | close-up | slow push-in through settling dust | in a dust-filled ruined office, Yamaguchi slowly raises his head from under a drafting table, alive |
-| 12 | 45.2–51.1 | insert | slow top-down push | an elderly man's hands hold an official certificate with red seals, the old round glasses lie beside it |
-| 13 | 51.1–56.1 | extreme wide | slow crane up and away | peaceful modern Nagasaki harbor at sunset, paper cranes float gently in the foreground |
+| 12 | 45.2–51.0 | insert | slow top-down push | an elderly man's hands hold an official certificate with red seals, the old round glasses lie beside it |
+| 13 | 51.0–56.0 | extreme wide | slow crane up and away | peaceful modern Nagasaki harbor at sunset, paper cranes float gently in the foreground |
 
 ### Персонажи (одинаковые во всех кадрах)
 
