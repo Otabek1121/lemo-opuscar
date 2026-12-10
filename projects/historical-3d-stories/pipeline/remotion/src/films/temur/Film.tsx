@@ -27,17 +27,23 @@ const Stamp: React.FC<{text: string}> = ({text}) => {
   );
 };
 
-/** Film grain + vignette + warm grade on top of the 3D frame. */
+/** Film grain + vignette on top of the 3D frame. Grain is one pre-made noise tile, shifted every frame. */
+let grainUrl: string | null = null;
+const grain = () => {
+  if (grainUrl) return grainUrl;
+  const c = document.createElement('canvas'); c.width = c.height = 256;
+  const ctx = c.getContext('2d')!; const img = ctx.createImageData(256, 256);
+  for (let i = 0; i < img.data.length; i += 4) { const v = Math.floor(random('gr' + i) * 255); img.data[i] = img.data[i + 1] = img.data[i + 2] = v; img.data[i + 3] = 255; }
+  ctx.putImageData(img, 0, 0); grainUrl = c.toDataURL(); return grainUrl;
+};
 const Finish: React.FC = () => {
   const f = useCurrentFrame();
-  const seed = Math.floor(random('g' + f) * 1000);
+  const x = Math.floor(random('gx' + f) * 256), y = Math.floor(random('gy' + f) * 256);
   return (
     <>
       <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, transparent 45%, rgba(0,0,0,0.55) 100%)'}} />
       <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0.35), transparent 18%, transparent 62%, rgba(0,0,0,0.6))'}} />
-      <AbsoluteFill style={{opacity: 0.09, mixBlendMode: 'overlay'}}>
-        <svg width="100%" height="100%"><filter id={`n${seed}`}><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed={seed} /></filter><rect width="100%" height="100%" filter={`url(#n${seed})`} /></svg>
-      </AbsoluteFill>
+      <AbsoluteFill style={{opacity: 0.07, mixBlendMode: 'overlay', backgroundImage: `url(${grain()})`, backgroundPosition: `${x}px ${y}px`}} />
     </>
   );
 };
@@ -55,7 +61,7 @@ export const TemurFilm: React.FC<{lang: string}> = ({lang}) => {
         return (
           <Sequence key={s.index} from={from} durationInFrames={frames}>
             <Local frames={frames} render={(f) => (
-              <ThreeCanvas width={width} height={height} shadows gl={{antialias: false, preserveDrawingBuffer: true, powerPreference: "high-performance"}} style={{filter: 'saturate(1.08) contrast(1.06)'}}>
+              <ThreeCanvas width={width} height={height} shadows>
                 <Shot f={f} d={frames} />
               </ThreeCanvas>
             )} />

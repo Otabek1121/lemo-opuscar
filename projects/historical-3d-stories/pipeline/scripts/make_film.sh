@@ -12,6 +12,7 @@ python3 pipeline/scripts/score.py "$ID" "$LANG_"
 python3 pipeline/scripts/build_story.py "$ID"
 NAME=$(echo "$ID" | sed 's/^[0-9]*-//; s/-.*//')   # 01-temur-tomb -> temur
 cd pipeline/remotion
-npx remotion render src/index.ts "Film-$NAME-$LANG_" "../../out/${ID}_${LANG_}.mp4" ${REMOTION_CHROME:+--browser-executable=$REMOTION_CHROME}
+# WebGL films must render with one tab: with concurrency > 1 frames come out tiled and lose captions.
+npx remotion render src/index.ts "Film-$NAME-$LANG_" "../../out/${ID}_${LANG_}.mp4" --concurrency=1 ${REMOTION_CHROME:+--browser-executable=$REMOTION_CHROME}
 cd ../..
 sh pipeline/scripts/post.sh "out/${ID}_${LANG_}.mp4"
