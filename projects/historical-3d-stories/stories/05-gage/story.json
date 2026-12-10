@@ -1,0 +1,272 @@
+{
+  "id": "05-gage",
+  "title": {
+    "ru": "Человек со стержнем в голове",
+    "en": "The Man With an Iron Rod Through His Head",
+    "uz": "Boshidan temir o'tgan odam"
+  },
+  "logline": "In 1848 a 6 kg iron rod blasts through railway foreman Phineas Gage's skull; he talks within minutes and becomes medicine's most famous brain case.",
+  "facts": [
+    "On 13 September 1848, near Cavendish, Vermont, Phineas Gage (born 1823, aged 25) was foreman of a blasting crew for the Rutland & Burlington Railroad.",
+    "While tamping gunpowder, a spark ignited it; the tamping iron, 1.1 m long, 3.2 cm thick and 6 kg, entered under his left cheekbone and exited through the top of his skull.",
+    "The iron landed about 25 m away.",
+    "He spoke within minutes; Dr Edward Williams recorded his greeting: 'Doctor, here is business enough for you.'",
+    "Dr John Harlow treated him; Harlow later wrote that friends said he was 'no longer Gage'.",
+    "From 1852 he drove stagecoaches on the Valparaiso to Santiago route in Chile; he died on 21 May 1860 in California of epileptic seizures.",
+    "His skull and the iron are at the Warren Anatomical Museum, Harvard Medical School. His case shaped the idea that the frontal lobes affect personality."
+  ],
+  "fact_framing": "Avoid the myth that he became a violent drunk drifter. The rod is a smooth tamping iron, not a crowbar. Stylized, no gore.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Phineas_Gage",
+    "https://news.harvard.edu/gazette/story/2015/10/lessons-of-the-brain-the-phineas-gage-story",
+    "https://www.mcgill.ca/oss/article/medical-history/hole-head"
+  ],
+  "youtube_evidence": [
+    "https://www.youtube.com/watch?v=F_-Xol6v3Ok",
+    "https://www.youtube.com/shorts/DaEGn-KXuGQ",
+    "https://www.youtube.com/shorts/9njFRX2u9rA",
+    "https://www.youtube.com/watch?v=EBBdxnXhbz8"
+  ],
+  "characters": {
+    "gage": "American railway foreman aged 25, lean and muscular, short dark brown wavy hair, clean-shaven handsome face, linen work shirt with rolled sleeves, suspenders, brown wool trousers, leather boots; after the accident: bandage wrapped around the head, left eye closed",
+    "doctor": "1848 country doctor, man in his late 20s, long sideburns, black frock coat, waistcoat, leather medical bag"
+  },
+  "locations": {
+    "rock_cut": "1848 railroad rock cut near Cavendish Vermont, grey granite walls, autumn trees in red and orange, workers with picks, wooden carts, morning mist",
+    "tavern_room": "1848 Vermont tavern room, wooden walls, oil lamp, simple bed, washbasin",
+    "chile": "dusty mountain road in 1850s Chile, Andes peaks, six-horse stagecoach"
+  },
+  "music": "folk fiddle and banjo plucks that stop dead at the blast, then tense heartbeat percussion, curious resolve",
+  "shots": [
+    {
+      "vo": {
+        "en": "An iron rod went straight through his head. And he started talking.",
+        "ru": "Железный стержень прошёл насквозь через его голову. А он заговорил.",
+        "uz": "Temir sterjen uning boshini teshib o'tdi. U esa gapira boshladi."
+      },
+      "location": "rock_cut",
+      "chars": [
+        "gage"
+      ],
+      "framing": "medium close-up",
+      "action": "Gage sits on an ox cart, bandaged head, calmly talking to stunned workers around him",
+      "camera": "slow push-in on his face",
+      "motion": "natural lip movement and gestures, workers lean in, dust drifts",
+      "sfx": [
+        "crowd gasp",
+        "ringing tinnitus",
+        "hit"
+      ]
+    },
+    {
+      "vo": {
+        "en": "Vermont, 1848. Phineas Gage, 25, foreman of a railway blasting crew.",
+        "ru": "Вермонт, 1848 год. Финеас Гейдж, 25 лет, бригадир подрывников на железной дороге.",
+        "uz": "Vermont, 1848-yil. Finias Geyj, 25 yosh, temir yo'l portlatuvchilar brigadiri."
+      },
+      "location": "rock_cut",
+      "chars": [
+        "gage"
+      ],
+      "framing": "wide to medium",
+      "action": "Gage strides along the rock cut giving orders, workers swing picks, autumn leaves fall",
+      "camera": "crane down from the treetops to Gage",
+      "motion": "confident walk, picks strike rock with chips flying",
+      "sfx": [
+        "picks on rock",
+        "folk fiddle",
+        "birds"
+      ]
+    },
+    {
+      "vo": {
+        "en": "His job: pack gunpowder into rock with an iron rod over a metre long.",
+        "ru": "Его работа — утрамбовывать порох в скале железным стержнем длиной больше метра.",
+        "uz": "Uning ishi — qoyadagi teshikka metrdan uzun temir sterjen bilan porox joylash."
+      },
+      "location": "rock_cut",
+      "chars": [
+        "gage"
+      ],
+      "framing": "insert close-up",
+      "action": "Gage's hands grip a smooth pointed iron rod and tamp it into a drilled hole in the granite, black powder grains visible",
+      "camera": "macro slide along the rod",
+      "motion": "rhythmic tamping, powder grains shift, metal glints",
+      "sfx": [
+        "metal tapping on stone",
+        "fiddle continues"
+      ]
+    },
+    {
+      "vo": {
+        "en": "September 13. A spark.",
+        "ru": "13 сентября. Искра.",
+        "uz": "13-sentabr. Uchqun."
+      },
+      "location": "rock_cut",
+      "chars": [
+        "gage"
+      ],
+      "framing": "extreme close-up",
+      "action": "the iron rod strikes stone inside the hole, a single bright spark jumps into the black powder",
+      "camera": "ultra slow motion macro",
+      "motion": "spark arcs, powder ignites with a glow",
+      "sfx": [
+        "music cuts dead",
+        "tiny metallic tink",
+        "fuse hiss"
+      ]
+    },
+    {
+      "vo": {
+        "en": "The 6-kilogram rod shoots up through his cheek and out the top of his skull.",
+        "ru": "Шестикилограммовый стержень пробивает щёку и вылетает через макушку.",
+        "uz": "Olti kilogrammlik sterjen yuzini teshib, boshining tepasidan otilib chiqadi."
+      },
+      "location": "rock_cut",
+      "chars": [
+        "gage"
+      ],
+      "framing": "medium, stylized x-ray inset",
+      "action": "an explosion of smoke; a stylized translucent x-ray skull shows the rod's path from below the left cheekbone up through the top, no gore",
+      "camera": "freeze-frame then orbit around the x-ray skull",
+      "motion": "smoke burst, time freezes, rod path glows blue",
+      "sfx": [
+        "blast",
+        "whoosh",
+        "x-ray hum"
+      ]
+    },
+    {
+      "vo": {
+        "en": "It lands 25 metres away.",
+        "ru": "Он падает в 25 метрах.",
+        "uz": "U 25 metr narida yerga tushadi."
+      },
+      "location": "rock_cut",
+      "chars": [],
+      "framing": "wide",
+      "action": "the iron rod spins through the air in an arc and clangs into the dirt, sticking out of the ground",
+      "camera": "follow the rod in flight",
+      "motion": "realistic spinning trajectory, dirt sprays on impact",
+      "sfx": [
+        "spinning whoosh",
+        "metallic clang",
+        "dirt thud"
+      ]
+    },
+    {
+      "vo": {
+        "en": "And Gage sits up. Within minutes he is talking.",
+        "ru": "А Гейдж садится. Через несколько минут он уже разговаривает.",
+        "uz": "Geyj esa o'rnidan turib o'tiradi. Bir necha daqiqadan so'ng gapira boshlaydi."
+      },
+      "location": "rock_cut",
+      "chars": [
+        "gage"
+      ],
+      "framing": "medium low angle",
+      "action": "through clearing smoke, Gage props himself up on his elbow, blinking, workers rush toward him",
+      "camera": "slow push through smoke",
+      "motion": "smoke clears, he sits up with effort, workers run",
+      "sfx": [
+        "coughing",
+        "running boots",
+        "heartbeat"
+      ]
+    },
+    {
+      "vo": {
+        "en": "He greets the doctor: 'Here is business enough for you.'",
+        "ru": "Он встречает врача словами: «Вот вам работы хватит».",
+        "uz": "U shifokorni shunday kutib oladi: «Mana sizga yetarlicha ish»."
+      },
+      "location": "tavern_room",
+      "chars": [
+        "gage",
+        "doctor"
+      ],
+      "framing": "two-shot",
+      "action": "Gage sits on a chair on the tavern porch with a bandaged head, wryly smiling at the astonished doctor arriving with his bag",
+      "camera": "slow dolly in",
+      "motion": "doctor stops mid-step, jaw drops, Gage gestures casually",
+      "sfx": [
+        "porch creak",
+        "light comic pluck"
+      ]
+    },
+    {
+      "vo": {
+        "en": "He survived. But his friends said: 'Gage is no longer Gage.'",
+        "ru": "Он выжил. Но друзья говорили: «Гейдж больше не Гейдж».",
+        "uz": "U tirik qoldi. Ammo do'stlari: «Geyj endi avvalgi Geyj emas», deyishdi."
+      },
+      "location": "tavern_room",
+      "chars": [
+        "gage"
+      ],
+      "framing": "close-up, mirror",
+      "action": "Gage looks at himself in a small mirror, one eye closed, his reflection subtly different and darker",
+      "camera": "slow push into the mirror",
+      "motion": "lamp flickers, reflection lags a moment behind him",
+      "sfx": [
+        "low drone",
+        "whispers"
+      ]
+    },
+    {
+      "vo": {
+        "en": "His case helped scientists understand that the front of the brain shapes personality.",
+        "ru": "Его случай помог учёным понять: лобные доли мозга влияют на характер.",
+        "uz": "Uning holati olimlarga miyaning peshona qismi xarakterga ta'sir qilishini tushunishga yordam berdi."
+      },
+      "location": "abstract dark space with a glowing translucent 3D brain",
+      "chars": [],
+      "framing": "medium",
+      "action": "a translucent 3D brain rotates, the frontal lobes light up in warm gold, neural sparks travel",
+      "camera": "slow orbit",
+      "motion": "neural pathways pulse, particles drift",
+      "sfx": [
+        "electrical shimmer",
+        "curious synth"
+      ]
+    },
+    {
+      "vo": {
+        "en": "Later he drove stagecoaches in Chile for years.",
+        "ru": "Позже он годами водил дилижансы в Чили.",
+        "uz": "Keyinchalik u yillar davomida Chilida dilijans haydadi."
+      },
+      "location": "chile",
+      "chars": [
+        "gage"
+      ],
+      "framing": "wide",
+      "action": "Gage, with a scarred forehead and one eye closed, drives a six-horse stagecoach along a mountain road with the Andes behind",
+      "camera": "tracking alongside the coach",
+      "motion": "horses gallop with realistic gait, dust trail, reins snap",
+      "sfx": [
+        "hooves",
+        "coach wheels",
+        "fiddle returns"
+      ]
+    },
+    {
+      "vo": {
+        "en": "Today his skull and that same rod are kept at Harvard.",
+        "ru": "Сегодня его череп и тот самый стержень хранятся в Гарварде.",
+        "uz": "Bugun uning bosh suyagi va o'sha sterjen Garvardda saqlanmoqda."
+      },
+      "location": "museum display case, dark room, spotlight",
+      "chars": [],
+      "framing": "medium",
+      "action": "a glass museum case holds an old skull with a hole on top next to a long iron rod, spotlight from above",
+      "camera": "slow push-in and slight rise",
+      "motion": "dust in spotlight, reflections slide on glass",
+      "sfx": [
+        "museum room tone",
+        "final chord"
+      ]
+    }
+  ]
+}

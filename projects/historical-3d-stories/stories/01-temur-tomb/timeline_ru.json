@@ -1,0 +1,289 @@
+{
+ "id": "01-temur-tomb",
+ "lang": "ru",
+ "title": "Проклятие гробницы Темура",
+ "fps": 30,
+ "durationInFrames": 1584,
+ "music": null,
+ "shots": [
+  {
+   "index": 1,
+   "start": 0.0,
+   "duration": 3.83,
+   "text": "В 1941 году советские учёные вскрыли гробницу Амира Темура.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "extreme close-up",
+    "camera": "slow push-in, slight handheld",
+    "action": "an iron crowbar slides into the seam of a massive dark-green jade tombstone, stone dust trickles, lamp light flickers on the polished jade"
+   },
+   "sfx": [
+    "stone grinding",
+    "crowbar scrape",
+    "low boom hit on cut"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 3.83,
+   "duration": 2.55,
+   "text": "Через два дня Германия напала на СССР.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide aerial",
+    "camera": "aerial drone glide forward, low over the column",
+    "action": "a line of 1941 German tanks and trucks rolls across a misty field at dawn, red sunrise, smoke columns on the horizon"
+   },
+   "sfx": [
+    "tank engines rumble",
+    "distant artillery",
+    "wind"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 6.38,
+   "duration": 1.89,
+   "text": "Совпадение? Вернёмся назад.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide establishing, low angle",
+    "camera": "time-rewind whip then slow crane up",
+    "action": "the turquoise ribbed dome of Gur-e-Amir glows at golden hour, swifts circle the dome"
+   },
+   "sfx": [
+    "tape-rewind whoosh",
+    "swifts chirping",
+    "soft wind"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 8.27,
+   "duration": 5.34,
+   "text": "Июнь 1941-го, Самарканд. Москва присылает экспедицию антрополога Михаила Герасимова.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium wide",
+    "camera": "dolly left following Gerasimov, ends on his face",
+    "action": "Gerasimov steps out of a 1940s truck in the mausoleum courtyard, workers unload wooden crates and lamps, he looks up at the dome"
+   },
+   "sfx": [
+    "truck door slam",
+    "footsteps on gravel",
+    "crates thud"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 13.61,
+   "duration": 3.52,
+   "text": "Местные старцы предупреждают: не тревожьте его могилу.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close-up",
+    "camera": "slow push-in to eyes",
+    "action": "the elder leans forward on the tapchan, eyes fixed on camera, gently raises a hand in warning"
+   },
+   "sfx": [
+    "teahouse murmur",
+    "tea pouring",
+    "low drone swell"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 17.13,
+   "duration": 5.22,
+   "text": "Показывают старую книгу: кто вскроет могилу, выпустит завоевателя страшнее Темура.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "insert, top-down",
+    "camera": "top-down slow rotate",
+    "action": "wrinkled hands open a worn leather-bound manuscript with Persian calligraphy, the page edge glows in a shaft of sunlight"
+   },
+   "sfx": [
+    "paper page turn",
+    "whispered wind",
+    "heartbeat thump"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 22.35,
+   "duration": 3.28,
+   "text": "Учёные называют это легендой. Работа продолжается.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "slow orbit around Gerasimov",
+    "action": "Gerasimov smiles politely, adjusts his glasses and turns toward the mausoleum entrance, workers carry lamps inside"
+   },
+   "sfx": [
+    "footsteps",
+    "cables dragging",
+    "generator hum starts"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 25.63,
+   "duration": 3.46,
+   "text": "Под куполом поднимают тяжёлую плиту и открывают гроб.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "low angle wide",
+    "camera": "low angle slow crane up",
+    "action": "four workers strain with ropes and wooden levers to lift a stone slab, Gerasimov watches with a lamp, dust swirls in lamp beams"
+   },
+   "sfx": [
+    "stone scraping",
+    "rope creak",
+    "men grunting",
+    "deep sub boom"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 29.09,
+   "duration": 4.43,
+   "text": "Скелет подтверждает летописи: высокий мужчина, хромой на правую ногу.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close-up",
+    "camera": "rack focus from magnifier to his eyes",
+    "action": "Gerasimov kneels, examines an old bone with a magnifying glass under lamp light, respectful and focused, no gore"
+   },
+   "sfx": [
+    "lamp buzz",
+    "pencil on notebook",
+    "quiet tension drone"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 33.52,
+   "duration": 2.25,
+   "text": "А 22 июня радио объявляет: война.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium wide",
+    "camera": "slow push-in on the loudspeaker",
+    "action": "a crowd of workers and scientists frozen in silence around a loudspeaker on a pole in the courtyard, faces in shock"
+   },
+   "sfx": [
+    "crackling radio static",
+    "silence",
+    "cup shatters"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 35.77,
+   "duration": 4.31,
+   "text": "В 1942 году Темура вернули в усыпальницу по всем исламским обычаям.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide symmetrical",
+    "camera": "slow overhead descent",
+    "action": "a solemn reburial: men in chapans lower a cloth-wrapped coffin into the crypt, the elder recites a prayer with palms raised"
+   },
+   "sfx": [
+    "soft prayer murmur",
+    "candle flicker",
+    "reverb room tone"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 40.08,
+   "duration": 3.83,
+   "text": "Вскоре Красная армия переломила ход битвы под Сталинградом.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "tracking shot alongside soldiers",
+    "action": "snow falls over ruined factory buildings, Soviet soldiers in white camouflage advance past a burned tank, flare light in the sky"
+   },
+   "sfx": [
+    "wind and snow",
+    "distant battle",
+    "orchestral hit"
+   ]
+  },
+  {
+   "index": 13,
+   "start": 43.91,
+   "duration": 3.22,
+   "text": "Правда? Внутри не было проклятия, только молитва.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "macro",
+    "camera": "macro slider move across the inscription",
+    "action": "lamp light sweeps across elegant Arabic calligraphy carved in dark stone, gold leaf glints"
+   },
+   "sfx": [
+    "music drops to single note",
+    "soft chime"
+   ]
+  },
+  {
+   "index": 14,
+   "start": 47.13,
+   "duration": 5.16,
+   "text": "Германия готовила нападение месяцами. Но Самарканд до сих пор помнит эту легенду.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "extreme wide",
+    "camera": "slow pull-back and rise",
+    "action": "Gur-e-Amir at night under a sky full of stars, the dome lit softly, modern Samarkand lights in the distance"
+   },
+   "sfx": [
+    "night crickets",
+    "warm music resolve"
+   ]
+  }
+ ]
+}

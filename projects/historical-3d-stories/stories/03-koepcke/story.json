@@ -1,0 +1,291 @@
+{
+  "id": "03-koepcke",
+  "title": {
+    "ru": "Девушка, упавшая с неба",
+    "en": "The Girl Who Fell From the Sky",
+    "uz": "Osmondan qulagan qiz"
+  },
+  "logline": "Lightning tears apart LANSA Flight 508 over the Amazon; 17-year-old Juliane Koepcke falls 3 km strapped to her seat and walks out of the jungle 11 days later.",
+  "facts": [
+    "LANSA Flight 508 crashed on 24 December 1971 after a lightning strike over the Peruvian Amazon; 92 people were aboard (86 passengers, 6 crew).",
+    "Juliane Koepcke, 17, fell about 3,000 m (10,000 ft) still strapped to her seat row; she was the only survivor (a few others survived the fall but died awaiting rescue).",
+    "Her injuries: broken collarbone, deep cut on the arm, eye injury, torn knee ligament, concussion. Her mother, zoologist Maria Koepcke, died in the crash.",
+    "Her father, a biologist, had taught her that following water downstream leads to people.",
+    "She walked for days along a creek and river; botfly larvae infested her arm wound.",
+    "On the ninth day she found a loggers' camp; the loggers poured gasoline on the wound to drive out the larvae; she was rescued after 11 days in total.",
+    "She later became a biologist (PhD), studied bats in Peru and became director of the Panguana research station in the same rainforest."
+  ],
+  "fact_framing": "Keep the mother's death respectful; do not show bodies. Gasoline scene shown from the side, no gore.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Juliane_Koepcke",
+    "https://en.wikipedia.org/wiki/LANSA_Flight_508"
+  ],
+  "youtube_evidence": [
+    "https://www.youtube.com/shorts/ykPoH6IO7mc",
+    "https://www.youtube.com/watch?v=k221Ddnx0Cg",
+    "https://www.youtube.com/shorts/qyx1dobRrNY",
+    "https://www.youtube.com/shorts/EA7yUZuJ41Y"
+  ],
+  "characters": {
+    "juliane": "German-Peruvian girl aged 17, slim, shoulder-length light brown hair, light freckles, sleeveless white mini dress with a short-sleeve pattern (1971 fashion), one white sandal, determined eyes; after the crash: dirt, scratches, torn dress, swollen left eye",
+    "mother": "German zoologist in her late 40s, short dark blonde hair, kind face, light 1971 blouse, sitting by the plane window",
+    "logger": "Peruvian logger, man in his 30s, weathered tan skin, straw hat, sleeveless shirt, rubber boots, machete on belt"
+  },
+  "locations": {
+    "cabin": "1971 Lockheed Electra turboprop cabin, mustard-colored seats, small oval windows, Christmas presents on laps",
+    "storm": "towering cumulonimbus storm over the Amazon rainforest, lightning inside clouds, night-like darkness at midday",
+    "jungle": "dense Peruvian Amazon rainforest, giant trees, hanging lianas, ferns, shafts of green-gold light, humid haze",
+    "creek": "shallow jungle creek with clear brown water over stones, roots and fallen logs"
+  },
+  "music": "rhythmic low percussion and airy synth pads, storm crescendo, then sparse jungle ambience and rising hope",
+  "shots": [
+    {
+      "vo": {
+        "en": "She fell three kilometres from the sky, and survived.",
+        "ru": "Она упала с высоты трёх километров и выжила.",
+        "uz": "U uch kilometr balandlikdan qulab tushdi va tirik qoldi."
+      },
+      "location": "storm",
+      "chars": [
+        "juliane"
+      ],
+      "framing": "wide aerial",
+      "action": "a girl strapped into a row of airplane seats spins down through grey storm clouds toward the endless green canopy",
+      "camera": "camera falls with her, rotating",
+      "motion": "seat row tumbles realistically, hair and dress whip in wind, clouds rush past",
+      "sfx": [
+        "roaring wind",
+        "heartbeat",
+        "thunder crack"
+      ]
+    },
+    {
+      "vo": {
+        "en": "December 24, 1971. Juliane Koepcke, 17, flies home with her mother for Christmas.",
+        "ru": "24 декабря 1971 года. 17-летняя Юлиана Кёпке летит с мамой домой на Рождество.",
+        "uz": "1971-yil 24-dekabr. 17 yoshli Yuliana Kyopke onasi bilan Rojdestvoga uyga uchmoqda."
+      },
+      "location": "cabin",
+      "chars": [
+        "juliane",
+        "mother"
+      ],
+      "framing": "medium two-shot",
+      "action": "Juliane by the window and her mother beside her smile, a wrapped Christmas gift on Juliane's lap",
+      "camera": "slow push-in down the aisle",
+      "motion": "gentle cabin vibration, mother adjusts the gift ribbon, light flickers through windows",
+      "sfx": [
+        "turboprop drone",
+        "cabin chatter",
+        "seatbelt sign ding"
+      ]
+    },
+    {
+      "vo": {
+        "en": "Over the Amazon, the plane flies into a storm.",
+        "ru": "Над Амазонкой самолёт попадает в грозу.",
+        "uz": "Amazonka ustida samolyot momaqaldiroqqa duch keladi."
+      },
+      "location": "storm",
+      "chars": [],
+      "framing": "wide",
+      "action": "a four-engine turboprop airliner flies into a wall of black storm clouds lit from within by lightning",
+      "camera": "chase cam behind the plane",
+      "motion": "turbulence shakes the plane, rain streaks, propellers blur",
+      "sfx": [
+        "thunder",
+        "engine strain",
+        "rain on metal"
+      ]
+    },
+    {
+      "vo": {
+        "en": "Lightning strikes. The plane breaks apart.",
+        "ru": "Удар молнии. Самолёт разваливается в воздухе.",
+        "uz": "Chaqmoq uradi. Samolyot havoda parchalanadi."
+      },
+      "location": "storm",
+      "chars": [],
+      "framing": "wide",
+      "action": "a bolt of lightning hits the wing, fire flashes, the wing tears away, fuselage pieces separate in the storm",
+      "camera": "slow-motion orbit",
+      "motion": "realistic structural break-up, debris and sparks scatter, no people visible",
+      "sfx": [
+        "lightning crack",
+        "metal tearing",
+        "explosion muffled"
+      ]
+    },
+    {
+      "vo": {
+        "en": "Juliane falls, still strapped to her seat.",
+        "ru": "Юлиана падает, всё ещё пристёгнутая к креслу.",
+        "uz": "Yuliana o'rindiqqa bog'langan holda qulaydi."
+      },
+      "location": "storm",
+      "chars": [
+        "juliane"
+      ],
+      "framing": "close-up",
+      "action": "Juliane's face in free fall, eyes closed, seat belt across her lap, rain droplets streaming upward",
+      "camera": "locked to her face while background spins",
+      "motion": "hair whips, cheeks ripple from wind, raindrops fly upward",
+      "sfx": [
+        "wind roar fades to muffled",
+        "single heartbeat"
+      ]
+    },
+    {
+      "vo": {
+        "en": "She wakes up in the jungle. Broken collarbone. Alone. Her mother is gone.",
+        "ru": "Она приходит в себя в джунглях. Сломана ключица. Одна. Мамы рядом нет.",
+        "uz": "U changalzorda o'ziga keladi. O'mrov suyagi singan. Yolg'iz. Onasi yo'q."
+      },
+      "location": "jungle",
+      "chars": [
+        "juliane"
+      ],
+      "framing": "top-down to close-up",
+      "action": "Juliane lies on the jungle floor beside her seat row, opens her swollen eyes, rain drips from leaves",
+      "camera": "top-down descent ending on her eyes",
+      "motion": "raindrops fall from leaves onto her face, she slowly turns her head searching",
+      "sfx": [
+        "dripping rain",
+        "insects",
+        "distant birds"
+      ]
+    },
+    {
+      "vo": {
+        "en": "Her father, a biologist, once taught her: find water and follow it downstream.",
+        "ru": "Отец-биолог когда-то учил её: найди воду и иди вниз по течению.",
+        "uz": "Biolog otasi bir paytlar unga o'rgatgan edi: suv top va oqim bo'ylab yur."
+      },
+      "location": "creek",
+      "chars": [
+        "juliane"
+      ],
+      "framing": "medium",
+      "action": "Juliane kneels at a small creek, cups water in her hand, a warm memory overlay of a father pointing at a river",
+      "camera": "slow arc around her",
+      "motion": "water ripples realistically, sunlight flickers through leaves",
+      "sfx": [
+        "babbling creek",
+        "soft echo of a male voice humming"
+      ]
+    },
+    {
+      "vo": {
+        "en": "She walks along the stream. Day after day.",
+        "ru": "Она идёт вдоль ручья. День за днём.",
+        "uz": "U soy bo'ylab yuradi. Kun ketidan kun."
+      },
+      "location": "creek",
+      "chars": [
+        "juliane"
+      ],
+      "framing": "wide",
+      "action": "Juliane wades knee-deep down a jungle creek, one sandal, time-lapse light changes from day to night to day",
+      "camera": "long tracking shot from the side",
+      "motion": "water splashes with each step, light cycles, mist rises at dawn",
+      "sfx": [
+        "water steps",
+        "jungle day to night ambience"
+      ]
+    },
+    {
+      "vo": {
+        "en": "Insects lay eggs in her wound. She has almost no food.",
+        "ru": "Насекомые откладывают личинок в рану. Еды почти нет.",
+        "uz": "Hasharotlar yarasiga tuxum qo'yadi. Ovqat deyarli yo'q."
+      },
+      "location": "jungle",
+      "chars": [
+        "juliane"
+      ],
+      "framing": "close-up",
+      "action": "exhausted Juliane sits on a root holding her bandaged arm, flies buzz around, she looks at a small bag of sweets, nearly empty",
+      "camera": "slow handheld push",
+      "motion": "flies circle, she winces, shallow breathing",
+      "sfx": [
+        "flies buzzing close",
+        "stomach growl",
+        "tense drone"
+      ]
+    },
+    {
+      "vo": {
+        "en": "On the ninth day: a boat, and a hut.",
+        "ru": "На девятый день лодка и хижина.",
+        "uz": "To'qqizinchi kuni qayiq va kulba."
+      },
+      "location": "riverbank with a small palm-thatched hut and a wooden boat with an outboard motor",
+      "chars": [
+        "juliane"
+      ],
+      "framing": "wide reveal",
+      "action": "Juliane parts large leaves and sees a hut and a boat on the riverbank, sunlight breaks through",
+      "camera": "over-the-shoulder push through leaves",
+      "motion": "leaves part, light flares, river flows",
+      "sfx": [
+        "leaves rustle",
+        "hopeful swell"
+      ]
+    },
+    {
+      "vo": {
+        "en": "Loggers find her and pour gasoline on the wound to drive out the larvae.",
+        "ru": "Лесорубы находят её и заливают рану бензином, чтобы выгнать личинок.",
+        "uz": "O'tinchilar uni topib, qurtlarni haydash uchun yarasiga benzin quyishadi."
+      },
+      "location": "riverbank with a small palm-thatched hut and a wooden boat with an outboard motor",
+      "chars": [
+        "juliane",
+        "logger"
+      ],
+      "framing": "medium",
+      "action": "a logger kneels beside Juliane and carefully pours from a metal fuel can onto her arm, she clenches her teeth, shown from the side, no gore",
+      "camera": "slow lateral move",
+      "motion": "liquid pours, she grips the bench, the logger steadies her shoulder",
+      "sfx": [
+        "liquid pour",
+        "sharp breath",
+        "river"
+      ]
+    },
+    {
+      "vo": {
+        "en": "After eleven days she was rescued. Of 92 people on board, only she survived.",
+        "ru": "Через 11 дней её спасли. Из 92 человек на борту выжила только она.",
+        "uz": "11 kundan so'ng u qutqarildi. Bortdagi 92 kishidan faqat u tirik qoldi."
+      },
+      "location": "Amazon river from above",
+      "chars": [],
+      "framing": "extreme wide aerial",
+      "action": "a small wooden boat carries her down a wide winding brown river through the endless rainforest",
+      "camera": "drone rising high above",
+      "motion": "boat wake spreads, clouds drift, birds fly below camera",
+      "sfx": [
+        "outboard motor",
+        "music lifts"
+      ]
+    },
+    {
+      "vo": {
+        "en": "Years later she returned to the same jungle, as a scientist, to protect it.",
+        "ru": "Спустя годы она вернулась в те же джунгли учёным, чтобы их защищать.",
+        "uz": "Yillar o'tib u o'sha changalzorga olim sifatida, uni himoya qilish uchun qaytdi."
+      },
+      "location": "jungle",
+      "chars": [],
+      "framing": "medium wide",
+      "action": "an adult woman scientist with binoculars and a notebook stands in a sunlit clearing under giant trees, seen from behind",
+      "camera": "slow crane up revealing the canopy",
+      "motion": "sun rays move, butterflies, leaves sway",
+      "sfx": [
+        "birdsong",
+        "warm resolve"
+      ]
+    }
+  ]
+}
