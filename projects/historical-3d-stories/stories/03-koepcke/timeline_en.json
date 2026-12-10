@@ -1,0 +1,264 @@
+{
+ "id": "03-koepcke",
+ "lang": "en",
+ "title": "The Girl Who Fell From the Sky",
+ "fps": 30,
+ "durationInFrames": 1513,
+ "music": null,
+ "shots": [
+  {
+   "index": 1,
+   "start": 0.0,
+   "duration": 3.46,
+   "text": "She fell three kilometres from the sky, and survived.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide aerial",
+    "camera": "camera falls with her, rotating",
+    "action": "a girl strapped into a row of airplane seats spins down through grey storm clouds toward the endless green canopy"
+   },
+   "sfx": [
+    "roaring wind",
+    "heartbeat",
+    "thunder crack"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 3.46,
+   "duration": 5.16,
+   "text": "December 24, 1971. Juliane Koepcke, 17, flies home with her mother for Christmas.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium two-shot",
+    "camera": "slow push-in down the aisle",
+    "action": "Juliane by the window and her mother beside her smile, a wrapped Christmas gift on Juliane's lap"
+   },
+   "sfx": [
+    "turboprop drone",
+    "cabin chatter",
+    "seatbelt sign ding"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 8.62,
+   "duration": 3.04,
+   "text": "Over the Amazon, the plane flies into a storm.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "chase cam behind the plane",
+    "action": "a four-engine turboprop airliner flies into a wall of black storm clouds lit from within by lightning"
+   },
+   "sfx": [
+    "thunder",
+    "engine strain",
+    "rain on metal"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 11.66,
+   "duration": 2.8,
+   "text": "Lightning strikes. The plane breaks apart.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "slow-motion orbit",
+    "action": "a bolt of lightning hits the wing, fire flashes, the wing tears away, fuselage pieces separate in the storm"
+   },
+   "sfx": [
+    "lightning crack",
+    "metal tearing",
+    "explosion muffled"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 14.46,
+   "duration": 2.8,
+   "text": "Juliane falls, still strapped to her seat.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close-up",
+    "camera": "locked to her face while background spins",
+    "action": "Juliane's face in free fall, eyes closed, seat belt across her lap, rain droplets streaming upward"
+   },
+   "sfx": [
+    "wind roar fades to muffled",
+    "single heartbeat"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 17.26,
+   "duration": 4.67,
+   "text": "She wakes up in the jungle. Broken collarbone. Alone. Her mother is gone.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "top-down to close-up",
+    "camera": "top-down descent ending on her eyes",
+    "action": "Juliane lies on the jungle floor beside her seat row, opens her swollen eyes, rain drips from leaves"
+   },
+   "sfx": [
+    "dripping rain",
+    "insects",
+    "distant birds"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 21.93,
+   "duration": 4.98,
+   "text": "Her father, a biologist, once taught her: find water and follow it downstream.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "slow arc around her",
+    "action": "Juliane kneels at a small creek, cups water in her hand, a warm memory overlay of a father pointing at a river"
+   },
+   "sfx": [
+    "babbling creek",
+    "soft echo of a male voice humming"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 26.91,
+   "duration": 2.8,
+   "text": "She walks along the stream. Day after day.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "long tracking shot from the side",
+    "action": "Juliane wades knee-deep down a jungle creek, one sandal, time-lapse light changes from day to night to day"
+   },
+   "sfx": [
+    "water steps",
+    "jungle day to night ambience"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 29.71,
+   "duration": 3.52,
+   "text": "Insects lay eggs in her wound. She has almost no food.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close-up",
+    "camera": "slow handheld push",
+    "action": "exhausted Juliane sits on a root holding her bandaged arm, flies buzz around, she looks at a small bag of sweets, nearly empty"
+   },
+   "sfx": [
+    "flies buzzing close",
+    "stomach growl",
+    "tense drone"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 33.23,
+   "duration": 2.43,
+   "text": "On the ninth day: a boat, and a hut.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide reveal",
+    "camera": "over-the-shoulder push through leaves",
+    "action": "Juliane parts large leaves and sees a hut and a boat on the riverbank, sunlight breaks through"
+   },
+   "sfx": [
+    "leaves rustle",
+    "hopeful swell"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 35.66,
+   "duration": 4.61,
+   "text": "Loggers find her and pour gasoline on the wound to drive out the larvae.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "slow lateral move",
+    "action": "a logger kneels beside Juliane and carefully pours from a metal fuel can onto her arm, she clenches her teeth, shown from the side, no gore"
+   },
+   "sfx": [
+    "liquid pour",
+    "sharp breath",
+    "river"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 40.27,
+   "duration": 4.86,
+   "text": "After eleven days she was rescued. Of 92 people on board, only she survived.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "extreme wide aerial",
+    "camera": "drone rising high above",
+    "action": "a small wooden boat carries her down a wide winding brown river through the endless rainforest"
+   },
+   "sfx": [
+    "outboard motor",
+    "music lifts"
+   ]
+  },
+  {
+   "index": 13,
+   "start": 45.13,
+   "duration": 4.8,
+   "text": "Years later she returned to the same jungle, as a scientist, to protect it.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium wide",
+    "camera": "slow crane up revealing the canopy",
+    "action": "an adult woman scientist with binoculars and a notebook stands in a sunlit clearing under giant trees, seen from behind"
+   },
+   "sfx": [
+    "birdsong",
+    "warm resolve"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,249 @@
+{
+ "id": "04-jessop",
+ "lang": "en",
+ "title": "Miss Unsinkable",
+ "fps": 30,
+ "durationInFrames": 1457,
+ "music": null,
+ "shots": [
+  {
+   "index": 1,
+   "start": 0.0,
+   "duration": 3.83,
+   "text": "She survived the Titanic. And it wasn't her only shipwreck.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close-up",
+    "camera": "slow push-in on her eyes, the ship reflected in them",
+    "action": "Violet in a lifeboat at night, wrapped in a blanket, looks back as the lights of a giant liner tilt in the distance"
+   },
+   "sfx": [
+    "icy water lapping",
+    "distant ship groan",
+    "sub hit"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 3.83,
+   "duration": 3.89,
+   "text": "Violet Jessop, a ship's stewardess. 1911: the liner Olympic.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide to medium",
+    "camera": "steadicam following her",
+    "action": "Violet carries folded linen along an elegant first-class corridor with wood paneling, porthole light"
+   },
+   "sfx": [
+    "ship engine hum",
+    "footsteps on carpet",
+    "ship horn"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 7.72,
+   "duration": 4.25,
+   "text": "Leaving port, it collides with the warship HMS Hawke. No one dies.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide aerial",
+    "camera": "aerial slow-motion",
+    "action": "a grey warship's bow rams into the side of the huge liner near the stern, steel buckles"
+   },
+   "sfx": [
+    "steel crunch",
+    "horns",
+    "water splash"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 11.97,
+   "duration": 3.83,
+   "text": "April 1912. Her new ship is Olympic's twin sister: Titanic.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "low angle wide",
+    "camera": "crane up from Violet to the funnels",
+    "action": "tiny Violet with a suitcase stands on the dock looking up at the colossal black hull and four funnels"
+   },
+   "sfx": [
+    "crowd cheering",
+    "gulls",
+    "deep ship horn"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 15.8,
+   "duration": 2.86,
+   "text": "Night. An iceberg. The ship begins to sink.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "low near-water tracking shot",
+    "action": "the lit ocean liner scrapes along a towering iceberg, ice chunks fall onto the deck"
+   },
+   "sfx": [
+    "grinding ice",
+    "creaking steel",
+    "silence"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 18.66,
+   "duration": 3.77,
+   "text": "Violet is put in lifeboat 16. An officer hands her a baby.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "lowering with the lifeboat",
+    "action": "the officer passes a baby wrapped in a blanket down to Violet in a lowering lifeboat, deck lamps behind"
+   },
+   "sfx": [
+    "davit ropes creaking",
+    "baby fussing",
+    "distant band music"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 22.43,
+   "duration": 4.73,
+   "text": "On the rescue ship, a woman snatches the baby and runs off without a word.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "whip pan following the woman",
+    "action": "a woman in a shawl grabs the baby from Violet's arms and hurries away into the crowd, Violet stares in surprise"
+   },
+   "sfx": [
+    "wind on deck",
+    "footsteps hurrying",
+    "low murmur"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 27.16,
+   "duration": 5.58,
+   "text": "1916. The World War. Violet is a nurse on the hospital ship Britannic, the third sister.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide to medium",
+    "camera": "aerial descent onto the deck",
+    "action": "the white hospital ship with red crosses sails a turquoise sea; on deck Violet in nurse uniform shields her eyes from the sun"
+   },
+   "sfx": [
+    "sea breeze",
+    "ship engines",
+    "gulls"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 32.74,
+   "duration": 2.92,
+   "text": "A German mine. The ship sinks in 55 minutes.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "static wide then slow push",
+    "action": "a water column erupts against the white hull, the ship lists, lifeboats are lowered"
+   },
+   "sfx": [
+    "underwater explosion",
+    "alarm bells",
+    "rushing water"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 35.66,
+   "duration": 3.89,
+   "text": "Her lifeboat is dragged toward the still-turning propellers.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "low angle near water",
+    "camera": "low water-level shot, propellers looming",
+    "action": "giant bronze propellers churn the water out of the rising stern, a lifeboat with Violet is pulled closer"
+   },
+   "sfx": [
+    "propeller thrash",
+    "screams muffled",
+    "rising strings"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 39.55,
+   "duration": 3.77,
+   "text": "She jumps into the sea. Hits her head. And survives again.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "underwater medium",
+    "camera": "underwater tracking upward",
+    "action": "Violet plunges into the water, bubbles burst around her, she swims up toward sunlight"
+   },
+   "sfx": [
+    "underwater plunge",
+    "muffled heartbeat",
+    "gasp on surfacing"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 43.32,
+   "duration": 4.73,
+   "text": "Three sister ships. Three disasters. And she went back to sea for decades.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium wide",
+    "camera": "slow orbit and pull-back",
+    "action": "Violet, older and smiling, stands at the rail of a liner at sunset, three ghostly silhouettes of the sister ships fade on the horizon"
+   },
+   "sfx": [
+    "ocean wind",
+    "proud brass resolve"
+   ]
+  }
+ ]
+}

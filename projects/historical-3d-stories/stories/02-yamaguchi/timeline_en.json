@@ -1,0 +1,265 @@
+{
+ "id": "02-yamaguchi",
+ "lang": "en",
+ "title": "The Man Who Survived Two Atomic Bombs",
+ "fps": 30,
+ "durationInFrames": 1554,
+ "music": null,
+ "shots": [
+  {
+   "index": 1,
+   "start": 0.0,
+   "duration": 2.73,
+   "text": "This man survived the atomic bomb. Twice.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close-up",
+    "camera": "slow push-in, then light blooms to white",
+    "action": "Yamaguchi with bandaged face looks out of a window, a blinding white light floods in and reflects in his glasses"
+   },
+   "sfx": [
+    "high ringing tone",
+    "deep sub drop"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 2.73,
+   "duration": 4.73,
+   "text": "Tsutomu Yamaguchi, 29, an engineer at Mitsubishi. He designed oil tankers.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "slow lateral dolly",
+    "action": "Yamaguchi, unbandaged, draws a tanker hull with a pencil and ruler at a drafting table, ships visible in the harbor behind"
+   },
+   "sfx": [
+    "pencil scratching",
+    "ceiling fan",
+    "harbor horn far away"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 7.46,
+   "duration": 4.43,
+   "text": "Summer 1945: a business trip to Hiroshima. August 6 was his last day.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "tracking shot beside him",
+    "action": "Yamaguchi walks along a sunny Hiroshima street with his work bag, a tram passes, children run by"
+   },
+   "sfx": [
+    "cicadas",
+    "tram bell",
+    "footsteps"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 11.89,
+   "duration": 3.58,
+   "text": "8:15 a.m. A plane above. A flash brighter than the sun.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "low angle",
+    "camera": "tilt up from his face to the sky",
+    "action": "Yamaguchi shades his eyes and looks up at a tiny silver bomber high in the blue sky, then the sky turns pure white"
+   },
+   "sfx": [
+    "distant propeller drone",
+    "silence",
+    "white noise flash"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 15.47,
+   "duration": 4.13,
+   "text": "He was three kilometres away. The blast threw him to the ground.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "static wide then violent shake",
+    "action": "a towering shockwave of dust rolls down the street, roof tiles fly, Yamaguchi is knocked flat, a mushroom cloud rises far behind"
+   },
+   "sfx": [
+    "massive blast rumble",
+    "wind roar",
+    "debris"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 19.6,
+   "duration": 4.01,
+   "text": "Burned, deafened, half-blind, he spent the night in a shelter.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close-up",
+    "camera": "very slow push-in",
+    "action": "Yamaguchi sits against an earthen wall, left side of face bandaged, eyes unfocused, candle light trembling"
+   },
+   "sfx": [
+    "muffled tinnitus",
+    "distant cries",
+    "candle crackle"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 23.61,
+   "duration": 3.1,
+   "text": "The next day he took a train home. To Nagasaki.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide then interior medium",
+    "camera": "aerial follow of the train",
+    "action": "a black steam locomotive crosses green rice fields; inside, bandaged Yamaguchi leans his head on the window"
+   },
+   "sfx": [
+    "steam train chug",
+    "whistle"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 26.71,
+   "duration": 3.4,
+   "text": "August 9. Covered in bandages, he went back to work.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium wide",
+    "camera": "dolly backward ahead of him",
+    "action": "bandaged Yamaguchi walks between drafting tables, colleagues stare at him in silence"
+   },
+   "sfx": [
+    "footsteps on wooden floor",
+    "clock ticking"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 30.11,
+   "duration": 5.1,
+   "text": "He told his boss one bomb had destroyed a whole city. The boss called him crazy.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "over-the-shoulder two-shot",
+    "camera": "slow arc between the two faces",
+    "action": "Yamaguchi gestures with his good hand explaining, the boss shakes his head with a scornful smile, cigarette smoke curls"
+   },
+   "sfx": [
+    "office murmur",
+    "clock ticking louder"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 35.21,
+   "duration": 2.49,
+   "text": "At that moment, the same white flash.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "static, then shake as glass shatters",
+    "action": "the harbor windows blaze pure white, silhouettes of both men frozen, blueprints blown into the air"
+   },
+   "sfx": [
+    "silence",
+    "glass shattering",
+    "blast rumble"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 37.7,
+   "duration": 4.01,
+   "text": "Again three kilometres from the centre. And again he survived.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close-up",
+    "camera": "slow push-in through settling dust",
+    "action": "in a dust-filled ruined office, Yamaguchi slowly raises his head from under a drafting table, alive"
+   },
+   "sfx": [
+    "debris settling",
+    "coughing",
+    "single piano note"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 41.71,
+   "duration": 5.04,
+   "text": "In 2009, Japan officially recognised him as the only survivor of both bombings.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "insert",
+    "camera": "slow top-down push",
+    "action": "an elderly man's hands hold an official certificate with red seals, the old round glasses lie beside it"
+   },
+   "sfx": [
+    "paper rustle",
+    "birds outside",
+    "hopeful theme begins"
+   ]
+  },
+  {
+   "index": 13,
+   "start": 46.75,
+   "duration": 4.55,
+   "text": "He lived to 93, and until the end he spoke out against nuclear weapons.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "extreme wide",
+    "camera": "slow crane up and away",
+    "action": "peaceful modern Nagasaki harbor at sunset, paper cranes float gently in the foreground"
+   },
+   "sfx": [
+    "gentle waves",
+    "music resolve"
+   ]
+  }
+ ]
+}

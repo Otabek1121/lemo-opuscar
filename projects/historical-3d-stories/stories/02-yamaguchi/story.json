@@ -1,0 +1,225 @@
+{
+  "id": "02-yamaguchi",
+  "title": {
+    "ru": "Человек, переживший две атомные бомбы",
+    "en": "The Man Who Survived Two Atomic Bombs",
+    "uz": "Ikki atom bombasidan omon qolgan odam"
+  },
+  "logline": "Engineer Tsutomu Yamaguchi survives Hiroshima, takes the train home to Nagasaki, and is explaining the bomb to his boss when the second one falls.",
+  "facts": [
+    "Tsutomu Yamaguchi (16 March 1916 to 4 January 2010) was a draftsman at Mitsubishi Heavy Industries in Nagasaki, designing oil tankers.",
+    "In summer 1945 he was on a three-month business trip in Hiroshima; 6 August 1945 was to be his last day there.",
+    "He was about 3 km from ground zero at 8:15 a.m.; his eardrums ruptured, he was temporarily blinded and badly burned on the left upper body.",
+    "He spent the night in an air-raid shelter and returned to Nagasaki on 7 August.",
+    "On 9 August he went to work bandaged; around 11:00 he was describing the Hiroshima blast to his supervisor, who called him crazy, when the Nagasaki bomb exploded, again about 3 km away.",
+    "Recognised as a Nagasaki hibakusha in 1957; in March 2009 Japan recognised him for Hiroshima too, making him the only officially recognised survivor of both bombings.",
+    "He died of stomach cancer in Nagasaki on 4 January 2010, aged 93; in later life he spoke publicly against nuclear weapons."
+  ],
+  "fact_framing": "Say 'the only OFFICIALLY recognised survivor of both' (others likely existed). Show the bombs with awe and grief, no graphic injuries.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tsutomu_Yamaguchi",
+    "https://japantimes.co.jp/news/2009/03/26/national/man-93-officially-declared-survivor-of-both-bombs",
+    "https://www.npr.org/2010/01/09/122394498/survivor-of-two-atom-bombings-dies",
+    "https://www.biography.com/history-culture/a44577392/tsutomu-yamaguchi-hiroshima-and-nagasaki-bombing-survivor"
+  ],
+  "youtube_evidence": [
+    "https://www.youtube.com/shorts/LrL3QQFCTbA",
+    "https://www.youtube.com/shorts/Rp4KGhteNYA",
+    "https://www.youtube.com/shorts/DCYbapCtVqo",
+    "https://www.youtube.com/shorts/qJc9p4zo_4I"
+  ],
+  "characters": {
+    "yamaguchi": "Japanese engineer, man aged 29, slim build, short neat black hair parted on the side, round tortoiseshell glasses, white short-sleeve shirt, dark trousers, canvas work bag; after Hiroshima: white bandages on the left side of the face and left arm",
+    "boss": "Japanese shipyard supervisor, man in his 50s, short grey hair, stern face, grey suit, cigarette between fingers"
+  },
+  "locations": {
+    "drafting_office": "1940s Mitsubishi drafting office in Nagasaki, rows of wooden drafting tables, tanker blueprints, large windows facing the harbor, morning light",
+    "hiroshima_street": "Hiroshima street 1945, wooden houses with tiled roofs, tram lines, summer morning, clear blue sky",
+    "shelter": "dim earthen air-raid shelter, wooden beams, injured silhouettes, a single candle"
+  },
+  "music": "sparse piano + low strings, a silence before each flash, soft hopeful theme at the end",
+  "shots": [
+    {
+      "vo": {
+        "en": "This man survived the atomic bomb. Twice.",
+        "ru": "Этот человек пережил атомную бомбу. Дважды.",
+        "uz": "Bu odam atom bombasidan omon qoldi. Ikki marta."
+      },
+      "location": "drafting_office",
+      "chars": ["yamaguchi"],
+      "framing": "close-up",
+      "action": "Yamaguchi with bandaged face looks out of a window, a blinding white light floods in and reflects in his glasses",
+      "camera": "slow push-in, then light blooms to white",
+      "motion": "window glass begins to vibrate, papers lift off desks, his eyes widen",
+      "sfx": ["high ringing tone", "deep sub drop"]
+    },
+    {
+      "vo": {
+        "en": "Tsutomu Yamaguchi, 29, an engineer at Mitsubishi. He designed oil tankers.",
+        "ru": "Цутому Ямагучи, 29 лет, инженер Mitsubishi. Проектировал танкеры.",
+        "uz": "Tsutomu Yamaguchi, 29 yosh, Mitsubishi muhandisi. U tankerlar loyihalagan."
+      },
+      "location": "drafting_office",
+      "chars": ["yamaguchi"],
+      "framing": "medium",
+      "action": "Yamaguchi, unbandaged, draws a tanker hull with a pencil and ruler at a drafting table, ships visible in the harbor behind",
+      "camera": "slow lateral dolly",
+      "motion": "precise pencil strokes, he blows eraser dust, ceiling fan turns",
+      "sfx": ["pencil scratching", "ceiling fan", "harbor horn far away"]
+    },
+    {
+      "vo": {
+        "en": "Summer 1945: a business trip to Hiroshima. August 6 was his last day.",
+        "ru": "Лето 1945-го: командировка в Хиросиму. 6 августа был его последний день.",
+        "uz": "1945-yil yozi: Xirosimaga xizmat safari. 6-avgust uning oxirgi kuni edi."
+      },
+      "location": "hiroshima_street",
+      "chars": ["yamaguchi"],
+      "framing": "wide",
+      "action": "Yamaguchi walks along a sunny Hiroshima street with his work bag, a tram passes, children run by",
+      "camera": "tracking shot beside him",
+      "motion": "natural walking gait, heat shimmer, tram sparks on the wire",
+      "sfx": ["cicadas", "tram bell", "footsteps"]
+    },
+    {
+      "vo": {
+        "en": "8:15 a.m. A plane above. A flash brighter than the sun.",
+        "ru": "8:15 утра. Самолёт в небе. Вспышка ярче солнца.",
+        "uz": "Ertalab soat 8:15. Osmonda samolyot. Quyoshdan yorqinroq chaqnash."
+      },
+      "location": "hiroshima_street",
+      "chars": ["yamaguchi"],
+      "framing": "low angle",
+      "action": "Yamaguchi shades his eyes and looks up at a tiny silver bomber high in the blue sky, then the sky turns pure white",
+      "camera": "tilt up from his face to the sky",
+      "motion": "contrail drifts, a small object falls, the frame overexposes to white",
+      "sfx": ["distant propeller drone", "silence", "white noise flash"]
+    },
+    {
+      "vo": {
+        "en": "He was three kilometres away. The blast threw him to the ground.",
+        "ru": "Он был в трёх километрах. Взрывная волна сбила его с ног.",
+        "uz": "U uch kilometr narida edi. Portlash to'lqini uni yerga uloqtirdi."
+      },
+      "location": "hiroshima_street",
+      "chars": ["yamaguchi"],
+      "framing": "wide",
+      "action": "a towering shockwave of dust rolls down the street, roof tiles fly, Yamaguchi is knocked flat, a mushroom cloud rises far behind",
+      "camera": "static wide then violent shake",
+      "motion": "realistic shockwave physics, debris and tiles scatter, dust engulfs the frame",
+      "sfx": ["massive blast rumble", "wind roar", "debris"]
+    },
+    {
+      "vo": {
+        "en": "Burned, deafened, half-blind, he spent the night in a shelter.",
+        "ru": "Обожжённый, оглохший, почти ослепший, он провёл ночь в убежище.",
+        "uz": "Kuygan, eshitmay qolgan, deyarli ko'r holda, tunni boshpanada o'tkazdi."
+      },
+      "location": "shelter",
+      "chars": ["yamaguchi"],
+      "framing": "close-up",
+      "action": "Yamaguchi sits against an earthen wall, left side of face bandaged, eyes unfocused, candle light trembling",
+      "camera": "very slow push-in",
+      "motion": "shallow breathing, candle flame flickers, dust falls from the ceiling",
+      "sfx": ["muffled tinnitus", "distant cries", "candle crackle"]
+    },
+    {
+      "vo": {
+        "en": "The next day he took a train home. To Nagasaki.",
+        "ru": "На следующий день он сел на поезд домой. В Нагасаки.",
+        "uz": "Ertasi kuni u uyiga poyezdda jo'nadi. Nagasakiga."
+      },
+      "location": "1940s steam train crossing green Japanese countryside",
+      "chars": ["yamaguchi"],
+      "framing": "wide then interior medium",
+      "action": "a black steam locomotive crosses green rice fields; inside, bandaged Yamaguchi leans his head on the window",
+      "camera": "aerial follow of the train",
+      "motion": "steam billows, wheels turn, rice paddies ripple in wind",
+      "sfx": ["steam train chug", "whistle"]
+    },
+    {
+      "vo": {
+        "en": "August 9. Covered in bandages, he went back to work.",
+        "ru": "9 августа. Весь в бинтах, он вернулся на работу.",
+        "uz": "9-avgust. Bintlarga o'ralgan holda u ishga qaytdi."
+      },
+      "location": "drafting_office",
+      "chars": ["yamaguchi"],
+      "framing": "medium wide",
+      "action": "bandaged Yamaguchi walks between drafting tables, colleagues stare at him in silence",
+      "camera": "dolly backward ahead of him",
+      "motion": "he limps slightly, colleagues slowly turn heads",
+      "sfx": ["footsteps on wooden floor", "clock ticking"]
+    },
+    {
+      "vo": {
+        "en": "He told his boss one bomb had destroyed a whole city. The boss called him crazy.",
+        "ru": "Он рассказал начальнику, что одна бомба уничтожила целый город. Тот назвал его сумасшедшим.",
+        "uz": "U boshlig'iga bitta bomba butun shaharni yo'q qilganini aytdi. Boshlig'i uni telba deb atadi."
+      },
+      "location": "drafting_office",
+      "chars": ["yamaguchi", "boss"],
+      "framing": "over-the-shoulder two-shot",
+      "action": "Yamaguchi gestures with his good hand explaining, the boss shakes his head with a scornful smile, cigarette smoke curls",
+      "camera": "slow arc between the two faces",
+      "motion": "natural lip and hand motion, smoke drifts, boss taps ash",
+      "sfx": ["office murmur", "clock ticking louder"]
+    },
+    {
+      "vo": {
+        "en": "At that moment, the same white flash.",
+        "ru": "И в этот момент та же белая вспышка.",
+        "uz": "Aynan shu payt o'sha oppoq chaqnash."
+      },
+      "location": "drafting_office",
+      "chars": ["yamaguchi", "boss"],
+      "framing": "wide",
+      "action": "the harbor windows blaze pure white, silhouettes of both men frozen, blueprints blown into the air",
+      "camera": "static, then shake as glass shatters",
+      "motion": "windows burst inward in slow motion, papers swirl",
+      "sfx": ["silence", "glass shattering", "blast rumble"]
+    },
+    {
+      "vo": {
+        "en": "Again three kilometres from the centre. And again he survived.",
+        "ru": "Снова в трёх километрах от эпицентра. И снова выжил.",
+        "uz": "Yana markazdan uch kilometr narida. Va yana tirik qoldi."
+      },
+      "location": "drafting_office",
+      "chars": ["yamaguchi"],
+      "framing": "close-up",
+      "action": "in a dust-filled ruined office, Yamaguchi slowly raises his head from under a drafting table, alive",
+      "camera": "slow push-in through settling dust",
+      "motion": "dust settles, light beams through broken roof, he coughs",
+      "sfx": ["debris settling", "coughing", "single piano note"]
+    },
+    {
+      "vo": {
+        "en": "In 2009, Japan officially recognised him as the only survivor of both bombings.",
+        "ru": "В 2009 году Япония официально признала его единственным выжившим после обеих бомбардировок.",
+        "uz": "2009-yilda Yaponiya uni ikkala bombardimondan omon qolgan yagona odam deb rasman tan oldi."
+      },
+      "location": "modest Japanese home 2009, tatami room, afternoon light",
+      "chars": [],
+      "framing": "insert",
+      "action": "an elderly man's hands hold an official certificate with red seals, the old round glasses lie beside it",
+      "camera": "slow top-down push",
+      "motion": "hands tremble slightly, sunlight moves across the paper",
+      "sfx": ["paper rustle", "birds outside", "hopeful theme begins"]
+    },
+    {
+      "vo": {
+        "en": "He lived to 93, and until the end he spoke out against nuclear weapons.",
+        "ru": "Он дожил до 93 лет и до конца выступал против ядерного оружия.",
+        "uz": "U 93 yoshgacha yashadi va umrining oxirigacha yadro quroliga qarshi gapirdi."
+      },
+      "location": "Nagasaki harbor today at sunset",
+      "chars": [],
+      "framing": "extreme wide",
+      "action": "peaceful modern Nagasaki harbor at sunset, paper cranes float gently in the foreground",
+      "camera": "slow crane up and away",
+      "motion": "water shimmers, paper cranes sway in breeze",
+      "sfx": ["gentle waves", "music resolve"]
+    }
+  ]
+}

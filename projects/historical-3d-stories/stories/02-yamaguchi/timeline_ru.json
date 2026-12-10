@@ -1,0 +1,265 @@
+{
+ "id": "02-yamaguchi",
+ "lang": "ru",
+ "title": "Человек, переживший две атомные бомбы",
+ "fps": 30,
+ "durationInFrames": 1529,
+ "music": null,
+ "shots": [
+  {
+   "index": 1,
+   "start": 0.0,
+   "duration": 2.86,
+   "text": "Этот человек пережил атомную бомбу. Дважды.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close-up",
+    "camera": "slow push-in, then light blooms to white",
+    "action": "Yamaguchi with bandaged face looks out of a window, a blinding white light floods in and reflects in his glasses"
+   },
+   "sfx": [
+    "high ringing tone",
+    "deep sub drop"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 2.86,
+   "duration": 4.19,
+   "text": "Цутому Ямагучи, 29 лет, инженер Mitsubishi. Проектировал танкеры.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "slow lateral dolly",
+    "action": "Yamaguchi, unbandaged, draws a tanker hull with a pencil and ruler at a drafting table, ships visible in the harbor behind"
+   },
+   "sfx": [
+    "pencil scratching",
+    "ceiling fan",
+    "harbor horn far away"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 7.05,
+   "duration": 4.61,
+   "text": "Лето 1945-го: командировка в Хиросиму. 6 августа был его последний день.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "tracking shot beside him",
+    "action": "Yamaguchi walks along a sunny Hiroshima street with his work bag, a tram passes, children run by"
+   },
+   "sfx": [
+    "cicadas",
+    "tram bell",
+    "footsteps"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 11.66,
+   "duration": 3.1,
+   "text": "8:15 утра. Самолёт в небе. Вспышка ярче солнца.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "low angle",
+    "camera": "tilt up from his face to the sky",
+    "action": "Yamaguchi shades his eyes and looks up at a tiny silver bomber high in the blue sky, then the sky turns pure white"
+   },
+   "sfx": [
+    "distant propeller drone",
+    "silence",
+    "white noise flash"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 14.76,
+   "duration": 3.7,
+   "text": "Он был в трёх километрах. Взрывная волна сбила его с ног.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "static wide then violent shake",
+    "action": "a towering shockwave of dust rolls down the street, roof tiles fly, Yamaguchi is knocked flat, a mushroom cloud rises far behind"
+   },
+   "sfx": [
+    "massive blast rumble",
+    "wind roar",
+    "debris"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 18.46,
+   "duration": 4.07,
+   "text": "Обожжённый, оглохший, почти ослепший, он провёл ночь в убежище.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close-up",
+    "camera": "very slow push-in",
+    "action": "Yamaguchi sits against an earthen wall, left side of face bandaged, eyes unfocused, candle light trembling"
+   },
+   "sfx": [
+    "muffled tinnitus",
+    "distant cries",
+    "candle crackle"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 22.53,
+   "duration": 3.4,
+   "text": "На следующий день он сел на поезд домой. В Нагасаки.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide then interior medium",
+    "camera": "aerial follow of the train",
+    "action": "a black steam locomotive crosses green rice fields; inside, bandaged Yamaguchi leans his head on the window"
+   },
+   "sfx": [
+    "steam train chug",
+    "whistle"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 25.93,
+   "duration": 3.16,
+   "text": "9 августа. Весь в бинтах, он вернулся на работу.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium wide",
+    "camera": "dolly backward ahead of him",
+    "action": "bandaged Yamaguchi walks between drafting tables, colleagues stare at him in silence"
+   },
+   "sfx": [
+    "footsteps on wooden floor",
+    "clock ticking"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 29.09,
+   "duration": 5.77,
+   "text": "Он рассказал начальнику, что одна бомба уничтожила целый город. Тот назвал его сумасшедшим.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "over-the-shoulder two-shot",
+    "camera": "slow arc between the two faces",
+    "action": "Yamaguchi gestures with his good hand explaining, the boss shakes his head with a scornful smile, cigarette smoke curls"
+   },
+   "sfx": [
+    "office murmur",
+    "clock ticking louder"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 34.86,
+   "duration": 2.43,
+   "text": "И в этот момент та же белая вспышка.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "static, then shake as glass shatters",
+    "action": "the harbor windows blaze pure white, silhouettes of both men frozen, blueprints blown into the air"
+   },
+   "sfx": [
+    "silence",
+    "glass shattering",
+    "blast rumble"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 37.29,
+   "duration": 3.4,
+   "text": "Снова в трёх километрах от эпицентра. И снова выжил.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close-up",
+    "camera": "slow push-in through settling dust",
+    "action": "in a dust-filled ruined office, Yamaguchi slowly raises his head from under a drafting table, alive"
+   },
+   "sfx": [
+    "debris settling",
+    "coughing",
+    "single piano note"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 40.69,
+   "duration": 5.77,
+   "text": "В 2009 году Япония официально признала его единственным выжившим после обеих бомбардировок.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "insert",
+    "camera": "slow top-down push",
+    "action": "an elderly man's hands hold an official certificate with red seals, the old round glasses lie beside it"
+   },
+   "sfx": [
+    "paper rustle",
+    "birds outside",
+    "hopeful theme begins"
+   ]
+  },
+  {
+   "index": 13,
+   "start": 46.46,
+   "duration": 4.01,
+   "text": "Он дожил до 93 лет и до конца выступал против ядерного оружия.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "extreme wide",
+    "camera": "slow crane up and away",
+    "action": "peaceful modern Nagasaki harbor at sunset, paper cranes float gently in the foreground"
+   },
+   "sfx": [
+    "gentle waves",
+    "music resolve"
+   ]
+  }
+ ]
+}

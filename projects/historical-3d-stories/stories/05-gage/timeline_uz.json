@@ -1,0 +1,245 @@
+{
+ "id": "05-gage",
+ "lang": "uz",
+ "title": "Boshidan temir o'tgan odam",
+ "fps": 30,
+ "durationInFrames": 1565,
+ "music": null,
+ "shots": [
+  {
+   "index": 1,
+   "start": 0.0,
+   "duration": 4.25,
+   "text": "Temir sterjen uning boshini teshib o'tdi. U esa gapira boshladi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium close-up",
+    "camera": "slow push-in on his face",
+    "action": "Gage sits on an ox cart, bandaged head, calmly talking to stunned workers around him"
+   },
+   "sfx": [
+    "crowd gasp",
+    "ringing tinnitus",
+    "hit"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 4.25,
+   "duration": 5.12,
+   "text": "Vermont, 1848-yil. Finias Geyj, 25 yosh, temir yo'l portlatuvchilar brigadiri.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide to medium",
+    "camera": "crane down from the treetops to Gage",
+    "action": "Gage strides along the rock cut giving orders, workers swing picks, autumn leaves fall"
+   },
+   "sfx": [
+    "picks on rock",
+    "folk fiddle",
+    "birds"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 9.37,
+   "duration": 5.12,
+   "text": "Uning ishi — qoyadagi teshikka metrdan uzun temir sterjen bilan porox joylash.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "insert close-up",
+    "camera": "macro slide along the rod",
+    "action": "Gage's hands grip a smooth pointed iron rod and tamp it into a drilled hole in the granite, black powder grains visible"
+   },
+   "sfx": [
+    "metal tapping on stone",
+    "fiddle continues"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 14.49,
+   "duration": 1.8,
+   "text": "13-sentabr. Uchqun.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "extreme close-up",
+    "camera": "ultra slow motion macro",
+    "action": "the iron rod strikes stone inside the hole, a single bright spark jumps into the black powder"
+   },
+   "sfx": [
+    "music cuts dead",
+    "tiny metallic tink",
+    "fuse hiss"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 16.29,
+   "duration": 5.0,
+   "text": "Olti kilogrammlik sterjen yuzini teshib, boshining tepasidan otilib chiqadi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium, stylized x-ray inset",
+    "camera": "freeze-frame then orbit around the x-ray skull",
+    "action": "an explosion of smoke; a stylized translucent x-ray skull shows the rod's path from below the left cheekbone up through the top, no gore"
+   },
+   "sfx": [
+    "blast",
+    "whoosh",
+    "x-ray hum"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 21.29,
+   "duration": 2.19,
+   "text": "U 25 metr narida yerga tushadi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "follow the rod in flight",
+    "action": "the iron rod spins through the air in an arc and clangs into the dirt, sticking out of the ground"
+   },
+   "sfx": [
+    "spinning whoosh",
+    "metallic clang",
+    "dirt thud"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 23.48,
+   "duration": 5.06,
+   "text": "Geyj esa o'rnidan turib o'tiradi. Bir necha daqiqadan so'ng gapira boshlaydi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium low angle",
+    "camera": "slow push through smoke",
+    "action": "through clearing smoke, Gage props himself up on his elbow, blinking, workers rush toward him"
+   },
+   "sfx": [
+    "coughing",
+    "running boots",
+    "heartbeat"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 28.54,
+   "duration": 4.12,
+   "text": "U shifokorni shunday kutib oladi: «Mana sizga yetarlicha ish».",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "two-shot",
+    "camera": "slow dolly in",
+    "action": "Gage sits on a chair on the tavern porch with a bandaged head, wryly smiling at the astonished doctor arriving with his bag"
+   },
+   "sfx": [
+    "porch creak",
+    "light comic pluck"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 32.66,
+   "duration": 4.69,
+   "text": "U tirik qoldi. Ammo do'stlari: «Geyj endi avvalgi Geyj emas», deyishdi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close-up, mirror",
+    "camera": "slow push into the mirror",
+    "action": "Gage looks at himself in a small mirror, one eye closed, his reflection subtly different and darker"
+   },
+   "sfx": [
+    "low drone",
+    "whispers"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 37.35,
+   "duration": 6.44,
+   "text": "Uning holati olimlarga miyaning peshona qismi xarakterga ta'sir qilishini tushunishga yordam berdi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "slow orbit",
+    "action": "a translucent 3D brain rotates, the frontal lobes light up in warm gold, neural sparks travel"
+   },
+   "sfx": [
+    "electrical shimmer",
+    "curious synth"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 43.79,
+   "duration": 3.69,
+   "text": "Keyinchalik u yillar davomida Chilida dilijans haydadi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "tracking alongside the coach",
+    "action": "Gage, with a scarred forehead and one eye closed, drives a six-horse stagecoach along a mountain road with the Andes behind"
+   },
+   "sfx": [
+    "hooves",
+    "coach wheels",
+    "fiddle returns"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 47.48,
+   "duration": 4.19,
+   "text": "Bugun uning bosh suyagi va o'sha sterjen Garvardda saqlanmoqda.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "slow push-in and slight rise",
+    "action": "a glass museum case holds an old skull with a hole on top next to a long iron rod, spotlight from above"
+   },
+   "sfx": [
+    "museum room tone",
+    "final chord"
+   ]
+  }
+ ]
+}

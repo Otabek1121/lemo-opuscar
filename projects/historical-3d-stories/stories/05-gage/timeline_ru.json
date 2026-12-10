@@ -1,0 +1,245 @@
+{
+ "id": "05-gage",
+ "lang": "ru",
+ "title": "Человек со стержнем в голове",
+ "fps": 30,
+ "durationInFrames": 1340,
+ "music": null,
+ "shots": [
+  {
+   "index": 1,
+   "start": 0.0,
+   "duration": 4.31,
+   "text": "Железный стержень прошёл насквозь через его голову. А он заговорил.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium close-up",
+    "camera": "slow push-in on his face",
+    "action": "Gage sits on an ox cart, bandaged head, calmly talking to stunned workers around him"
+   },
+   "sfx": [
+    "crowd gasp",
+    "ringing tinnitus",
+    "hit"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 4.31,
+   "duration": 5.16,
+   "text": "Вермонт, 1848 год. Финеас Гейдж, 25 лет, бригадир подрывников на железной дороге.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide to medium",
+    "camera": "crane down from the treetops to Gage",
+    "action": "Gage strides along the rock cut giving orders, workers swing picks, autumn leaves fall"
+   },
+   "sfx": [
+    "picks on rock",
+    "folk fiddle",
+    "birds"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 9.47,
+   "duration": 5.04,
+   "text": "Его работа — утрамбовывать порох в скале железным стержнем длиной больше метра.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "insert close-up",
+    "camera": "macro slide along the rod",
+    "action": "Gage's hands grip a smooth pointed iron rod and tamp it into a drilled hole in the granite, black powder grains visible"
+   },
+   "sfx": [
+    "metal tapping on stone",
+    "fiddle continues"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 14.51,
+   "duration": 1.8,
+   "text": "13 сентября. Искра.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "extreme close-up",
+    "camera": "ultra slow motion macro",
+    "action": "the iron rod strikes stone inside the hole, a single bright spark jumps into the black powder"
+   },
+   "sfx": [
+    "music cuts dead",
+    "tiny metallic tink",
+    "fuse hiss"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 16.31,
+   "duration": 4.37,
+   "text": "Шестикилограммовый стержень пробивает щёку и вылетает через макушку.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium, stylized x-ray inset",
+    "camera": "freeze-frame then orbit around the x-ray skull",
+    "action": "an explosion of smoke; a stylized translucent x-ray skull shows the rod's path from below the left cheekbone up through the top, no gore"
+   },
+   "sfx": [
+    "blast",
+    "whoosh",
+    "x-ray hum"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 20.68,
+   "duration": 1.8,
+   "text": "Он падает в 25 метрах.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "follow the rod in flight",
+    "action": "the iron rod spins through the air in an arc and clangs into the dirt, sticking out of the ground"
+   },
+   "sfx": [
+    "spinning whoosh",
+    "metallic clang",
+    "dirt thud"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 22.48,
+   "duration": 3.89,
+   "text": "А Гейдж садится. Через несколько минут он уже разговаривает.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium low angle",
+    "camera": "slow push through smoke",
+    "action": "through clearing smoke, Gage props himself up on his elbow, blinking, workers rush toward him"
+   },
+   "sfx": [
+    "coughing",
+    "running boots",
+    "heartbeat"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 26.37,
+   "duration": 3.4,
+   "text": "Он встречает врача словами: «Вот вам работы хватит».",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "two-shot",
+    "camera": "slow dolly in",
+    "action": "Gage sits on a chair on the tavern porch with a bandaged head, wryly smiling at the astonished doctor arriving with his bag"
+   },
+   "sfx": [
+    "porch creak",
+    "light comic pluck"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 29.77,
+   "duration": 3.52,
+   "text": "Он выжил. Но друзья говорили: «Гейдж больше не Гейдж».",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close-up, mirror",
+    "camera": "slow push into the mirror",
+    "action": "Gage looks at himself in a small mirror, one eye closed, his reflection subtly different and darker"
+   },
+   "sfx": [
+    "low drone",
+    "whispers"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 33.29,
+   "duration": 4.43,
+   "text": "Его случай помог учёным понять: лобные доли мозга влияют на характер.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "slow orbit",
+    "action": "a translucent 3D brain rotates, the frontal lobes light up in warm gold, neural sparks travel"
+   },
+   "sfx": [
+    "electrical shimmer",
+    "curious synth"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 37.72,
+   "duration": 2.61,
+   "text": "Позже он годами водил дилижансы в Чили.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "tracking alongside the coach",
+    "action": "Gage, with a scarred forehead and one eye closed, drives a six-horse stagecoach along a mountain road with the Andes behind"
+   },
+   "sfx": [
+    "hooves",
+    "coach wheels",
+    "fiddle returns"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 40.33,
+   "duration": 3.83,
+   "text": "Сегодня его череп и тот самый стержень хранятся в Гарварде.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "slow push-in and slight rise",
+    "action": "a glass museum case holds an old skull with a hole on top next to a long iron rod, spotlight from above"
+   },
+   "sfx": [
+    "museum room tone",
+    "final chord"
+   ]
+  }
+ ]
+}

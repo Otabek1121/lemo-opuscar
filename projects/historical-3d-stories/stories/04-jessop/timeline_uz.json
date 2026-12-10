@@ -1,0 +1,249 @@
+{
+ "id": "04-jessop",
+ "lang": "uz",
+ "title": "Cho'kmas xonim",
+ "fps": 30,
+ "durationInFrames": 1613,
+ "music": null,
+ "shots": [
+  {
+   "index": 1,
+   "start": 0.0,
+   "duration": 5.12,
+   "text": "U «Titanik» halokatidan omon qoldi. Va bu uning yagona kema halokati emas edi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close-up",
+    "camera": "slow push-in on her eyes, the ship reflected in them",
+    "action": "Violet in a lifeboat at night, wrapped in a blanket, looks back as the lights of a giant liner tilt in the distance"
+   },
+   "sfx": [
+    "icy water lapping",
+    "distant ship groan",
+    "sub hit"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 5.12,
+   "duration": 4.25,
+   "text": "Vayolet Jessop, kema styuardessasi. 1911-yil: «Olimpik» layneri.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide to medium",
+    "camera": "steadicam following her",
+    "action": "Violet carries folded linen along an elegant first-class corridor with wood paneling, porthole light"
+   },
+   "sfx": [
+    "ship engine hum",
+    "footsteps on carpet",
+    "ship horn"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 9.37,
+   "duration": 5.5,
+   "text": "Portdan chiqayotib, «Hok» harbiy kemasi bilan to'qnashadi. Hech kim halok bo'lmaydi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide aerial",
+    "camera": "aerial slow-motion",
+    "action": "a grey warship's bow rams into the side of the huge liner near the stern, steel buckles"
+   },
+   "sfx": [
+    "steel crunch",
+    "horns",
+    "water splash"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 14.87,
+   "duration": 4.5,
+   "text": "1912-yil aprel. Uning yangi kemasi «Olimpik»ning egizagi: «Titanik».",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "low angle wide",
+    "camera": "crane up from Violet to the funnels",
+    "action": "tiny Violet with a suitcase stands on the dock looking up at the colossal black hull and four funnels"
+   },
+   "sfx": [
+    "crowd cheering",
+    "gulls",
+    "deep ship horn"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 19.37,
+   "duration": 2.5,
+   "text": "Tun. Aysberg. Kema cho'ka boshlaydi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "low near-water tracking shot",
+    "action": "the lit ocean liner scrapes along a towering iceberg, ice chunks fall onto the deck"
+   },
+   "sfx": [
+    "grinding ice",
+    "creaking steel",
+    "silence"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 21.87,
+   "duration": 4.94,
+   "text": "Vayoletni 16-qutqaruv qayig'iga o'tqazishadi. Ofitser unga go'dakni beradi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "lowering with the lifeboat",
+    "action": "the officer passes a baby wrapped in a blanket down to Violet in a lowering lifeboat, deck lamps behind"
+   },
+   "sfx": [
+    "davit ropes creaking",
+    "baby fussing",
+    "distant band music"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 26.81,
+   "duration": 4.69,
+   "text": "Qutqaruv kemasida bir ayol go'dakni tortib olib, indamay qochib ketadi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "whip pan following the woman",
+    "action": "a woman in a shawl grabs the baby from Violet's arms and hurries away into the crowd, Violet stares in surprise"
+   },
+   "sfx": [
+    "wind on deck",
+    "footsteps hurrying",
+    "low murmur"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 31.5,
+   "duration": 6.0,
+   "text": "1916-yil. Jahon urushi. Vayolet «Britannik» kasalxona kemasida hamshira, bu uchinchi egizak.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide to medium",
+    "camera": "aerial descent onto the deck",
+    "action": "the white hospital ship with red crosses sails a turquoise sea; on deck Violet in nurse uniform shields her eyes from the sun"
+   },
+   "sfx": [
+    "sea breeze",
+    "ship engines",
+    "gulls"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 37.5,
+   "duration": 2.75,
+   "text": "Nemis minasi. Kema 55 daqiqada cho'kadi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "static wide then slow push",
+    "action": "a water column erupts against the white hull, the ship lists, lifeboats are lowered"
+   },
+   "sfx": [
+    "underwater explosion",
+    "alarm bells",
+    "rushing water"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 40.25,
+   "duration": 4.25,
+   "text": "Uning qayig'ini hali aylanayotgan parraklar tomon tortib ketadi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "low angle near water",
+    "camera": "low water-level shot, propellers looming",
+    "action": "giant bronze propellers churn the water out of the rising stern, a lifeboat with Violet is pulled closer"
+   },
+   "sfx": [
+    "propeller thrash",
+    "screams muffled",
+    "rising strings"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 44.5,
+   "duration": 3.81,
+   "text": "U dengizga sakraydi. Boshini uradi. Va yana tirik qoladi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "underwater medium",
+    "camera": "underwater tracking upward",
+    "action": "Violet plunges into the water, bubbles burst around her, she swims up toward sunlight"
+   },
+   "sfx": [
+    "underwater plunge",
+    "muffled heartbeat",
+    "gasp on surfacing"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 48.31,
+   "duration": 4.94,
+   "text": "Uchta egizak kema. Uchta halokat. U esa yana o'nlab yillar dengizga qaytdi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium wide",
+    "camera": "slow orbit and pull-back",
+    "action": "Violet, older and smiling, stands at the rail of a liner at sunset, three ghostly silhouettes of the sister ships fade on the horizon"
+   },
+   "sfx": [
+    "ocean wind",
+    "proud brass resolve"
+   ]
+  }
+ ]
+}

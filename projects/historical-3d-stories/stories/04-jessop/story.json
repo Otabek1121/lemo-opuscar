@@ -1,0 +1,211 @@
+{
+  "id": "04-jessop",
+  "title": {
+    "ru": "Мисс Непотопляемая",
+    "en": "Miss Unsinkable",
+    "uz": "Cho'kmas xonim"
+  },
+  "logline": "Stewardess and nurse Violet Jessop was aboard all three Olympic-class sister ships when disaster struck: Olympic, Titanic and Britannic.",
+  "facts": [
+    "On 20 September 1911 Violet Jessop was aboard RMS Olympic when it collided with the cruiser HMS Hawke leaving Southampton; no one died.",
+    "She joined Titanic as a stewardess on 10 April 1912, aged 24; it struck an iceberg on 14 April and sank about 2 h 40 min later.",
+    "She was sent to lifeboat 16; Sixth Officer James Moody handed her a baby; on the Carpathia a woman took the baby and left without a word (Jessop's account).",
+    "On 21 November 1916 she was a VAD nurse on the hospital ship HMHS Britannic, which hit a German mine in the Aegean and sank within 55 minutes; 30 of 1,066 aboard died.",
+    "Lifeboats were sucked toward Britannic's still-turning propellers; Jessop jumped out and suffered a head injury, but survived.",
+    "Olympic, Titanic and Britannic were sister ships of the White Star Line's Olympic class.",
+    "She continued working at sea until she retired in 1950; her memoir 'Titanic Survivor' was published in 1997."
+  ],
+  "fact_framing": "The baby story is HER account; keep it, but phrase as what happened to her, not who the baby was.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Violet_Jessop",
+    "https://www.history.co.uk/articles/unsinkable-violet-jessop",
+    "https://www.mentalfloss.com/history/titanic/titanic-survivor-violet-jessop-facts",
+    "https://www.nationalgeographic.com/magazine/article/titanic-woman-survivor-nurse-illness-unsinkable"
+  ],
+  "youtube_evidence": [
+    "https://www.youtube.com/shorts/v4fxNkWLdAc",
+    "https://www.youtube.com/shorts/tYA9Z2ohQJs",
+    "https://www.youtube.com/shorts/hD1RySgVSnU",
+    "https://www.youtube.com/watch?v=7ELWEvMVjRQ"
+  ],
+  "characters": {
+    "violet": "Irish-Argentine woman aged 24, slender, grey-blue eyes, auburn-brown hair pinned in a bun, 1912 White Star stewardess black dress with white apron and white cap; in 1916 aged 29 in a VAD nurse uniform with white headdress and red cross apron",
+    "officer": "British ship officer, young man in his 20s, clean-shaven, dark navy uniform with brass buttons and peaked cap"
+  },
+  "locations": {
+    "olympic_ext": "RMS Olympic, giant black-hulled ocean liner with four buff funnels, Southampton waters 1911, overcast sky",
+    "titanic_deck": "Titanic boat deck at night 1912, lifeboats on davits, deck lamps glowing, freezing calm black sea, stars",
+    "britannic": "HMHS Britannic, white hospital ship with green stripe and red crosses, Aegean Sea, bright morning 1916"
+  },
+  "music": "solemn strings with a ticking clock motif; each disaster hits harder; final proud brass swell",
+  "shots": [
+    {
+      "vo": {
+        "en": "She survived the Titanic. And it wasn't her only shipwreck.",
+        "ru": "Она пережила гибель «Титаника». И это было не единственное её кораблекрушение.",
+        "uz": "U «Titanik» halokatidan omon qoldi. Va bu uning yagona kema halokati emas edi."
+      },
+      "location": "titanic_deck",
+      "chars": ["violet"],
+      "framing": "close-up",
+      "action": "Violet in a lifeboat at night, wrapped in a blanket, looks back as the lights of a giant liner tilt in the distance",
+      "camera": "slow push-in on her eyes, the ship reflected in them",
+      "motion": "breath vapor, water laps the boat, distant lights flicker",
+      "sfx": ["icy water lapping", "distant ship groan", "sub hit"]
+    },
+    {
+      "vo": {
+        "en": "Violet Jessop, a ship's stewardess. 1911: the liner Olympic.",
+        "ru": "Вайолет Джессоп, стюардесса. 1911 год: лайнер «Олимпик».",
+        "uz": "Vayolet Jessop, kema styuardessasi. 1911-yil: «Olimpik» layneri."
+      },
+      "location": "olympic_ext",
+      "chars": ["violet"],
+      "framing": "wide to medium",
+      "action": "Violet carries folded linen along an elegant first-class corridor with wood paneling, porthole light",
+      "camera": "steadicam following her",
+      "motion": "confident walk, apron sways, ship sways subtly",
+      "sfx": ["ship engine hum", "footsteps on carpet", "ship horn"]
+    },
+    {
+      "vo": {
+        "en": "Leaving port, it collides with the warship HMS Hawke. No one dies.",
+        "ru": "Выходя из порта, он сталкивается с крейсером «Хок». Никто не погиб.",
+        "uz": "Portdan chiqayotib, «Hok» harbiy kemasi bilan to'qnashadi. Hech kim halok bo'lmaydi."
+      },
+      "location": "olympic_ext",
+      "chars": [],
+      "framing": "wide aerial",
+      "action": "a grey warship's bow rams into the side of the huge liner near the stern, steel buckles",
+      "camera": "aerial slow-motion",
+      "motion": "realistic hull deformation, spray bursts, both ships shudder",
+      "sfx": ["steel crunch", "horns", "water splash"]
+    },
+    {
+      "vo": {
+        "en": "April 1912. Her new ship is Olympic's twin sister: Titanic.",
+        "ru": "Апрель 1912-го. Её новый корабль — близнец «Олимпика». «Титаник».",
+        "uz": "1912-yil aprel. Uning yangi kemasi «Olimpik»ning egizagi: «Titanik»."
+      },
+      "location": "Southampton dock 1912, crowds, Titanic towering above",
+      "chars": ["violet"],
+      "framing": "low angle wide",
+      "action": "tiny Violet with a suitcase stands on the dock looking up at the colossal black hull and four funnels",
+      "camera": "crane up from Violet to the funnels",
+      "motion": "smoke from funnels, crowds wave, gulls fly",
+      "sfx": ["crowd cheering", "gulls", "deep ship horn"]
+    },
+    {
+      "vo": {
+        "en": "Night. An iceberg. The ship begins to sink.",
+        "ru": "Ночь. Айсберг. Корабль начинает тонуть.",
+        "uz": "Tun. Aysberg. Kema cho'ka boshlaydi."
+      },
+      "location": "north Atlantic at night, flat black sea, stars",
+      "chars": [],
+      "framing": "wide",
+      "action": "the lit ocean liner scrapes along a towering iceberg, ice chunks fall onto the deck",
+      "camera": "low near-water tracking shot",
+      "motion": "ice crumbles, water churns, ship lights glimmer",
+      "sfx": ["grinding ice", "creaking steel", "silence"]
+    },
+    {
+      "vo": {
+        "en": "Violet is put in lifeboat 16. An officer hands her a baby.",
+        "ru": "Вайолет сажают в шлюпку номер 16. Офицер передаёт ей младенца.",
+        "uz": "Vayoletni 16-qutqaruv qayig'iga o'tqazishadi. Ofitser unga go'dakni beradi."
+      },
+      "location": "titanic_deck",
+      "chars": ["violet", "officer"],
+      "framing": "medium",
+      "action": "the officer passes a baby wrapped in a blanket down to Violet in a lowering lifeboat, deck lamps behind",
+      "camera": "lowering with the lifeboat",
+      "motion": "ropes creak, boat jerks downward, baby's tiny hand moves",
+      "sfx": ["davit ropes creaking", "baby fussing", "distant band music"]
+    },
+    {
+      "vo": {
+        "en": "On the rescue ship, a woman snatches the baby and runs off without a word.",
+        "ru": "На спасательном судне женщина выхватывает ребёнка и убегает, не сказав ни слова.",
+        "uz": "Qutqaruv kemasida bir ayol go'dakni tortib olib, indamay qochib ketadi."
+      },
+      "location": "deck of rescue ship Carpathia at dawn, survivors in blankets",
+      "chars": ["violet"],
+      "framing": "medium",
+      "action": "a woman in a shawl grabs the baby from Violet's arms and hurries away into the crowd, Violet stares in surprise",
+      "camera": "whip pan following the woman",
+      "motion": "quick grab, blanket flutters, crowd parts",
+      "sfx": ["wind on deck", "footsteps hurrying", "low murmur"]
+    },
+    {
+      "vo": {
+        "en": "1916. The World War. Violet is a nurse on the hospital ship Britannic, the third sister.",
+        "ru": "1916 год. Мировая война. Вайолет медсестра на госпитальном судне «Британник», третьей сестре.",
+        "uz": "1916-yil. Jahon urushi. Vayolet «Britannik» kasalxona kemasida hamshira, bu uchinchi egizak."
+      },
+      "location": "britannic",
+      "chars": ["violet"],
+      "framing": "wide to medium",
+      "action": "the white hospital ship with red crosses sails a turquoise sea; on deck Violet in nurse uniform shields her eyes from the sun",
+      "camera": "aerial descent onto the deck",
+      "motion": "bow wave, flags flutter, her headdress moves in wind",
+      "sfx": ["sea breeze", "ship engines", "gulls"]
+    },
+    {
+      "vo": {
+        "en": "A German mine. The ship sinks in 55 minutes.",
+        "ru": "Немецкая мина. Корабль тонет за 55 минут.",
+        "uz": "Nemis minasi. Kema 55 daqiqada cho'kadi."
+      },
+      "location": "britannic",
+      "chars": [],
+      "framing": "wide",
+      "action": "a water column erupts against the white hull, the ship lists, lifeboats are lowered",
+      "camera": "static wide then slow push",
+      "motion": "realistic explosion spray, ship tilts, water floods openings",
+      "sfx": ["underwater explosion", "alarm bells", "rushing water"]
+    },
+    {
+      "vo": {
+        "en": "Her lifeboat is dragged toward the still-turning propellers.",
+        "ru": "Её шлюпку затягивает к ещё вращающимся винтам.",
+        "uz": "Uning qayig'ini hali aylanayotgan parraklar tomon tortib ketadi."
+      },
+      "location": "britannic",
+      "chars": ["violet"],
+      "framing": "low angle near water",
+      "action": "giant bronze propellers churn the water out of the rising stern, a lifeboat with Violet is pulled closer",
+      "camera": "low water-level shot, propellers looming",
+      "motion": "violent whirlpool, spray, lifeboat spins",
+      "sfx": ["propeller thrash", "screams muffled", "rising strings"]
+    },
+    {
+      "vo": {
+        "en": "She jumps into the sea. Hits her head. And survives again.",
+        "ru": "Она прыгает в море. Ударяется головой. И снова выживает.",
+        "uz": "U dengizga sakraydi. Boshini uradi. Va yana tirik qoladi."
+      },
+      "location": "underwater Aegean, sunlight shafts",
+      "chars": ["violet"],
+      "framing": "underwater medium",
+      "action": "Violet plunges into the water, bubbles burst around her, she swims up toward sunlight",
+      "camera": "underwater tracking upward",
+      "motion": "bubbles, fabric floats, light caustics ripple on her",
+      "sfx": ["underwater plunge", "muffled heartbeat", "gasp on surfacing"]
+    },
+    {
+      "vo": {
+        "en": "Three sister ships. Three disasters. And she went back to sea for decades.",
+        "ru": "Три корабля-сестры. Три катастрофы. А она вернулась в море ещё на десятки лет.",
+        "uz": "Uchta egizak kema. Uchta halokat. U esa yana o'nlab yillar dengizga qaytdi."
+      },
+      "location": "ship deck at golden hour, open ocean",
+      "chars": ["violet"],
+      "framing": "medium wide",
+      "action": "Violet, older and smiling, stands at the rail of a liner at sunset, three ghostly silhouettes of the sister ships fade on the horizon",
+      "camera": "slow orbit and pull-back",
+      "motion": "wind in her hair, sunset glitter on the waves",
+      "sfx": ["ocean wind", "proud brass resolve"]
+    }
+  ]
+}

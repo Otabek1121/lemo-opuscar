@@ -1,0 +1,10 @@
+node_modules/
+out/
+stories/*/voice/
+stories/*/clips/
+stories/*/keyframes/
+stories/*/music.mp3
+assets/characters/
+assets/sfx/*.mp3
+assets/music/*.mp3
+.tts_cache/

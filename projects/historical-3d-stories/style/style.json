@@ -1,0 +1,7 @@
+{
+  "name": "Premium cinematic stylized 3D historical documentary",
+  "image_prefix": "premium stylized 3D animated historical film still, high-end feature animation character design with natural human proportions, cinematic Unreal Engine 5 lighting, global illumination, volumetric god rays, atmospheric haze, physically based materials, detailed fabric, skin pores, wood grain and stone textures, expressive realistic facial expression",
+  "image_suffix": "deep layered depth of field with foreground, midground and background, anamorphic 35mm lens look, rich teal and amber color grade, vertical 9:16 composition, subject in the upper two thirds leaving space for subtitles at the bottom",
+  "video_suffix": "Keep the same character identity, face, hair and costume as the start frame. Natural anatomy, five fingers, realistic weight and physics, cloth and hair simulation, smooth cinematic camera move, no cuts, no text",
+  "negative": "text, letters, subtitles, watermark, logo, signature, extra fingers, deformed hands, extra limbs, distorted face, plastic toy look, flat cartoon shading, anime, low poly, blurry, oversaturated, modern objects, gore, blood"
+}

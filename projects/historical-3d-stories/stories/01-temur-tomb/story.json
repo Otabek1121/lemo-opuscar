@@ -1,0 +1,318 @@
+{
+  "id": "01-temur-tomb",
+  "title": {
+    "ru": "Проклятие гробницы Темура",
+    "en": "The Curse of Temur's Tomb",
+    "uz": "Temur maqbarasi la'nati"
+  },
+  "logline": "In June 1941 Soviet scientists open Amir Temur's tomb in Samarkand; two days later Germany invades. Curse or coincidence?",
+  "facts": [
+    "The expedition to Gur-e-Amir (Samarkand) was ordered from Moscow and led by anthropologist Mikhail Gerasimov; members included writer Sadriddin Ayni; cameraman Malik Qayumov filmed it.",
+    "Excavation began on 16 June 1941; the coffin was opened around 20 June (sources say 19, 20 or 21 June).",
+    "Germany invaded the USSR on 22 June 1941 (Operation Barbarossa).",
+    "Local men reportedly showed the team an old book with a curse legend; it was a 19th-century collection of legends, and Ayni dismissed it.",
+    "The skeleton matched chronicles: a tall man (about 172 cm) with injuries to the right leg and right arm, the source of the name 'Temur the Lame'. Gerasimov later reconstructed his face.",
+    "Temur's remains were reburied with Islamic rites in late 1942; the Soviet counteroffensive at Stalingrad (Operation Uranus) began on 19 November 1942.",
+    "No curse is carved in the coffin: it held an Islamic prayer; the jade slab lists Temur's ancestry. The curse inscriptions are legend."
+  ],
+  "fact_framing": "The curse is presented as a LEGEND, the coincidence of dates as fact, and the ending states what is verified. Never claim the curse is real.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Curse_of_Timur",
+    "https://en.wikipedia.org/wiki/Mikhail_Gerasimov_(archaeologist)",
+    "https://www.wikipedia.com/wiki/Gur-i_Mir",
+    "https://www.historyhit.com/locations/guri-amir/",
+    "https://www.gw2ru.com/history/3073-timurs-curse-tomb-opening"
+  ],
+  "youtube_evidence": [
+    "https://www.youtube.com/watch?v=d9DoSBB1_vs",
+    "https://www.youtube.com/watch?v=Ahy5ZsQsy10",
+    "https://www.youtube.com/watch?v=tExEyIcxEVY",
+    "https://www.youtube.com/watch?v=Z59fPstWTXk"
+  ],
+  "characters": {
+    "gerasimov": "Soviet anthropologist, man in his early 30s, broad calm face, dark hair swept back, round wire-rim glasses, white shirt with rolled sleeves, khaki trousers, leather satchel",
+    "elder": "Uzbek elder in his 70s, long white beard, deep wrinkles, striped silk chapan robe in deep blue and gold, white turban, wooden walking staff",
+    "worker": "Uzbek excavation worker, man in his 20s, black and white doppi skullcap, sweat-stained linen shirt, strong forearms"
+  },
+  "locations": {
+    "gur_e_amir_ext": "Gur-e-Amir mausoleum in Samarkand, ribbed turquoise dome, blue and gold tile mosaics, 1941 dusty courtyard",
+    "crypt": "underground crypt of Gur-e-Amir, low vaulted brick ceiling, plain stone tombstones, oil lamps and portable electric lamps casting hard shadows, dust in the air",
+    "teahouse": "traditional Samarkand chaikhana, wooden tapchan platform, carpets, blue teapots and piyola cups, warm afternoon light through a carved wooden screen"
+  },
+  "music": "low duduk-like reed drone + frame drum pulse, rising tension, cut to silence before the reveal; warm resolve at the end",
+  "shots": [
+    {
+      "vo": {
+        "en": "In 1941, Soviet scientists opened Amir Temur's tomb.",
+        "ru": "В 1941 году советские учёные вскрыли гробницу Амира Темура.",
+        "uz": "1941-yilda sovet olimlari Amir Temur maqbarasini ochishdi."
+      },
+      "location": "crypt",
+      "chars": [
+        "worker"
+      ],
+      "framing": "extreme close-up",
+      "action": "an iron crowbar slides into the seam of a massive dark-green jade tombstone, stone dust trickles, lamp light flickers on the polished jade",
+      "camera": "slow push-in, slight handheld",
+      "motion": "the crowbar levers, a crack runs through the old mortar, dust falls in slow motion",
+      "sfx": [
+        "stone grinding",
+        "crowbar scrape",
+        "low boom hit on cut"
+      ]
+    },
+    {
+      "vo": {
+        "en": "Two days later, Germany invaded the Soviet Union.",
+        "ru": "Через два дня Германия напала на СССР.",
+        "uz": "Ikki kundan keyin Germaniya SSSRga hujum qildi."
+      },
+      "location": "border at dawn",
+      "chars": [],
+      "framing": "wide aerial",
+      "action": "a line of 1941 German tanks and trucks rolls across a misty field at dawn, red sunrise, smoke columns on the horizon",
+      "camera": "aerial drone glide forward, low over the column",
+      "motion": "tank tracks churn mud, dust and exhaust drift, distant flashes of artillery",
+      "sfx": [
+        "tank engines rumble",
+        "distant artillery",
+        "wind"
+      ]
+    },
+    {
+      "vo": {
+        "en": "Coincidence? Let's go back.",
+        "ru": "Совпадение? Вернёмся назад.",
+        "uz": "Tasodifmi? Keling, ortga qaytamiz."
+      },
+      "location": "gur_e_amir_ext",
+      "chars": [],
+      "framing": "wide establishing, low angle",
+      "action": "the turquoise ribbed dome of Gur-e-Amir glows at golden hour, swifts circle the dome",
+      "camera": "time-rewind whip then slow crane up",
+      "motion": "birds wheel around the dome, heat haze shimmers, clouds move fast as time rewinds",
+      "sfx": [
+        "tape-rewind whoosh",
+        "swifts chirping",
+        "soft wind"
+      ]
+    },
+    {
+      "vo": {
+        "en": "June 1941, Samarkand. Moscow sends an expedition led by anthropologist Mikhail Gerasimov.",
+        "ru": "Июнь 1941-го, Самарканд. Москва присылает экспедицию антрополога Михаила Герасимова.",
+        "uz": "1941-yil iyun, Samarqand. Moskvadan antropolog Mixail Gerasimov ekspeditsiyasi keladi."
+      },
+      "location": "gur_e_amir_ext",
+      "chars": [
+        "gerasimov",
+        "worker"
+      ],
+      "framing": "medium wide",
+      "action": "Gerasimov steps out of a 1940s truck in the mausoleum courtyard, workers unload wooden crates and lamps, he looks up at the dome",
+      "camera": "dolly left following Gerasimov, ends on his face",
+      "motion": "natural walk with weight, dust kicked up by boots, crates lifted with effort",
+      "sfx": [
+        "truck door slam",
+        "footsteps on gravel",
+        "crates thud"
+      ]
+    },
+    {
+      "vo": {
+        "en": "Local elders warn them: do not disturb his grave.",
+        "ru": "Местные старцы предупреждают: не тревожьте его могилу.",
+        "uz": "Mahalliy oqsoqollar ogohlantiradi: uning qabrini bezovta qilmang."
+      },
+      "location": "teahouse",
+      "chars": [
+        "elder"
+      ],
+      "framing": "close-up",
+      "action": "the elder leans forward on the tapchan, eyes fixed on camera, gently raises a hand in warning",
+      "camera": "slow push-in to eyes",
+      "motion": "steam rises from a piyola, beard moves with breath, subtle eye movement and frown",
+      "sfx": [
+        "teahouse murmur",
+        "tea pouring",
+        "low drone swell"
+      ]
+    },
+    {
+      "vo": {
+        "en": "They show an old book: whoever opens the tomb will unleash an invader more terrible than Temur.",
+        "ru": "Показывают старую книгу: кто вскроет могилу, выпустит завоевателя страшнее Темура.",
+        "uz": "Eski kitobni ko'rsatishadi: kim qabrni ochsa, Temurdan ham dahshatliroq bosqinchini uyg'otadi."
+      },
+      "location": "teahouse",
+      "chars": [
+        "elder"
+      ],
+      "framing": "insert, top-down",
+      "action": "wrinkled hands open a worn leather-bound manuscript with Persian calligraphy, the page edge glows in a shaft of sunlight",
+      "camera": "top-down slow rotate",
+      "motion": "pages turn with paper weight and flutter, dust motes float in the light shaft",
+      "sfx": [
+        "paper page turn",
+        "whispered wind",
+        "heartbeat thump"
+      ]
+    },
+    {
+      "vo": {
+        "en": "The scientists call it a legend. The work goes on.",
+        "ru": "Учёные называют это легендой. Работа продолжается.",
+        "uz": "Olimlar buni afsona deyishadi. Ish davom etadi."
+      },
+      "location": "gur_e_amir_ext",
+      "chars": [
+        "gerasimov"
+      ],
+      "framing": "medium",
+      "action": "Gerasimov smiles politely, adjusts his glasses and turns toward the mausoleum entrance, workers carry lamps inside",
+      "camera": "slow orbit around Gerasimov",
+      "motion": "natural head turn, cloth folds move, lamp cables dragged across stone",
+      "sfx": [
+        "footsteps",
+        "cables dragging",
+        "generator hum starts"
+      ]
+    },
+    {
+      "vo": {
+        "en": "Beneath the dome, they lift the heavy slab and open the coffin.",
+        "ru": "Под куполом поднимают тяжёлую плиту и открывают гроб.",
+        "uz": "Gumbaz ostida og'ir toshni ko'tarib, tobutni ochishadi."
+      },
+      "location": "crypt",
+      "chars": [
+        "worker",
+        "gerasimov"
+      ],
+      "framing": "low angle wide",
+      "action": "four workers strain with ropes and wooden levers to lift a stone slab, Gerasimov watches with a lamp, dust swirls in lamp beams",
+      "camera": "low angle slow crane up",
+      "motion": "muscles strain, ropes tighten, slab rises unevenly, dust billows realistically",
+      "sfx": [
+        "stone scraping",
+        "rope creak",
+        "men grunting",
+        "deep sub boom"
+      ]
+    },
+    {
+      "vo": {
+        "en": "The skeleton confirms the chronicles: a tall man, lame in the right leg.",
+        "ru": "Скелет подтверждает летописи: высокий мужчина, хромой на правую ногу.",
+        "uz": "Skelet yilnomalarni tasdiqlaydi: baland bo'yli, o'ng oyog'i oqsoq odam."
+      },
+      "location": "crypt",
+      "chars": [
+        "gerasimov"
+      ],
+      "framing": "close-up",
+      "action": "Gerasimov kneels, examines an old bone with a magnifying glass under lamp light, respectful and focused, no gore",
+      "camera": "rack focus from magnifier to his eyes",
+      "motion": "lamp light flickers, his breath visible in cool crypt air, careful hand movement",
+      "sfx": [
+        "lamp buzz",
+        "pencil on notebook",
+        "quiet tension drone"
+      ]
+    },
+    {
+      "vo": {
+        "en": "And on June 22, the radio announces: war.",
+        "ru": "А 22 июня радио объявляет: война.",
+        "uz": "22-iyun kuni esa radio e'lon qiladi: urush."
+      },
+      "location": "gur_e_amir_ext",
+      "chars": [
+        "worker",
+        "gerasimov"
+      ],
+      "framing": "medium wide",
+      "action": "a crowd of workers and scientists frozen in silence around a loudspeaker on a pole in the courtyard, faces in shock",
+      "camera": "slow push-in on the loudspeaker",
+      "motion": "people stop mid-movement, a cup slips from a hand, dust settles",
+      "sfx": [
+        "crackling radio static",
+        "silence",
+        "cup shatters"
+      ]
+    },
+    {
+      "vo": {
+        "en": "In 1942, Temur was returned to his tomb with full Islamic rites.",
+        "ru": "В 1942 году Темура вернули в усыпальницу по всем исламским обычаям.",
+        "uz": "1942-yilda Temur islomiy udumlarga ko'ra maqbarasiga qayta dafn etildi."
+      },
+      "location": "crypt",
+      "chars": [
+        "elder",
+        "worker"
+      ],
+      "framing": "wide symmetrical",
+      "action": "a solemn reburial: men in chapans lower a cloth-wrapped coffin into the crypt, the elder recites a prayer with palms raised",
+      "camera": "slow overhead descent",
+      "motion": "fabric sways, candle flames bend, measured respectful movement",
+      "sfx": [
+        "soft prayer murmur",
+        "candle flicker",
+        "reverb room tone"
+      ]
+    },
+    {
+      "vo": {
+        "en": "Soon after, the Red Army turned the tide at Stalingrad.",
+        "ru": "Вскоре Красная армия переломила ход битвы под Сталинградом.",
+        "uz": "Ko'p o'tmay, Qizil Armiya Stalingrad jangida burilish yasadi."
+      },
+      "location": "Stalingrad ruins in winter",
+      "chars": [],
+      "framing": "wide",
+      "action": "snow falls over ruined factory buildings, Soviet soldiers in white camouflage advance past a burned tank, flare light in the sky",
+      "camera": "tracking shot alongside soldiers",
+      "motion": "snow drifts, breath vapor, boots sink in snow, flares descend slowly",
+      "sfx": [
+        "wind and snow",
+        "distant battle",
+        "orchestral hit"
+      ]
+    },
+    {
+      "vo": {
+        "en": "The truth? There was no curse inside, only a prayer.",
+        "ru": "Правда? Внутри не было проклятия, только молитва.",
+        "uz": "Haqiqat-chi? Ichida hech qanday la'nat yo'q edi, faqat duo bor edi."
+      },
+      "location": "crypt",
+      "chars": [],
+      "framing": "macro",
+      "action": "lamp light sweeps across elegant Arabic calligraphy carved in dark stone, gold leaf glints",
+      "camera": "macro slider move across the inscription",
+      "motion": "light rakes across the carving revealing depth, dust particles drift",
+      "sfx": [
+        "music drops to single note",
+        "soft chime"
+      ]
+    },
+    {
+      "vo": {
+        "en": "Germany had planned the attack for months. But Samarkand still remembers the legend.",
+        "ru": "Германия готовила нападение месяцами. Но Самарканд до сих пор помнит эту легенду.",
+        "uz": "Hujum oylar oldin rejalashtirilgan edi. Ammo Samarqand bu afsonani hali ham eslaydi."
+      },
+      "location": "gur_e_amir_ext",
+      "chars": [],
+      "framing": "extreme wide",
+      "action": "Gur-e-Amir at night under a sky full of stars, the dome lit softly, modern Samarkand lights in the distance",
+      "camera": "slow pull-back and rise",
+      "motion": "stars twinkle, warm window lights, a gentle breeze moves trees",
+      "sfx": [
+        "night crickets",
+        "warm music resolve"
+      ]
+    }
+  ]
+}
