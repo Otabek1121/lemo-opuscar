@@ -2,6 +2,7 @@ import React from 'react';
 import {ThreeCanvas} from '@remotion/three';
 import {AbsoluteFill, Audio, interpolate, random, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {Captions} from '../../Short';
+import {Insert, Inserts} from '../Inserts';
 import {SHOTS} from './shots';
 import timelineUz from '../../../../../stories/02-yamaguchi/timeline_uz.json';
 import timelineRu from '../../../../../stories/02-yamaguchi/timeline_ru.json';
@@ -24,6 +25,23 @@ const FLASH: Record<number, (f: number, d: number) => number> = {
   5: (f) => interpolate(f, [0, 14], [1, 0], {extrapolateRight: 'clamp'}),
   10: (f, d) => { const a = Math.round(d * 0.3); return f < a - 2 ? 0 : interpolate(f, [a - 2, a, a + 5, a + 22], [0, 1, 1, 0], {extrapolateRight: 'clamp'}); },
 };
+
+/** Pop-up inserts per shot (frames are local to the shot). */
+const INSERTS: Record<number, (lang: string) => Insert[]> = {
+  2: (l) => [{type: 'flag', country: 'jp', label: l === 'uz' ? 'Yaponiya · Mitsubishi' : l === 'ru' ? 'Япония · Mitsubishi' : 'Japan · Mitsubishi', at: 8, pos: 'tr'}],
+  4: (l) => [
+    {type: 'flag', country: 'us', label: l === 'uz' ? 'AQSH · B-29 «Enola Gay»' : l === 'ru' ? 'США · B-29 «Энола Гэй»' : 'USA · B-29 "Enola Gay"', at: 8, dur: 34, pos: 'tr'},
+    {type: 'photo', src: 'stories/02-yamaguchi/inserts/enola_crew.jpg', label: l === 'uz' ? '«Enola Gay» ekipaji, 1945' : l === 'ru' ? 'Экипаж «Энола Гэй», 1945' : 'The Enola Gay crew, 1945', at: 40, dur: 74, pos: 'center', tilt: 3},
+  ],
+  7: (l) => [{type: 'route', from: l === 'uz' ? 'Xirosima' : l === 'ru' ? 'Хиросима' : 'Hiroshima', to: l === 'uz' ? 'Nagasaki' : l === 'ru' ? 'Нагасаки' : 'Nagasaki', at: 4}],
+  10: (l) => [
+    {type: 'flag', country: 'us', label: l === 'uz' ? 'AQSH · ikkinchi bomba' : l === 'ru' ? 'США · вторая бомба' : 'USA · second bomb', at: 46, pos: 'tl'},
+    {type: 'face', src: 'stories/02-yamaguchi/inserts/truman.jpg', name: l === 'uz' ? 'Garri Trumen' : l === 'ru' ? 'Гарри Трумэн' : 'Harry S. Truman', role: l === 'uz' ? 'AQSH prezidenti' : l === 'ru' ? 'президент США' : 'US President', at: 54, pos: 'tr'},
+  ],
+  11: (l) => [{type: 'photo', src: 'stories/02-yamaguchi/inserts/nagasaki_cloud.jpg', label: l === 'uz' ? 'Nagasaki, 1945-yil 9-avgust' : l === 'ru' ? 'Нагасаки, 9 августа 1945' : 'Nagasaki, August 9, 1945', at: 2, dur: 78, pos: 'center', tilt: -3}],
+  12: (l) => [{type: 'flag', country: 'jp', label: l === 'uz' ? 'Yaponiya · 2009' : l === 'ru' ? 'Япония · 2009' : 'Japan · 2009', at: 30, pos: 'tl'}],
+};
+
 const Flash: React.FC<{fn: (f: number, d: number) => number; d: number}> = ({fn, d}) => {
   const f = useCurrentFrame();
   return <AbsoluteFill style={{backgroundColor: '#fffdf6', opacity: fn(f, d)}} />;
@@ -79,6 +97,7 @@ export const YamaguchiFilm: React.FC<{lang: string}> = ({lang}) => {
             )} />
             {FLASH[s.index] ? <Flash fn={FLASH[s.index]} d={frames} /> : null}
             <Finish />
+            {INSERTS[s.index] ? <Inserts items={INSERTS[s.index](lang)} d={frames} /> : null}
             {STAMPS[s.index] ? <Stamp text={STAMPS[s.index][lang]} /> : null}
             {s.voice ? <Audio src={staticFile(s.voice)} /> : null}
             <Captions text={s.text} frames={frames} />

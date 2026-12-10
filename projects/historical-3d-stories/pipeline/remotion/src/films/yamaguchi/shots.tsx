@@ -66,7 +66,26 @@ const DraftTable: React.FC<{position: V3; rotation?: number; k: string; tilt?: n
   </group>
 );
 
-const Office: React.FC<{f: number; glow?: number; ruin?: number; tables?: boolean; dust?: number}> = ({f, glow = 0, ruin = 0, tables = true, dust = 0}) => {
+// ---------- set dressing shared by several shots ----------
+const Tree: React.FC<{position: V3; s?: number; k: string; sway?: number}> = ({position, s = 1, k, sway = 0}) => (
+  <group position={position} scale={s} rotation={[0, random(k) * 6, sway * 0.03]}>
+    <mesh position={[0, 1.1, 0]} castShadow><cylinderGeometry args={[0.1, 0.16, 2.2, 8]} /><meshStandardMaterial color="#4a3626" roughness={0.9} /></mesh>
+    {[[0, 2.6, 0, 1.1], [0.55, 2.2, 0.2, 0.75], [-0.5, 2.3, -0.15, 0.8], [0.1, 3.2, 0.1, 0.7]].map(([x, y, z, r], i) => (
+      <mesh key={i} position={[x, y, z]} castShadow><icosahedronGeometry args={[r, 1]} /><meshStandardMaterial color={['#4f7a3a', '#5e8a42', '#456e34', '#6a9648'][i]} roughness={0.85} flatShading /></mesh>
+    ))}
+  </group>
+);
+
+const NOREN = ['#2e4a7a', '#7a2e2a', '#e8e0c8', '#3a5a3a', '#6a4a2a'];
+const shopTex = (i: number) => canvasTex('noren' + i, 128, 128, (c, w, h) => {
+  c.fillStyle = NOREN[i % NOREN.length]; c.fillRect(0, 0, w, h);
+  c.fillStyle = i % NOREN.length === 2 ? '#2a2420' : '#f2ecdc';
+  c.beginPath(); c.arc(w / 2, h * 0.42, w * 0.22, 0, Math.PI * 2); c.lineWidth = 8; c.strokeStyle = c.fillStyle; c.stroke();
+  c.fillRect(w * 0.47, h * 0.3, w * 0.06, h * 0.25); c.fillRect(w * 0.36, h * 0.4, w * 0.28, h * 0.05);
+  c.fillStyle = 'rgba(0,0,0,0.25)'; for (let x = w / 3; x < w; x += w / 3) c.fillRect(x - 1, h * 0.15, 3, h);
+});
+
+const Office: React.FC<{f: number; glow?: number; ruin?: number; tables?: boolean; dust?: number; staff?: boolean; recoil?: number}> = ({f, glow = 0, ruin = 0, tables = true, dust = 0, staff = true, recoil = 0}) => {
   const floor = woodTex('floor', '#7a5a3e');
   const wall = canvasTex('owall', 256, 256, (c, w, h) => speckle(c, w, h, '#d8cdb6', ['#bfb39a', '#e8dfcc'], 4000, 'ow'), [3, 2]);
   const win = harborTex();
@@ -96,6 +115,25 @@ const Office: React.FC<{f: number; glow?: number; ruin?: number; tables?: boolea
       {tables && [[-2.6, -2.2], [0, -2.2], [2.6, -2.2], [-2.6, 0.2], [2.6, 0.2], [-2.6, 2.6], [2.6, 2.6]].map(([x, z], i) => (
         <DraftTable key={i} position={[x, 0, z]} k={'t' + i} fallen={ruin * (random('fall' + i) > 0.4 ? 1 : 0.2) * (random('fs' + i) - 0.3)} />
       ))}
+      {/* draughtsmen at the far tables */}
+      {tables && staff && !ruin && [[-2.6, -2.2, CLERK], [2.6, -2.2, CLERK2], [0, -2.2, CLERK3], [-2.6, 2.6, CLERK2], [2.6, 2.6, CLERK]].map(([x, z, look], i) => (
+        <Figure key={'st' + i} look={glow > 0.3 ? {...(look as FigureLook), shirt: '#111'} : (look as FigureLook)} position={[x as number, 0, (z as number) - 0.62]} rotation={0}
+          pose={{headPitch: 0.45 + Math.sin(f * 0.05 + i) * 0.05, armR: 0.9 + Math.sin(f * 0.17 + i * 2) * 0.1, elbowR: 0.6, armL: 0.7, elbowL: 0.8, lean: 0.25 - recoil * (1.1 + i * 0.1), breathe: Math.sin(f * 0.1 + i)}} />
+      ))}
+      {/* wall clock, filing cabinets and rolled drawings */}
+      <group position={[-5.9, 3.3, -1.5]} rotation={[0, Math.PI / 2, 0]}>
+        <mesh><cylinderGeometry args={[0.32, 0.32, 0.06, 32]} /><meshStandardMaterial color="#3d3024" /></mesh>
+        <mesh position={[0, 0, 0.035]} rotation={[Math.PI / 2, 0, 0]}><circleGeometry args={[0.27, 32]} /><meshStandardMaterial color="#f2ecdc" /></mesh>
+        <mesh position={[0.06, 0.04, 0.04]} rotation={[0, 0, -1.1]}><boxGeometry args={[0.02, 0.15, 0.01]} /><meshStandardMaterial color="#111" /></mesh>
+        <mesh position={[-0.05, 0.08, 0.045]} rotation={[0, 0, 0.6]}><boxGeometry args={[0.012, 0.2, 0.01]} /><meshStandardMaterial color="#111" /></mesh>
+      </group>
+      {[-1, 1].flatMap((sd) => [-3, -1.6, 1.6].map((z, i) => (
+        <group key={sd + ':' + i} position={[sd * 5.6, 0, z]} rotation={[ruin * 0.2 * sd, 0, ruin * random('cab' + sd + i) * 0.3]}>
+          <mesh position={[0, 0.7, 0]} castShadow receiveShadow><boxGeometry args={[0.6, 1.4, 0.9]} /><meshStandardMaterial color="#5c6a5a" metalness={0.3} roughness={0.6} /></mesh>
+          {[0.35, 0.75, 1.15].map((y) => <mesh key={y} position={[-sd * 0.305, y, 0]}><boxGeometry args={[0.01, 0.05, 0.25]} /><meshStandardMaterial color="#c8c0a8" metalness={0.8} /></mesh>)}
+          {Array.from({length: 4}, (_, r) => <mesh key={'r' + r} position={[0, 1.47, -0.3 + r * 0.2]} rotation={[0, 0, Math.PI / 2]}><cylinderGeometry args={[0.045, 0.045, 0.55, 10]} /><meshStandardMaterial color={r % 2 ? '#e9e4d2' : '#c9d6e6'} /></mesh>)}
+        </group>
+      )))}
       {glow > 0 && <pointLight position={[0, 2.1, -3.5]} color="#ffffff" intensity={glow * 400} distance={30} decay={1.2} />}
       <Dust f={f} count={dust ? 1600 : 300} box={[10, 4, 8]} center={[0, 2, 0]} color={dust ? '#cbb89a' : '#fff1d0'} size={dust ? 0.03 : 0.015} fall={0.0008} seed="od" opacity={dust ? 0.75 : 0.4} />
     </group>
@@ -156,7 +194,7 @@ const House: React.FC<{position: V3; w?: number; h?: number; dpt?: number; k: st
   );
 };
 
-const Street: React.FC<{f: number; blast?: number; sky?: string}> = ({f, blast = 0, sky = '#9fcaea'}) => {
+const Street: React.FC<{f: number; blast?: number; sky?: string; people?: boolean}> = ({f, blast = 0, sky = '#9fcaea', people = true}) => {
   const road = canvasTex('road', 256, 256, (c, w, h) => speckle(c, w, h, '#b9a888', ['#8a7a62', '#d4c6a8'], 6000, 'rd'), [6, 30]);
   const houses = useMemo(() => Array.from({length: 18}, (_, i) => ({x: (i % 2 ? 1 : -1) * (4.6 + random('hx' + i) * 0.6), z: 6 - Math.floor(i / 2) * 4.2, w: 2.8 + random('hw' + i), h: 2.3 + random('hh' + i) * 1.4, k: 'h'.repeat(1 + (i % 3)) + i})), []);
   return (
@@ -171,6 +209,24 @@ const Street: React.FC<{f: number; blast?: number; sky?: string}> = ({f, blast =
       {houses.map((h, i) => {
         const shake = blast * (Math.sin(f * 2.1 + i) * 0.06);
         return <House key={i} position={[h.x + shake, 0, h.z]} w={h.w} h={h.h} k={h.k} lift={blast * random('lf' + i) * 0.6} />;
+      })}
+      {/* shop curtains, lanterns and street trees */}
+      {houses.map((h, i) => i % 3 === 2 ? null : (
+        <group key={'shop' + i} position={[h.x - Math.sign(h.x) * 1.52, 0, h.z]} rotation={[0, Math.sign(h.x) * Math.PI / 2, blast * Math.sin(f + i) * 0.3]}>
+          <mesh position={[0, 1.75 + Math.sin(f * 0.07 + i) * 0.01, 0]} rotation={[Math.sin(f * 0.06 + i) * 0.05 + blast * 0.8, 0, 0]}><planeGeometry args={[1.5, 0.8]} /><meshStandardMaterial map={shopTex(i)} side={THREE.DoubleSide} roughness={0.9} /></mesh>
+          {i % 2 === 0 && <mesh position={[0.95, 2.25, 0.2]}><capsuleGeometry args={[0.13, 0.22, 6, 12]} /><meshStandardMaterial color="#d84a2a" emissive="#ff7a3a" emissiveIntensity={0.25} roughness={0.6} /></mesh>}
+        </group>
+      ))}
+      {[-3.1, 3.1].flatMap((x) => (x < 0 ? [-10, -18] : [6, -2, -10, -18]).map((z, i) => <Tree key={'tr' + x + z} position={[x, 0, z + (x > 0 ? 2 : 0)]} s={0.9 + random('ts' + x + i) * 0.3} k={'tr' + x + i} sway={Math.sin(f * 0.05 + i) + blast * 20} />))}
+      {/* wires between the poles */}
+      {[-3.6, 3.6].map((x) => <mesh key={'w' + x} position={[x, 5.6, -10]}><boxGeometry args={[0.015, 0.015, 24]} /><meshStandardMaterial color="#222" /></mesh>)}
+      {[2, -6, -14, -22].map((z) => <mesh key={'wx' + z} position={[0, 5.7, z]}><boxGeometry args={[7.2, 0.015, 0.015]} /><meshStandardMaterial color="#222" /></mesh>)}
+      {/* passers-by */}
+      {people && !blast && Array.from({length: 8}, (_, i) => {
+        const dir = i % 2 ? 1 : -1;
+        const z = ((random('pz' + i) * 30 + f * 0.035 * dir) % 30 + 30) % 30 - 22;
+        const look: FigureLook = {shirt: ['#f2f0ea', '#4a5a7a', '#c9b48a', '#7a3a2a', '#e8e4d8'][i % 5], trousers: ['#2a2a34', '#5a4a3a', '#3a3a3e'][i % 3], hair: '#141210', skin: ['#e0b48c', '#d4a77e', '#c99a72'][i % 3], height: 1.55 + random('ph' + i) * 0.2};
+        return <Figure key={'p' + i} look={look} position={[(i % 4 < 2 ? -1 : 1) * (2.3 + random('px' + i) * 0.9), 0, z]} rotation={dir > 0 ? 0 : Math.PI} pose={{walk: f * 0.3 + i * 1.7, headYaw: Math.sin(f * 0.02 + i) * 0.2}} />;
       })}
       {/* power poles */}
       {[-3.6, 3.6].flatMap((x) => [2, -6, -14, -22].map((z) => (
@@ -330,6 +386,13 @@ export const S7: React.FC<ShotProps> = ({f, d}) => {
       {[-0.7, 0.7].map((x) => <mesh key={x} position={[x, 0.33, 0]}><boxGeometry args={[0.08, 0.06, 300]} /><meshStandardMaterial color="#6a6a6e" metalness={0.8} /></mesh>)}
       {/* distant hills */}
       {Array.from({length: 7}, (_, i) => <mesh key={i} position={[-60 + i * 22, 0, -120 - random('hl' + i) * 30]}><sphereGeometry args={[30 + random('hr' + i) * 15, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2]} /><meshStandardMaterial color="#5a7a5a" roughness={1} /></mesh>)}
+      {Array.from({length: 10}, (_, i) => {
+        const side = i % 2 ? 1 : -1; const z = 30 - i * 9;
+        return <group key={'farm' + i}>
+          <Tree position={[side * (9 + random('ft' + i) * 8), 0, z]} s={1.4} k={'ft' + i} sway={Math.sin(f * 0.04 + i)} />
+          {i % 3 === 0 && <House position={[side * (16 + random('fh' + i) * 6), 0, z - 3]} w={4} h={2.2} dpt={3} k={'f'.repeat(1 + (i % 3)) + i} rot={random('fr' + i)} />}
+        </group>;
+      })}
       <Train z={trainZ} f={f} />
     </>
   );
@@ -381,7 +444,7 @@ export const S10: React.FC<ShotProps> = ({f, d}) => {
   return (
     <>
       <CameraRig t={0} from={[0, 1.8, 6.2]} to={[0, 1.8, 6.2]} look={[0, 1.6, -2]} fov={42} f={f} shake={after > 0 ? 0.06 * (1 - after * 0.6) : 0} seed="b2" />
-      <Office f={f} glow={glow + (f >= flashAt ? 0.15 : 0)} />
+      <Office f={f} glow={glow + (f >= flashAt ? 0.15 : 0)} recoil={after} />
       <Figure look={{...YAMA_HURT, shirt: glow > 0.3 ? '#111' : YAMA.shirt}} position={[-0.6, 0, 0.8]} rotation={0.4} pose={{armR: 1.1, elbowR: 0.8, lean: -after * 0.9}} />
       <Figure look={{...BOSS, shirt: glow > 0.3 ? '#111' : BOSS.shirt}} position={[0.6, 0, 0.9]} rotation={-0.5} pose={{armL: 0.9, elbowL: 1.6, lean: -after * 0.7, armR: after * 2}} />
       {/* blueprints blown into the air */}
@@ -494,6 +557,20 @@ export const S13: React.FC<ShotProps> = ({f, d}) => {
       {/* hills and a modern city line */}
       {Array.from({length: 8}, (_, i) => <mesh key={i} position={[-80 + i * 24, 0, -70 - random('nh' + i) * 20]}><sphereGeometry args={[18 + random('nr' + i) * 10, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2]} /><meshStandardMaterial color="#4a3a4a" roughness={1} /></mesh>)}
       {Array.from({length: 30}, (_, i) => <mesh key={'b' + i} position={[-40 + i * 2.8, 2 + random('bh' + i) * 3, -50]}><boxGeometry args={[2, 4 + random('bh' + i) * 6, 2]} /><meshStandardMaterial color="#3a2e3a" emissive="#ffb060" emissiveIntensity={random('be' + i) > 0.6 ? 0.3 : 0} /></mesh>)}
+      {/* fishing boats and a ferry heading out */}
+      {[[-9, -22, 1.4, 0.3], [7, -30, 1.0, -0.2], [-2, -40, 2.4, 0.1]].map(([x, z, sc, r], i) => (
+        <group key={'boat' + i} position={[x + f * 0.01 * (i % 2 ? -1 : 1), Math.sin(f * 0.05 + i) * 0.05, z]} rotation={[0, r + Math.PI / 2, Math.sin(f * 0.04 + i) * 0.03]} scale={sc}>
+          <mesh position={[0, 0.25, 0]} castShadow><boxGeometry args={[3, 0.5, 1]} /><meshStandardMaterial color={i === 2 ? '#e8e4dc' : '#3a2a22'} roughness={0.6} /></mesh>
+          <mesh position={[-0.3, 0.75, 0]}><boxGeometry args={[1.1, 0.6, 0.8]} /><meshStandardMaterial color="#f2ece0" emissive="#ffc070" emissiveIntensity={0.25} /></mesh>
+          <mesh position={[0.6, 1.4, 0]}><cylinderGeometry args={[0.03, 0.03, 1.8, 6]} /><meshStandardMaterial color="#2a2420" /></mesh>
+        </group>
+      ))}
+      {/* gulls */}
+      {Array.from({length: 6}, (_, i) => (
+        <group key={'gull' + i} position={[(random('gx' + i) - 0.5) * 16 + f * 0.03, 5 + random('gy' + i) * 4 + Math.sin(f * 0.03 + i) * 0.4, -10 - random('gz' + i) * 15]}>
+          {[-1, 1].map((sd) => <mesh key={sd} position={[sd * 0.22, 0, 0]} rotation={[0, 0, sd * (0.3 + Math.sin(f * 0.3 + i) * 0.4)]}><boxGeometry args={[0.45, 0.02, 0.1]} /><meshBasicMaterial color="#2a2028" /></mesh>)}
+        </group>
+      ))}
       {Array.from({length: 14}, (_, i) => (
         <Crane key={i} position={[(random('cx' + i) - 0.5) * 5, 0.08 + Math.sin(f * 0.05 + i) * 0.03, 1.8 - random('cz' + i) * 6 - f * 0.002]} rot={random('cr' + i) * 6} color={colors[i % colors.length]} flap={Math.sin(f * 0.04 + i) * 0.05} />
       ))}
