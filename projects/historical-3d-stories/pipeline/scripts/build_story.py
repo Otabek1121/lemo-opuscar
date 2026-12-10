@@ -95,7 +95,7 @@ def build(story_id):
          open(d / "prompts" / "videos.jsonl", "w", encoding="utf-8") as fv:
         for i, s in enumerate(story["shots"], 1):
             fi.write(json.dumps({"shot": i, "file": f"keyframes/shot-{i:02d}.png",
-                                 "refs": [f"../../assets/characters/{story_id}/{c}.png" for c in s["chars"]],
+                                 "refs": [f"assets/characters/{story_id}/{c}.png" for c in s["chars"]],
                                  "prompt": image_prompt(story, s),
                                  "negative": STYLE["negative"]}, ensure_ascii=False) + "\n")
             fv.write(json.dumps({"shot": i, "start_frame": f"keyframes/shot-{i:02d}.png",
@@ -134,11 +134,11 @@ def build(story_id):
                 ct += cd
             t += dur
         totals[lang] = round(t, 1)
-        music = d / "music.mp3"
+        music = d / f"music_{lang}.mp3"
         (d / f"timeline_{lang}.json").write_text(json.dumps({
             "id": story_id, "lang": lang, "title": story["title"][lang], "fps": FPS,
-            "durationInFrames": int(round(t * FPS)) + FPS // 2,
-            "music": f"stories/{story_id}/music.mp3" if music.exists() else None,
+            "durationInFrames": int(round(t * FPS)),
+            "music": f"stories/{story_id}/music_{lang}.mp3" if music.exists() else None,
             "shots": shots}, ensure_ascii=False, indent=1), encoding="utf-8")
         (d / "subs" / f"{lang}.srt").write_text("\n".join(srt), encoding="utf-8")
 
