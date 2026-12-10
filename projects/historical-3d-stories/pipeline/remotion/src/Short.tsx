@@ -28,7 +28,7 @@ const chunk = (text: string, max = 32): string[] => {
   return out;
 };
 
-const Captions: React.FC<{text: string; frames: number}> = ({text, frames}) => {
+export const Captions: React.FC<{text: string; frames: number}> = ({text, frames}) => {
   const frame = useCurrentFrame();
   const chunks = chunk(text);
   const total = chunks.reduce((a, c) => a + c.length, 0) || 1;

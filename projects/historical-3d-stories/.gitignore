@@ -3,7 +3,7 @@ out/
 stories/*/voice/
 stories/*/clips/
 stories/*/keyframes/
-stories/*/music.mp3
+stories/*/music_*.mp3
 assets/characters/
 assets/sfx/*.mp3
 assets/music/*.mp3

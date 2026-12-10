@@ -74,6 +74,19 @@ sh pipeline/scripts/post.sh out/01-temur-tomb_uz.mp4   # → out/01-temur-tomb_u
 
 Если Remotion не находит Chrome: `REMOTION_CHROME=/путь/к/chrome npm run render -- ...`.
 
+## Фильм целиком кодом (бесплатно, без ИИ-генерации)
+
+Для истории 01 готов полный 3D-фильм, сделанный кодом: Three.js внутри Remotion (`pipeline/remotion/src/films/`).
+`kit.tsx` содержит общие детали: камеру, фигурки персонажей, купол Гур-Эмир, свет, пыль и текстуры. В `temur/shots.tsx` лежат 14 кадров.
+Музыку и звуки генерирует `pipeline/scripts/score.py` (только numpy, без сэмплов).
+
+Одна команда на Mac (голос Gapiring m1, тайминг, музыка, рендер, финальный FFmpeg):
+```bash
+sh pipeline/scripts/make_film.sh 01-temur-tomb uz     # → out/01-temur-tomb_uz_final.mp4
+```
+Превью и правка кадров: `cd pipeline/remotion && npm run studio`, композиция `Film-temur-uz`.
+Быстрые кадры для проверки: `node stills.mjs Film-temur-uz uz 0.4` (в `/tmp/stills`).
+
 ## Как сделать новую историю
 
 1. Скопируй любую папку `stories/<id>/`, переименуй, оставь только `story.json`.
