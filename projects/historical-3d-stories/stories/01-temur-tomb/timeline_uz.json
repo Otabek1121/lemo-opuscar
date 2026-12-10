@@ -4,7 +4,7 @@
  "title": "Temur maqbarasi la'nati",
  "fps": 30,
  "durationInFrames": 1761,
- "music": "stories/01-temur-tomb/music_uz.mp3",
+ "music": null,
  "shots": [
   {
    "index": 1,
