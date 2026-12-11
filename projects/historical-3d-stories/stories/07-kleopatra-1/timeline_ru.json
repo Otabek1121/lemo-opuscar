@@ -1,0 +1,186 @@
+{
+ "id": "07-kleopatra-1",
+ "lang": "ru",
+ "title": "Клеопатра. Серия 1: Царица в ковре",
+ "fps": 30,
+ "durationInFrames": 1115,
+ "music": null,
+ "shots": [
+  {
+   "index": 1,
+   "start": 0.0,
+   "duration": 4.8,
+   "text": "Серия 1. 18-летняя девушка взошла на трон — и вышла замуж за родного брата!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close",
+    "camera": "",
+    "action": "young queen in gold collar and black bob hair turns to camera, throne room"
+   },
+   "sfx": []
+  },
+  {
+   "index": 2,
+   "start": 4.8,
+   "duration": 2.61,
+   "text": "Это Клеопатра. Последняя царица Египта.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "",
+    "action": "pyramids and the Nile at sunset, she stands on a royal barge"
+   },
+   "sfx": []
+  },
+  {
+   "index": 3,
+   "start": 7.41,
+   "duration": 4.37,
+   "text": "Она говорила на девяти языках. Первая в династии выучила египетский.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": "scrolls fly around her, letters of many alphabets glow"
+   },
+   "sfx": []
+  },
+  {
+   "index": 4,
+   "start": 11.78,
+   "duration": 3.52,
+   "text": "Но брат Птолемей и его советники выгнали её из дворца.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": "boy king on the throne points, guards push her out"
+   },
+   "sfx": []
+  },
+  {
+   "index": 5,
+   "start": 15.3,
+   "duration": 1.95,
+   "text": "Она собрала армию в пустыне.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "",
+    "action": "dunes, torches, soldiers gather behind her"
+   },
+   "sfx": []
+  },
+  {
+   "index": 6,
+   "start": 17.25,
+   "duration": 4.8,
+   "text": "И тут в Александрию прибыл самый могущественный человек Рима — Юлий Цезарь!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "",
+    "action": "Roman galleys pass the Pharos lighthouse, Caesar in red cloak"
+   },
+   "sfx": []
+  },
+  {
+   "index": 7,
+   "start": 22.05,
+   "duration": 2.92,
+   "text": "У ворот дворца стража брата. Войдёт — умрёт.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": "night, guards with spears at palace gates"
+   },
+   "sfx": []
+  },
+  {
+   "index": 8,
+   "start": 24.97,
+   "duration": 1.95,
+   "text": "И она сделала невероятное...",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close",
+    "camera": "",
+    "action": "small boat at night, a rolled carpet"
+   },
+   "sfx": []
+  },
+  {
+   "index": 9,
+   "start": 26.92,
+   "duration": 3.34,
+   "text": "Её завернули в ковёр и внесли прямо в покои Цезаря!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": "servant carries a rolled carpet past guards"
+   },
+   "sfx": []
+  },
+  {
+   "index": 10,
+   "start": 30.26,
+   "duration": 2.37,
+   "text": "Ковёр развернулся... Цезарь застыл.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close",
+    "camera": "",
+    "action": "carpet unrolls, she rises, Caesar stunned"
+   },
+   "sfx": []
+  },
+  {
+   "index": 11,
+   "start": 32.63,
+   "duration": 4.55,
+   "text": "Но в ту же ночь брат уже готовил её смерть... Продолжение во 2-й серии!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close",
+    "camera": "",
+    "action": "boy king's face in torchlight, dagger; title 2-qism"
+   },
+   "sfx": []
+  }
+ ]
+}

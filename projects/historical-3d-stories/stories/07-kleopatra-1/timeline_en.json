@@ -1,0 +1,186 @@
+{
+ "id": "07-kleopatra-1",
+ "lang": "en",
+ "title": "Cleopatra. Part 1: The Queen in the Carpet",
+ "fps": 30,
+ "durationInFrames": 1277,
+ "music": null,
+ "shots": [
+  {
+   "index": 1,
+   "start": 0.0,
+   "duration": 4.73,
+   "text": "Part 1. An 18-year-old girl took the throne — and married her own brother!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close",
+    "camera": "",
+    "action": "young queen in gold collar and black bob hair turns to camera, throne room"
+   },
+   "sfx": []
+  },
+  {
+   "index": 2,
+   "start": 4.73,
+   "duration": 2.86,
+   "text": "This is Cleopatra. The last queen of Egypt.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "",
+    "action": "pyramids and the Nile at sunset, she stands on a royal barge"
+   },
+   "sfx": []
+  },
+  {
+   "index": 3,
+   "start": 7.59,
+   "duration": 4.43,
+   "text": "She spoke nine languages, the first of her dynasty to learn Egyptian.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": "scrolls fly around her, letters of many alphabets glow"
+   },
+   "sfx": []
+  },
+  {
+   "index": 4,
+   "start": 12.02,
+   "duration": 4.43,
+   "text": "But her brother Ptolemy and his advisers drove her out of the palace.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": "boy king on the throne points, guards push her out"
+   },
+   "sfx": []
+  },
+  {
+   "index": 5,
+   "start": 16.45,
+   "duration": 2.25,
+   "text": "She raised an army in the desert.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "",
+    "action": "dunes, torches, soldiers gather behind her"
+   },
+   "sfx": []
+  },
+  {
+   "index": 6,
+   "start": 18.7,
+   "duration": 4.67,
+   "text": "Then the most powerful man in Rome arrived in Alexandria — Julius Caesar!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "",
+    "action": "Roman galleys pass the Pharos lighthouse, Caesar in red cloak"
+   },
+   "sfx": []
+  },
+  {
+   "index": 7,
+   "start": 23.37,
+   "duration": 4.37,
+   "text": "Her brother's guards at the palace gates. If she walks in, she dies.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": "night, guards with spears at palace gates"
+   },
+   "sfx": []
+  },
+  {
+   "index": 8,
+   "start": 27.74,
+   "duration": 2.13,
+   "text": "And she did the unbelievable...",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close",
+    "camera": "",
+    "action": "small boat at night, a rolled carpet"
+   },
+   "sfx": []
+  },
+  {
+   "index": 9,
+   "start": 29.87,
+   "duration": 4.43,
+   "text": "She was rolled into a carpet and carried straight into Caesar's room!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": "servant carries a rolled carpet past guards"
+   },
+   "sfx": []
+  },
+  {
+   "index": 10,
+   "start": 34.3,
+   "duration": 2.43,
+   "text": "The carpet unrolled... Caesar froze.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close",
+    "camera": "",
+    "action": "carpet unrolls, she rises, Caesar stunned"
+   },
+   "sfx": []
+  },
+  {
+   "index": 11,
+   "start": 36.73,
+   "duration": 5.83,
+   "text": "But that same night her brother was already plotting her death... To be continued in part 2!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close",
+    "camera": "",
+    "action": "boy king's face in torchlight, dagger; title 2-qism"
+   },
+   "sfx": []
+  }
+ ]
+}

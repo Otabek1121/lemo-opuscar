@@ -1,0 +1,224 @@
+{
+ "id": "07-kleopatra-1",
+ "series": "kleopatra",
+ "episode": 1,
+ "title": {
+  "uz": "Kleopatra. 1-qism: Gilamdagi malika",
+  "ru": "Клеопатра. Серия 1: Царица в ковре",
+  "en": "Cleopatra. Part 1: The Queen in the Carpet"
+ },
+ "logline": "Cleopatra, queen at 18, is driven out by her brother, raises an army, and has herself smuggled to Caesar in a carpet.",
+ "facts": [
+  "Cleopatra VII became queen in 51 BC at about 18, co-ruling with her brother Ptolemy XIII, whom by Ptolemaic custom she married.",
+  "Plutarch says she spoke many languages and was the first of her dynasty to learn Egyptian (ancient sources list about nine).",
+  "Ptolemy XIII's court (Pothinus, Achillas) drove her out in 49/48 BC; she raised an army in Syria / on the eastern border.",
+  "Julius Caesar arrived in Alexandria in 48 BC after Pompey's death.",
+  "Plutarch: Apollodorus the Sicilian carried her into the palace wrapped in a bedding sack; the popular version says a carpet.",
+  "Pothinus plotted against Caesar and Cleopatra soon after; the Alexandrian War followed."
+ ],
+ "fact_framing": "The carpet is the popular version of Plutarch's bedding sack; tell it as the famous story. No gore.",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Cleopatra",
+  "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar*.html"
+ ],
+ "youtube_evidence": [
+  "Cleopatra smuggled to Caesar in a carpet Short: 6M views",
+  "Crazy facts about Cleopatra Short: 21M views",
+  "10 weird facts about Cleopatra: 14M views"
+ ],
+ "characters": {
+  "kleopatra": "young queen, black straight bob, gold collar, white linen dress, gold diadem with cobra",
+  "ptolemy": "boy king, 13, blue-and-gold nemes headdress",
+  "caesar": "Roman general, 52, short grey hair, steel cuirass, red cloak",
+  "guard": "Egyptian guard, spear, linen kilt"
+ },
+ "locations": {
+  "palace": "Ptolemaic throne hall, columns with lotus capitals, braziers",
+  "nile": "Nile at sunset, pyramids",
+  "library": "Library of Alexandria scrolls",
+  "desert": "dunes at night, torches",
+  "harbor": "Alexandria harbor, Pharos lighthouse",
+  "gate": "palace gates at night",
+  "boat": "small boat, night sea",
+  "caesar_room": "palace chamber, lamps"
+ },
+ "music": "dark Egyptian drones, frame drum, oud motif, tension rise at the end",
+ "shots": [
+  {
+   "vo": {
+    "uz": "1-qism. 18 yoshli qiz taxtga chiqdi — va o'z ukasiga turmushga chiqdi!",
+    "ru": "Серия 1. 18-летняя девушка взошла на трон — и вышла замуж за родного брата!",
+    "en": "Part 1. An 18-year-old girl took the throne — and married her own brother!"
+   },
+   "location": "palace",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "close",
+   "action": "young queen in gold collar and black bob hair turns to camera, throne room",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "Bu — Kleopatra. Misrning so'nggi malikasi.",
+    "ru": "Это Клеопатра. Последняя царица Египта.",
+    "en": "This is Cleopatra. The last queen of Egypt."
+   },
+   "location": "nile",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "wide",
+   "action": "pyramids and the Nile at sunset, she stands on a royal barge",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "U to'qqiz tilda gapirardi. Sulolasida misr tilini o'rgangan birinchi hukmdor edi.",
+    "ru": "Она говорила на девяти языках. Первая в династии выучила египетский.",
+    "en": "She spoke nine languages, the first of her dynasty to learn Egyptian."
+   },
+   "location": "library",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "medium",
+   "action": "scrolls fly around her, letters of many alphabets glow",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "Ammo ukasi Ptolemey va uning maslahatchilari uni saroydan haydab chiqarishdi.",
+    "ru": "Но брат Птолемей и его советники выгнали её из дворца.",
+    "en": "But her brother Ptolemy and his advisers drove her out of the palace."
+   },
+   "location": "palace",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "medium",
+   "action": "boy king on the throne points, guards push her out",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "U cho'lda qo'shin to'pladi.",
+    "ru": "Она собрала армию в пустыне.",
+    "en": "She raised an army in the desert."
+   },
+   "location": "desert",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "wide",
+   "action": "dunes, torches, soldiers gather behind her",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "Shu payt Iskandariyaga Rimning eng qudratli odami keldi — Yuliy Sezar!",
+    "ru": "И тут в Александрию прибыл самый могущественный человек Рима — Юлий Цезарь!",
+    "en": "Then the most powerful man in Rome arrived in Alexandria — Julius Caesar!"
+   },
+   "location": "harbor",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "wide",
+   "action": "Roman galleys pass the Pharos lighthouse, Caesar in red cloak",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "Saroy darvozasida ukasining askarlari. Kirsa — o'ladi.",
+    "ru": "У ворот дворца стража брата. Войдёт — умрёт.",
+    "en": "Her brother's guards at the palace gates. If she walks in, she dies."
+   },
+   "location": "gate",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "medium",
+   "action": "night, guards with spears at palace gates",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "Va u aql bovar qilmas ishni qildi...",
+    "ru": "И она сделала невероятное...",
+    "en": "And she did the unbelievable..."
+   },
+   "location": "boat",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "close",
+   "action": "small boat at night, a rolled carpet",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "O'zini gilamga o'ratib, to'g'ri Sezarning xonasiga olib kirishdi!",
+    "ru": "Её завернули в ковёр и внесли прямо в покои Цезаря!",
+    "en": "She was rolled into a carpet and carried straight into Caesar's room!"
+   },
+   "location": "caesar_room",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "medium",
+   "action": "servant carries a rolled carpet past guards",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "Gilam ochildi... Sezar hayratdan qotib qoldi.",
+    "ru": "Ковёр развернулся... Цезарь застыл.",
+    "en": "The carpet unrolled... Caesar froze."
+   },
+   "location": "caesar_room",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "close",
+   "action": "carpet unrolls, she rises, Caesar stunned",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "Ammo o'sha kecha ukasi uning o'limini rejalashtirardi... Davomi — 2-qismda!",
+    "ru": "Но в ту же ночь брат уже готовил её смерть... Продолжение во 2-й серии!",
+    "en": "But that same night her brother was already plotting her death... To be continued in part 2!"
+   },
+   "location": "gate",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "close",
+   "action": "boy king's face in torchlight, dagger; title 2-qism",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  }
+ ]
+}

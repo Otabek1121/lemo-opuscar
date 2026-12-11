@@ -1,0 +1,186 @@
+{
+ "id": "07-kleopatra-1",
+ "lang": "uz",
+ "title": "Kleopatra. 1-qism: Gilamdagi malika",
+ "fps": 30,
+ "durationInFrames": 1286,
+ "music": null,
+ "shots": [
+  {
+   "index": 1,
+   "start": 0.0,
+   "duration": 4.62,
+   "text": "1-qism. 18 yoshli qiz taxtga chiqdi — va o'z ukasiga turmushga chiqdi!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close",
+    "camera": "",
+    "action": "young queen in gold collar and black bob hair turns to camera, throne room"
+   },
+   "sfx": []
+  },
+  {
+   "index": 2,
+   "start": 4.62,
+   "duration": 2.88,
+   "text": "Bu — Kleopatra. Misrning so'nggi malikasi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "",
+    "action": "pyramids and the Nile at sunset, she stands on a royal barge"
+   },
+   "sfx": []
+  },
+  {
+   "index": 3,
+   "start": 7.5,
+   "duration": 5.31,
+   "text": "U to'qqiz tilda gapirardi. Sulolasida misr tilini o'rgangan birinchi hukmdor edi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": "scrolls fly around her, letters of many alphabets glow"
+   },
+   "sfx": []
+  },
+  {
+   "index": 4,
+   "start": 12.81,
+   "duration": 5.06,
+   "text": "Ammo ukasi Ptolemey va uning maslahatchilari uni saroydan haydab chiqarishdi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": "boy king on the throne points, guards push her out"
+   },
+   "sfx": []
+  },
+  {
+   "index": 5,
+   "start": 17.87,
+   "duration": 1.94,
+   "text": "U cho'lda qo'shin to'pladi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "",
+    "action": "dunes, torches, soldiers gather behind her"
+   },
+   "sfx": []
+  },
+  {
+   "index": 6,
+   "start": 19.81,
+   "duration": 4.62,
+   "text": "Shu payt Iskandariyaga Rimning eng qudratli odami keldi — Yuliy Sezar!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "",
+    "action": "Roman galleys pass the Pharos lighthouse, Caesar in red cloak"
+   },
+   "sfx": []
+  },
+  {
+   "index": 7,
+   "start": 24.43,
+   "duration": 3.62,
+   "text": "Saroy darvozasida ukasining askarlari. Kirsa — o'ladi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": "night, guards with spears at palace gates"
+   },
+   "sfx": []
+  },
+  {
+   "index": 8,
+   "start": 28.05,
+   "duration": 2.5,
+   "text": "Va u aql bovar qilmas ishni qildi...",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close",
+    "camera": "",
+    "action": "small boat at night, a rolled carpet"
+   },
+   "sfx": []
+  },
+  {
+   "index": 9,
+   "start": 30.55,
+   "duration": 4.31,
+   "text": "O'zini gilamga o'ratib, to'g'ri Sezarning xonasiga olib kirishdi!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": "servant carries a rolled carpet past guards"
+   },
+   "sfx": []
+  },
+  {
+   "index": 10,
+   "start": 34.86,
+   "duration": 3.06,
+   "text": "Gilam ochildi... Sezar hayratdan qotib qoldi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close",
+    "camera": "",
+    "action": "carpet unrolls, she rises, Caesar stunned"
+   },
+   "sfx": []
+  },
+  {
+   "index": 11,
+   "start": 37.92,
+   "duration": 4.94,
+   "text": "Ammo o'sha kecha ukasi uning o'limini rejalashtirardi... Davomi — 2-qismda!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close",
+    "camera": "",
+    "action": "boy king's face in torchlight, dagger; title 2-qism"
+   },
+   "sfx": []
+  }
+ ]
+}
