@@ -14,7 +14,7 @@ const smooth = (x: number) => { const t = clamp01(x); return t * t * (3 - 2 * t)
 const SAND = '#d8b47a', STONE = '#e6d2a8', GOLD = '#e0b04a', LAPIS = '#1f4fa0', TURQ = '#1aa3a8', RED = '#a01818', NILE = '#1d5a78';
 
 // ---------- shared pieces ----------
-const Sky: React.FC<{top: string; low: string; mid?: string}> = ({top, low, mid}) => {
+export const Sky: React.FC<{top: string; low: string; mid?: string}> = ({top, low, mid}) => {
   const mat = useMemo(() => new THREE.ShaderMaterial({
     side: THREE.BackSide, depthWrite: false, fog: false,
     uniforms: {top: {value: new THREE.Color(top)}, low: {value: new THREE.Color(low)}, mid: {value: new THREE.Color(mid ?? top)}},
@@ -24,7 +24,7 @@ const Sky: React.FC<{top: string; low: string; mid?: string}> = ({top, low, mid}
   return <mesh material={mat}><sphereGeometry args={[300, 32, 16]} /></mesh>;
 };
 
-const Stars: React.FC<{n?: number; on?: number}> = ({n = 900, on = 1}) => {
+export const Stars: React.FC<{n?: number; on?: number}> = ({n = 900, on = 1}) => {
   const geo = useMemo(() => {
     const p = new Float32Array(n * 3);
     for (let i = 0; i < n; i++) { const a = random('sa' + i) * Math.PI * 2, e = 0.08 + random('se' + i) * 1.3; p.set([Math.cos(a) * Math.cos(e) * 250, Math.sin(e) * 250, Math.sin(a) * Math.cos(e) * 250], i * 3); }
@@ -33,7 +33,7 @@ const Stars: React.FC<{n?: number; on?: number}> = ({n = 900, on = 1}) => {
   return <points geometry={geo}><pointsMaterial color="#fff6dc" size={2} sizeAttenuation={false} transparent opacity={on} fog={false} /></points>;
 };
 
-const Fire: React.FC<{position: V3; f: number; power?: number; s?: number}> = ({position, f, power = 1, s = 1}) => (
+export const Fire: React.FC<{position: V3; f: number; power?: number; s?: number}> = ({position, f, power = 1, s = 1}) => (
   <group position={position} scale={s}>
     {[0, 1, 2, 3].map((i) => {
       const h = 0.35 + 0.15 * Math.sin(f * 0.6 + i * 1.7) * Math.sin(f * 0.23 + i);
@@ -44,7 +44,7 @@ const Fire: React.FC<{position: V3; f: number; power?: number; s?: number}> = ({
 );
 
 /** Brazier: a bronze bowl on a stand with fire. */
-const Brazier: React.FC<{position: V3; f: number; power?: number}> = ({position, f, power = 1}) => (
+export const Brazier: React.FC<{position: V3; f: number; power?: number}> = ({position, f, power = 1}) => (
   <group position={position}>
     <mesh position={[0, 0.5, 0]}><cylinderGeometry args={[0.05, 0.12, 1, 8]} /><T c="#6a4a24" /></mesh>
     <mesh position={[0, 1.05, 0]}><cylinderGeometry args={[0.28, 0.12, 0.18, 16]} /><T c="#b07a30" /></mesh>
@@ -57,7 +57,7 @@ const lotusTex = () => canvasTex('lotus', 256, 512, (c, w, h) => {
   for (let i = 0; i < 12; i++) { c.fillStyle = i % 3 === 0 ? LAPIS : i % 3 === 1 ? '#c9452a' : TURQ; c.fillRect(0, 40 + i * 36, w, 10); }
   c.fillStyle = GOLD; c.fillRect(0, 0, w, 24); c.fillRect(0, h - 24, w, 24);
 });
-const Column: React.FC<{position: V3; h?: number}> = ({position, h = 6}) => {
+export const Column: React.FC<{position: V3; h?: number}> = ({position, h = 6}) => {
   const tex = useMemo(() => lotusTex(), []);
   return (
     <group position={position}>
@@ -69,7 +69,7 @@ const Column: React.FC<{position: V3; h?: number}> = ({position, h = 6}) => {
 };
 
 /** The Ptolemaic throne hall: lotus columns, a wall with a winged sun, braziers, red-and-gold floor runner. */
-const Palace: React.FC<{f: number; dark?: number; throne?: boolean}> = ({f, dark = 0, throne = true}) => (
+export const Palace: React.FC<{f: number; dark?: number; throne?: boolean}> = ({f, dark = 0, throne = true}) => (
   <>
     <mesh rotation={[-Math.PI / 2, 0, 0]} receiveShadow><planeGeometry args={[40, 40]} /><T c="#c8b088" /></mesh>
     <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.01, 0]} receiveShadow><planeGeometry args={[2.2, 30]} /><T c="#8a1c1c" /></mesh>
@@ -91,11 +91,11 @@ const Palace: React.FC<{f: number; dark?: number; throne?: boolean}> = ({f, dark
   </>
 );
 
-const Pyramid: React.FC<{position: V3; s: number}> = ({position, s}) => (
+export const Pyramid: React.FC<{position: V3; s: number}> = ({position, s}) => (
   <mesh position={[position[0], position[1] + s * 0.5, position[2]]} rotation={[0, Math.PI / 4, 0]}><coneGeometry args={[s * 0.8, s, 4]} /><T c="#d9a868" /></mesh>
 );
 
-const Dunes: React.FC<{color?: string}> = ({color = SAND}) => {
+export const Dunes: React.FC<{color?: string}> = ({color = SAND}) => {
   const geo = useMemo(() => {
     const g = new THREE.PlaneGeometry(200, 200, 80, 80); const p = g.attributes.position;
     for (let i = 0; i < p.count; i++) { const x = p.getX(i), y = p.getY(i); p.setZ(i, Math.sin(x * 0.12) * 1.2 + Math.sin(y * 0.09 + x * 0.05) * 1.6 + Math.sin(x * 0.4 + y * 0.3) * 0.2 - (Math.abs(x) < 6 && y > -30 ? 1.2 : 0)); }
@@ -105,7 +105,7 @@ const Dunes: React.FC<{color?: string}> = ({color = SAND}) => {
 };
 
 /** A Roman galley: a long hull, a red sail with a gold stripe, a row of oars that sweep. */
-const Galley: React.FC<{position: V3; f: number; rot?: number; s?: number}> = ({position, f, rot = 0, s = 1}) => (
+export const Galley: React.FC<{position: V3; f: number; rot?: number; s?: number}> = ({position, f, rot = 0, s = 1}) => (
   <group position={position} rotation={[0, rot, 0]} scale={s}>
     <mesh position={[0, 0.4, 0]} scale={[1, 0.5, 0.24]}><sphereGeometry args={[4, 24, 12, 0, Math.PI * 2, Math.PI / 2, Math.PI / 2]} /><T c="#5a3a20" /></mesh>
     <mesh position={[0, 0.42, 0]} rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[7.6, 1.6]} /><T c="#8a6a40" /></mesh>
@@ -120,7 +120,7 @@ const Galley: React.FC<{position: V3; f: number; rot?: number; s?: number}> = ({
   </group>
 );
 
-const Sea: React.FC<{color?: string; f: number}> = ({color = NILE, f}) => {
+export const Sea: React.FC<{color?: string; f: number}> = ({color = NILE, f}) => {
   const geo = useMemo(() => new THREE.PlaneGeometry(400, 400, 100, 100), []);
   useMemo(() => {
     const p = geo.attributes.position;
@@ -130,7 +130,7 @@ const Sea: React.FC<{color?: string; f: number}> = ({color = NILE, f}) => {
   return <mesh geometry={geo} rotation={[-Math.PI / 2, 0, 0]}><T c={color} /></mesh>;
 };
 
-const Lighthouse: React.FC<{position: V3; f: number}> = ({position, f}) => (
+export const Lighthouse: React.FC<{position: V3; f: number}> = ({position, f}) => (
   <group position={position}>
     <mesh position={[0, 6, 0]}><boxGeometry args={[6, 12, 6]} /><T c={STONE} /></mesh>
     <mesh position={[0, 16, 0]}><cylinderGeometry args={[2.2, 2.6, 8, 8]} /><T c={STONE} /></mesh>
@@ -141,7 +141,7 @@ const Lighthouse: React.FC<{position: V3; f: number}> = ({position, f}) => (
 );
 
 /** Rolled carpet: red with gold bands, `open` 0..1 unrolls it along +z (the roll shrinks while the flat part grows). */
-const Carpet: React.FC<{position?: V3; rotation?: V3; open?: number}> = ({position = [0, 0, 0], rotation = [0, 0, 0], open = 0}) => {
+export const Carpet: React.FC<{position?: V3; rotation?: V3; open?: number}> = ({position = [0, 0, 0], rotation = [0, 0, 0], open = 0}) => {
   const L = 2.4, r = lerp(0.24, 0.05, open);
   const flat = L * open;
   const tex = useMemo(() => canvasTex('carpet', 256, 512, (c, w, h) => {
@@ -158,17 +158,17 @@ const Carpet: React.FC<{position?: V3; rotation?: V3; open?: number}> = ({positi
 };
 
 const bigTex = (s: string, col: string) => canvasTex('big' + s + col, 1024, 256, (c, w, h) => { c.clearRect(0, 0, w, h); let px = 150; c.font = `bold ${px}px "DejaVu Serif", serif`; while (c.measureText(s).width > w * 0.94 && px > 40) { px -= 6; c.font = `bold ${px}px "DejaVu Serif", serif`; } c.fillStyle = col; c.textAlign = 'center'; c.textBaseline = 'middle'; c.shadowColor = '#000'; c.shadowBlur = 18; c.fillText(s, w / 2, h / 2); });
-const Big: React.FC<{s: string; position: V3; o?: number; scale?: number; col?: string}> = ({s, position, o = 1, scale = 1, col = '#ffe2a0'}) => (
+export const Big: React.FC<{s: string; position: V3; o?: number; scale?: number; col?: string}> = ({s, position, o = 1, scale = 1, col = '#ffe2a0'}) => (
   <sprite position={position} scale={[4 * scale, 1 * scale, 1]} renderOrder={10}><spriteMaterial map={bigTex(s, col)} transparent opacity={o} toneMapped={false} fog={false} depthTest={false} depthWrite={false} /></sprite>
 );
 
-const Warm: React.FC<{k?: number}> = ({k = 1}) => (
+export const Warm: React.FC<{k?: number}> = ({k = 1}) => (
   <>
     <hemisphereLight args={['#ffe0b0', '#3a2410', 0.5 * k]} />
     <directionalLight position={[-6, 10, 8]} intensity={1.6 * k} color="#ffd8a0" castShadow shadow-mapSize={[1024, 1024]} />
   </>
 );
-const Night: React.FC<{k?: number}> = ({k = 1}) => (
+export const Night: React.FC<{k?: number}> = ({k = 1}) => (
   <>
     <hemisphereLight args={['#5a6aa0', '#100806', 0.35 * k]} />
     <directionalLight position={[-6, 8, -8]} intensity={1.2 * k} color="#9ab0ff" />
@@ -188,7 +188,7 @@ const S1: React.FC<ShotProps> = ({f, d}) => {
         <Character who="kleopatra" act="talk" t={sec(f)} position={[0, 0.5, -4.6]} />
         <Character who="ptolemy" act="formal" t={sec(f)} position={[lerp(3.2, 1.1, smooth(t * 1.6 - 0.5)), 0, lerp(-1.5, -4.2, smooth(t * 1.6 - 0.5))]} rotation={-0.6} scale={0.82} />
       </Toonify>
-      <Big s="1-QISM" position={[0, 3.2, -3.2]} scale={0.7} o={clamp01(1 - Math.abs(t - 0.2) * 5)} col="#ffd36a" />
+      <Big s="1-QISM" position={[0.12, 2.45, -3.2]} scale={0.34} o={clamp01(1 - Math.abs(t - 0.2) * 5)} col="#ffd36a" />
       <CameraRig t={smooth(t)} from={[0.4, 1.9, 0.5]} to={[0.2, 1.75, -1.6]} look={[0, 1.8, -4.8]} lookTo={[0.3, 1.8, -4.8]} fov={40} f={f} />
       <Post bloom={0.8} threshold={0.85} />
     </>
@@ -321,7 +321,7 @@ const S6: React.FC<ShotProps> = ({f, d}) => {
 };
 
 /** Palace gate at night: a wall with a big door, guards with spears, torches. */
-const Gate: React.FC<{f: number}> = ({f}) => (
+export const Gate: React.FC<{f: number}> = ({f}) => (
   <>
     <mesh rotation={[-Math.PI / 2, 0, 0]} receiveShadow><planeGeometry args={[60, 60]} /><T c="#6a5a44" /></mesh>
     <mesh position={[0, 4, -4]}><boxGeometry args={[24, 8, 1]} /><T c="#a8906a" /></mesh>
@@ -375,7 +375,7 @@ const S8: React.FC<ShotProps> = ({f, d}) => {
 };
 
 /** Caesar's chamber: lamps, a couch, a red curtain. */
-const Chamber: React.FC<{f: number}> = ({f}) => (
+export const Chamber: React.FC<{f: number}> = ({f}) => (
   <>
     <mesh rotation={[-Math.PI / 2, 0, 0]} receiveShadow><planeGeometry args={[30, 30]} /><T c="#b89a70" /></mesh>
     <mesh position={[0, 3, -3.5]}><boxGeometry args={[14, 6, 0.3]} /><T c="#8a6a48" /></mesh>

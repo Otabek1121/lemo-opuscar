@@ -14,13 +14,13 @@ const BODY = {f: Q + 'ubc/body/Superhero_Female_FullBody.gltf', m: Q + 'ubc/body
 const MAT = {f: 'MI_Superhero_Female', m: 'MI_Superhero_Male'};
 const hair = (n: string) => Q + 'ubc/hair/' + n + '.gltf';
 
-export type Who = 'kleopatra' | 'ptolemy' | 'caesar' | 'guard' | 'servant';
-export type Act = 'idle' | 'walk' | 'formal' | 'talk' | 'look' | 'point' | 'crouch' | 'rise' | 'push' | 'sword' | 'swing' | 'torch' | 'jog' | 'hit' | 'interact';
+export type Who = 'kleopatra' | 'ptolemy' | 'ptolemyGold' | 'caesar' | 'guard' | 'servant' | 'adviser' | 'senator';
+export type Act = 'swim' | 'idle' | 'walk' | 'formal' | 'talk' | 'look' | 'point' | 'crouch' | 'rise' | 'push' | 'sword' | 'swing' | 'torch' | 'jog' | 'hit' | 'interact';
 const CLIPS: Record<Act, {name: string; once?: boolean}> = {
   idle: {name: 'Idle_Loop'}, walk: {name: 'Walk_Loop'}, formal: {name: 'Walk_Formal_Loop'}, talk: {name: 'Idle_Talking_Loop'}, look: {name: 'Spell_Simple_Idle_Loop'},
   point: {name: 'Spell_Simple_Shoot', once: true}, crouch: {name: 'Crouch_Idle_Loop'}, rise: {name: 'Sitting_Exit', once: true}, push: {name: 'Push_Loop'},
   sword: {name: 'Sword_Idle'}, swing: {name: 'Sword_Attack', once: true}, torch: {name: 'Idle_Torch_Loop'}, jog: {name: 'Jog_Fwd_Loop'}, hit: {name: 'Hit_Chest', once: true},
-  interact: {name: 'Interact', once: true},
+  interact: {name: 'Interact', once: true}, swim: {name: 'Swim_Fwd_Loop'},
 };
 
 const rgb = (h: string): [number, number, number] => { const c = new THREE.Color(h); return [c.r, c.g, c.b]; };
@@ -35,6 +35,9 @@ const SPECS: Record<Who, Spec> = {
   ptolemy: {sex: 'm', skin: '#c28a60', key: 'pto', top: null, trim: GOLD, skirt: LINEN, skirtLen: 0.5, skirtFlare: 0.1, head: 'nemes', hairColor: '#111', collar: true, cloak: null, garments: [sandals]},
   caesar: {sex: 'm', skin: '#d0a07a', key: 'cae', top: '#9aa2ac', trim: '#c9a24a', skirt: '#9b1c1c', skirtLen: 0.55, skirtFlare: 0.12, head: 'short', hairColor: '#9a968e', collar: false, cloak: '#a01818', garments: [{key: 'boot', color: '#4a2e18', on: (x, y) => y <= 0.3, offset: 0.015}]},
   guard: {sex: 'm', skin: '#a8724a', key: 'grd', top: null, trim: '#c9a24a', skirt: '#e8dfc8', skirtLen: 0.55, skirtFlare: 0.08, head: 'nemes', hairColor: '#111', collar: false, cloak: null, garments: [sandals]},
+  ptolemyGold: {sex: 'm', skin: '#c28a60', key: 'ptg', top: GOLD, trim: '#a07020', skirt: GOLD, skirtLen: 0.5, skirtFlare: 0.1, head: 'nemes', hairColor: '#111', collar: true, cloak: null, garments: [sandals]},
+  adviser: {sex: 'm', skin: '#b07c56', key: 'adv', top: '#3a2440', trim: GOLD, skirt: '#3a2440', skirtLen: 0.08, skirtFlare: 0.14, head: 'none', hairColor: '#0c0a08', collar: true, cloak: null, garments: [sandals]},
+  senator: {sex: 'm', skin: '#d2a682', key: 'sen', top: '#efeadc', trim: '#8a1a1a', skirt: '#efeadc', skirtLen: 0.1, skirtFlare: 0.14, head: 'short', hairColor: '#5a4a3a', collar: false, cloak: '#efeadc', garments: [sandals]},
   servant: {sex: 'm', skin: '#b07850', key: 'srv', top: '#d8cdb0', trim: '#8a6a3a', skirt: '#d8cdb0', skirtLen: 0.4, skirtFlare: 0.1, head: 'none', hairColor: '#111', collar: false, cloak: null, garments: [sandals]},
 };
 
@@ -114,7 +117,7 @@ const headGear = (body: THREE.SkinnedMesh, s: Spec) => {
     const dome = new THREE.SphereGeometry(0.13, 28, 14, 0, Math.PI * 2, 0, Math.PI / 2); dome.scale(1.05, 0.95, 1.1); dome.translate(0, 1.73, -0.02); parts.push(dome);
     for (const sx of [-1, 1]) { const flap = new THREE.BoxGeometry(0.07, 0.26, 0.025); flap.translate(sx * 0.12, 1.6, 0.04); parts.push(flap); }
     const back = new THREE.CylinderGeometry(0.13, 0.16, 0.22, 20, 2, true, Math.PI * 0.6, Math.PI * 0.8); back.translate(0, 1.62, -0.03); parts.push(back);
-    const stripeA = s.key === 'pto' ? LAPIS : '#d8cfb4', stripeB = GOLD;
+    const stripeA = s.key.startsWith('pt') ? LAPIS : '#d8cfb4', stripeB = GOLD;
     colors = (x, y) => (Math.floor(y / 0.025) % 2 ? stripeA : stripeB);
   } else if (s.head === 'short') {
     const cap = new THREE.SphereGeometry(0.118, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2.1); cap.scale(1, 0.85, 1.1); cap.translate(0, 1.74, -0.02); parts.push(cap);

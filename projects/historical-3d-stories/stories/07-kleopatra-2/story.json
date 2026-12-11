@@ -1,0 +1,237 @@
+{
+ "id": "07-kleopatra-2",
+ "series": "kleopatra",
+ "episode": 2,
+ "title": {
+  "uz": "Kleopatra. 2-qism: Martning 15-kuni",
+  "ru": "Клеопатра. Серия 2: Мартовские иды",
+  "en": "Cleopatra. Part 2: The Ides of March"
+ },
+ "logline": "A palace plot, Alexandria in flames, Caesar's swim, Ptolemy drowned, a son, Rome's hatred and the Ides of March.",
+ "facts": [
+  "Plutarch: Caesar's barber discovered a plot by Pothinus against Caesar; Caesar had Pothinus put to death (48 BC).",
+  "The Alexandrian War followed; fire spread from burning ships in the harbour.",
+  "Plutarch and Suetonius: Caesar escaped by swimming, holding his papers above water.",
+  "Ptolemy XIII drowned in the Nile in 47 BC while fleeing; Florus says he was identified by his golden armour.",
+  "Cleopatra ruled as queen and bore Caesarion, said to be Caesar's son, in 47 BC.",
+  "Cleopatra stayed in Rome 46-44 BC and was disliked there (Cicero wrote 'I hate the queen').",
+  "Caesar was killed in the Senate on 15 March 44 BC; Suetonius counts 23 stab wounds. Cleopatra then left Rome."
+ ],
+ "fact_framing": "No gore: cut to black on the stabbing.",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Cleopatra",
+  "https://en.wikipedia.org/wiki/Siege_of_Alexandria_(47_BC)",
+  "https://en.wikipedia.org/wiki/Assassination_of_Julius_Caesar"
+ ],
+ "youtube_evidence": [],
+ "characters": {
+  "kleopatra": "as in part 1",
+  "caesar": "as in part 1",
+  "ptolemy": "as in part 1",
+  "adviser": "Pothinus, eunuch adviser, dark robe",
+  "senator": "Roman senators in white togas"
+ },
+ "locations": {
+  "palace": "Ptolemaic hall",
+  "harbor": "burning Alexandria harbour",
+  "sea": "night sea",
+  "nile": "dark Nile water",
+  "rome": "Roman forum, white columns",
+  "senate": "Senate hall"
+ },
+ "music": "war drums, rising strings, silence at the Ides",
+ "shots": [
+  {
+   "vo": {
+    "uz": "2-qism. Saroyda fitna! Va qotillar nafaqat Kleopatrani — Sezarni ham o'ldirmoqchi edi!",
+    "ru": "Серия 2. Во дворце заговор! И убийцы хотели убить не только Клеопатру, но и Цезаря!",
+    "en": "Part 2. A plot in the palace! The killers wanted Caesar dead too!"
+   },
+   "location": "palace",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "close",
+   "action": "adviser whispers in the dark, dagger",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "Fitnani Sezarning sartaroshi tasodifan eshitib qoldi.",
+    "ru": "Заговор случайно подслушал цирюльник Цезаря.",
+    "en": "Caesar's barber overheard the plot by chance."
+   },
+   "location": "palace",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "medium",
+   "action": "barber hides behind a column",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "Sezar fitnachini qatl qildirdi. Va urush boshlandi!",
+    "ru": "Цезарь казнил заговорщика. И началась война!",
+    "en": "Caesar had the plotter executed. And war began!"
+   },
+   "location": "palace",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "medium",
+   "action": "Caesar draws his sword",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "Iskandariya yonardi. Kemalar, port — hammasi olovda!",
+    "ru": "Александрия горела. Корабли, порт — всё в огне!",
+    "en": "Alexandria burned. Ships, the harbour, all on fire!"
+   },
+   "location": "harbor",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "wide",
+   "action": "burning galleys at night",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "Sezar qurshovda qoldi... va dengizga sakradi!",
+    "ru": "Цезарь оказался в окружении... и прыгнул в море!",
+    "en": "Caesar was surrounded... and jumped into the sea!"
+   },
+   "location": "harbor",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "medium",
+   "action": "Caesar leaps from the pier",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "U suzib qochdi — hujjatlarini suvdan baland ko'tarib!",
+    "ru": "Он уплыл, держа свои бумаги высоко над водой!",
+    "en": "He swam away, holding his papers high above the water!"
+   },
+   "location": "sea",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "close",
+   "action": "Caesar swims, scroll raised",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "Ptolemey-chi? Nil daryosida cho'kib ketdi — og'ir oltin sovuti bilan.",
+    "ru": "А Птолемей? Утонул в Ниле в тяжёлых золотых доспехах.",
+    "en": "And Ptolemy? He drowned in the Nile in his heavy golden armour."
+   },
+   "location": "nile",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "close",
+   "action": "golden helmet sinks into dark water",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "Kleopatra endi yagona malika. Va u Sezardan o'g'il tug'di!",
+    "ru": "Теперь Клеопатра единственная царица. И она родила Цезарю сына!",
+    "en": "Cleopatra was now sole queen. And she bore Caesar a son!"
+   },
+   "location": "palace",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "medium",
+   "action": "Cleopatra holds a baby on the throne",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "U Rimga keldi. Butun Rim unga nafrat bilan qaradi.",
+    "ru": "Она приехала в Рим. Весь Рим смотрел на неё с ненавистью.",
+    "en": "She came to Rome. All of Rome glared at her with hatred."
+   },
+   "location": "rome",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "wide",
+   "action": "white columns, senators in togas stare",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "Miloddan avvalgi 44-yil. 15-mart.",
+    "ru": "44 год до нашей эры. 15 марта.",
+    "en": "44 BC. The Ides of March."
+   },
+   "location": "senate",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "close",
+   "action": "date burns in",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "Senatda Sezarni yigirma uch marta pichoqlashdi!",
+    "ru": "В сенате Цезаря ударили кинжалом двадцать три раза!",
+    "en": "In the Senate, Caesar was stabbed twenty-three times!"
+   },
+   "location": "senate",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "wide",
+   "action": "senators surround Caesar, daggers; cut to black",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "Kleopatra dushman shahrida yolg'iz qoldi... Uni kim qutqaradi? Davomi — 3-qismda!",
+    "ru": "Клеопатра осталась одна в городе врагов... Кто её спасёт? Продолжение в 3-й серии!",
+    "en": "Cleopatra was left alone in a city of enemies... Who will save her? To be continued in part 3!"
+   },
+   "location": "rome",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "close",
+   "action": "Cleopatra alone at night, a man's silhouette appears",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "id": "07-kleopatra-2",
+ "lang": "en",
+ "title": "Cleopatra. Part 2: The Ides of March",
+ "fps": 30,
+ "durationInFrames": 1287,
+ "music": null,
+ "shots": [
+  {
+   "index": 1,
+   "start": 0.0,
+   "duration": 4.19,
+   "text": "Part 2. A plot in the palace! The killers wanted Caesar dead too!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close",
+    "camera": "",
+    "action": "adviser whispers in the dark, dagger"
+   },
+   "sfx": []
+  },
+  {
+   "index": 2,
+   "start": 4.19,
+   "duration": 2.98,
+   "text": "Caesar's barber overheard the plot by chance.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": "barber hides behind a column"
+   },
+   "sfx": []
+  },
+  {
+   "index": 3,
+   "start": 7.17,
+   "duration": 3.1,
+   "text": "Caesar had the plotter executed. And war began!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": "Caesar draws his sword"
+   },
+   "sfx": []
+  },
+  {
+   "index": 4,
+   "start": 10.27,
+   "duration": 3.34,
+   "text": "Alexandria burned. Ships, the harbour, all on fire!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "",
+    "action": "burning galleys at night"
+   },
+   "sfx": []
+  },
+  {
+   "index": 5,
+   "start": 13.61,
+   "duration": 3.22,
+   "text": "Caesar was surrounded... and jumped into the sea!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": "Caesar leaps from the pier"
+   },
+   "sfx": []
+  },
+  {
+   "index": 6,
+   "start": 16.83,
+   "duration": 3.52,
+   "text": "He swam away, holding his papers high above the water!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close",
+    "camera": "",
+    "action": "Caesar swims, scroll raised"
+   },
+   "sfx": []
+  },
+  {
+   "index": 7,
+   "start": 20.35,
+   "duration": 4.07,
+   "text": "And Ptolemy? He drowned in the Nile in his heavy golden armour.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close",
+    "camera": "",
+    "action": "golden helmet sinks into dark water"
+   },
+   "sfx": []
+  },
+  {
+   "index": 8,
+   "start": 24.42,
+   "duration": 3.64,
+   "text": "Cleopatra was now sole queen. And she bore Caesar a son!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": "Cleopatra holds a baby on the throne"
+   },
+   "sfx": []
+  },
+  {
+   "index": 9,
+   "start": 28.06,
+   "duration": 3.64,
+   "text": "She came to Rome. All of Rome glared at her with hatred.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "",
+    "action": "white columns, senators in togas stare"
+   },
+   "sfx": []
+  },
+  {
+   "index": 10,
+   "start": 31.7,
+   "duration": 1.8,
+   "text": "44 BC. The Ides of March.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close",
+    "camera": "",
+    "action": "date burns in"
+   },
+   "sfx": []
+  },
+  {
+   "index": 11,
+   "start": 33.5,
+   "duration": 3.46,
+   "text": "In the Senate, Caesar was stabbed twenty-three times!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "",
+    "action": "senators surround Caesar, daggers; cut to black"
+   },
+   "sfx": []
+  },
+  {
+   "index": 12,
+   "start": 36.96,
+   "duration": 5.95,
+   "text": "Cleopatra was left alone in a city of enemies... Who will save her? To be continued in part 3!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close",
+    "camera": "",
+    "action": "Cleopatra alone at night, a man's silhouette appears"
+   },
+   "sfx": []
+  }
+ ]
+}

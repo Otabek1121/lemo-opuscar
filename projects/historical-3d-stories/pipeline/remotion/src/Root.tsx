@@ -9,6 +9,7 @@ import {UlugbekFilm, TIMELINES as ULUGBEK} from './films/ulugbek/Film';
 import {Sheet} from './films/ulugbek/shots';
 import {KleopatraFilm, TIMELINES as KLEO} from './films/kleopatra/Film';
 import {Sheet as KSheet} from './films/kleopatra/shots';
+import {Kleopatra2Film, TIMELINES as KLEO2} from './films/kleopatra/Film2';
 import {ThreeCanvas} from '@remotion/three';
 import {useCurrentFrame} from 'remotion';
 const SheetComp: React.FC = () => { const f = useCurrentFrame(); return <ThreeCanvas width={1080} height={1920} shadows><Sheet f={f} d={60} /></ThreeCanvas>; };
@@ -62,6 +63,10 @@ export const RemotionRoot: React.FC = () => (
     {LANGS.map((lang) => (
       <Composition key={'film-kleopatra-' + lang} id={`Film-kleopatra-${lang}`} component={KleopatraFilm} width={1080} height={1920} fps={30}
         durationInFrames={KLEO[lang].durationInFrames} defaultProps={{lang}} />
+    ))}
+    {LANGS.map((lang) => (
+      <Composition key={'film-kleopatra2-' + lang} id={`Film-kleopatra2-${lang}`} component={Kleopatra2Film} width={1080} height={1920} fps={30}
+        durationInFrames={KLEO2[lang].durationInFrames} defaultProps={{lang}} />
     ))}
     <Composition id="KleopatraSheet" component={KSheetComp} width={1080} height={1920} fps={30} durationInFrames={60} />
   </>

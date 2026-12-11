@@ -1,0 +1,202 @@
+{
+ "id": "07-kleopatra-2",
+ "lang": "uz",
+ "title": "Kleopatra. 2-qism: Martning 15-kuni",
+ "fps": 30,
+ "durationInFrames": 1361,
+ "music": null,
+ "shots": [
+  {
+   "index": 1,
+   "start": 0.0,
+   "duration": 5.62,
+   "text": "2-qism. Saroyda fitna! Va qotillar nafaqat Kleopatrani — Sezarni ham o'ldirmoqchi edi!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close",
+    "camera": "",
+    "action": "adviser whispers in the dark, dagger"
+   },
+   "sfx": []
+  },
+  {
+   "index": 2,
+   "start": 5.62,
+   "duration": 3.56,
+   "text": "Fitnani Sezarning sartaroshi tasodifan eshitib qoldi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": "barber hides behind a column"
+   },
+   "sfx": []
+  },
+  {
+   "index": 3,
+   "start": 9.18,
+   "duration": 3.44,
+   "text": "Sezar fitnachini qatl qildirdi. Va urush boshlandi!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": "Caesar draws his sword"
+   },
+   "sfx": []
+  },
+  {
+   "index": 4,
+   "start": 12.62,
+   "duration": 3.5,
+   "text": "Iskandariya yonardi. Kemalar, port — hammasi olovda!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "",
+    "action": "burning galleys at night"
+   },
+   "sfx": []
+  },
+  {
+   "index": 5,
+   "start": 16.12,
+   "duration": 3.06,
+   "text": "Sezar qurshovda qoldi... va dengizga sakradi!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": "Caesar leaps from the pier"
+   },
+   "sfx": []
+  },
+  {
+   "index": 6,
+   "start": 19.18,
+   "duration": 3.56,
+   "text": "U suzib qochdi — hujjatlarini suvdan baland ko'tarib!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close",
+    "camera": "",
+    "action": "Caesar swims, scroll raised"
+   },
+   "sfx": []
+  },
+  {
+   "index": 7,
+   "start": 22.74,
+   "duration": 4.56,
+   "text": "Ptolemey-chi? Nil daryosida cho'kib ketdi — og'ir oltin sovuti bilan.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close",
+    "camera": "",
+    "action": "golden helmet sinks into dark water"
+   },
+   "sfx": []
+  },
+  {
+   "index": 8,
+   "start": 27.3,
+   "duration": 3.88,
+   "text": "Kleopatra endi yagona malika. Va u Sezardan o'g'il tug'di!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": "Cleopatra holds a baby on the throne"
+   },
+   "sfx": []
+  },
+  {
+   "index": 9,
+   "start": 31.18,
+   "duration": 3.38,
+   "text": "U Rimga keldi. Butun Rim unga nafrat bilan qaradi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "",
+    "action": "white columns, senators in togas stare"
+   },
+   "sfx": []
+  },
+  {
+   "index": 10,
+   "start": 34.56,
+   "duration": 2.31,
+   "text": "Miloddan avvalgi 44-yil. 15-mart.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close",
+    "camera": "",
+    "action": "date burns in"
+   },
+   "sfx": []
+  },
+  {
+   "index": 11,
+   "start": 36.87,
+   "duration": 3.19,
+   "text": "Senatda Sezarni yigirma uch marta pichoqlashdi!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "",
+    "action": "senators surround Caesar, daggers; cut to black"
+   },
+   "sfx": []
+  },
+  {
+   "index": 12,
+   "start": 40.06,
+   "duration": 5.31,
+   "text": "Kleopatra dushman shahrida yolg'iz qoldi... Uni kim qutqaradi? Davomi — 3-qismda!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close",
+    "camera": "",
+    "action": "Cleopatra alone at night, a man's silhouette appears"
+   },
+   "sfx": []
+  }
+ ]
+}
