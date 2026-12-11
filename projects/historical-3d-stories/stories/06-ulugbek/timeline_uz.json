@@ -1,0 +1,248 @@
+{
+ "id": "06-ulugbek",
+ "lang": "uz",
+ "title": "Yulduzlar uchun o'ldirilgan shoh",
+ "fps": 30,
+ "durationInFrames": 1479,
+ "music": null,
+ "shots": [
+  {
+   "index": 1,
+   "start": 0.0,
+   "duration": 2.81,
+   "text": "Bu odamning boshini o'z o'g'li kestirgan.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close",
+    "camera": "slow push-in, low angle",
+    "action": "a robed old man in a white turban kneels on a dark road at night, a blade glints above him"
+   },
+   "sfx": [
+    "wind",
+    "metal ring"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 2.81,
+   "duration": 3.12,
+   "text": "Uning aybi? U osmonni hammadan yaxshi bilardi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "tilt up to the stars",
+    "action": "the same man stands on a rooftop under a sky full of stars that slowly rotate"
+   },
+   "sfx": [
+    "shimmer"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 5.93,
+   "duration": 4.25,
+   "text": "Samarqand, 1420-yillar. Temurning nabirasi Ulug'bek hukmdor edi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "aerial",
+    "camera": "drone glide over the domes",
+    "action": "turquoise domes and portals of Registan at golden hour, the ruler walks in the square"
+   },
+   "sfx": [
+    "crowd",
+    "birds"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 10.18,
+   "duration": 2.94,
+   "text": "Lekin u qilichni emas, yulduzlarni tanladi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "orbit",
+    "action": "the ruler sets a sword down on a table and picks up a brass astrolabe"
+   },
+   "sfx": [
+    "metal clank"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 13.12,
+   "duration": 2.81,
+   "text": "Shahar tepasida ulkan rasadxona qurdirdi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "crane up as it rises",
+    "action": "a round three-storey tiled building rises on a hill at dusk"
+   },
+   "sfx": [
+    "stone rumble"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 15.93,
+   "duration": 3.0,
+   "text": "Ichida — radiusi qirq metrli ulkan sekstant.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "dive down along the arc",
+    "action": "a vast marble arc descends into the earth, a tiny figure stands on its steps"
+   },
+   "sfx": [
+    "echo"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 18.93,
+   "duration": 4.88,
+   "text": "Teleskopsiz, faqat ko'z bilan, u mingdan ortiq yulduzni jadvalga tushirdi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "pull back",
+    "action": "glowing star points connect into a table of numbers over the night sky"
+   },
+   "sfx": [
+    "ticks"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 23.81,
+   "duration": 3.62,
+   "text": "Yil uzunligini hisobladi: atigi bir daqiqa xato bilan.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close",
+    "camera": "slow orbit",
+    "action": "a glowing number 365 d 6 h 10 m 8 s with a sun orbit ring"
+   },
+   "sfx": [
+    "clock"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 27.43,
+   "duration": 2.69,
+   "text": "Ammo o'g'li Abdullatif taxtni xohlardi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "slow push",
+    "action": "a young man in armour in shadow, firelight on his face, his hand on a sword"
+   },
+   "sfx": [
+    "fire crackle"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 30.12,
+   "duration": 4.06,
+   "text": "1449-yil. Ota va o'g'il jangda to'qnashdi. Ulug'bek yutqazdi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "whip pan",
+    "action": "two banners clash across a dusty plain, one falls"
+   },
+   "sfx": [
+    "drums",
+    "clash"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 34.18,
+   "duration": 4.0,
+   "text": "Uni hajga jo'natishdi. Yo'lda yollangan qotil boshini kesdi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "static, then cut",
+    "action": "a small campfire on a dark road, a shadow raises a blade; cut to black before the blow"
+   },
+   "sfx": [
+    "wind",
+    "cut to silence"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 38.18,
+   "duration": 4.75,
+   "text": "Abdullatif bor-yo'g'i olti oy hukm surdi. Rasadxona esa buzib tashlandi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "time-lapse",
+    "action": "the tiled building crumbles into the hill, sand covers it, years pass"
+   },
+   "sfx": [
+    "rumble"
+   ]
+  },
+  {
+   "index": 13,
+   "start": 42.93,
+   "duration": 6.38,
+   "text": "1908-yilda uni yer ostidan topishdi. Qotillar unutildi, Ulug'bekning yulduzlari esa hamon osmonda.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "crane up into stars",
+    "action": "the sextant arc revealed in an excavation, camera rises into a sky full of stars"
+   },
+   "sfx": [
+    "swell"
+   ]
+  }
+ ]
+}

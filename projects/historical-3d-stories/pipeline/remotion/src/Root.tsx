@@ -5,6 +5,11 @@ import {LANGS, STORIES} from './stories';
 import {ShortProps, Timeline} from './types';
 import {TemurFilm, TIMELINES as TEMUR} from './films/temur/Film';
 import {KoepckeFilm, TIMELINES as KOEPCKE} from './films/koepcke/Film';
+import {UlugbekFilm, TIMELINES as ULUGBEK} from './films/ulugbek/Film';
+import {Sheet} from './films/ulugbek/shots';
+import {ThreeCanvas} from '@remotion/three';
+import {useCurrentFrame} from 'remotion';
+const SheetComp: React.FC = () => { const f = useCurrentFrame(); return <ThreeCanvas width={1080} height={1920} shadows><Sheet f={f} d={60} /></ThreeCanvas>; };
 import {YamaguchiFilm, TIMELINES as YAMA} from './films/yamaguchi/Film';
 
 const calculateMetadata: CalculateMetadataFunction<ShortProps> = async ({props}) => {
@@ -46,5 +51,10 @@ export const RemotionRoot: React.FC = () => (
       <Composition key={'film-koepcke-' + lang} id={`Film-koepcke-${lang}`} component={KoepckeFilm} width={1080} height={1920} fps={30}
         durationInFrames={KOEPCKE[lang].durationInFrames} defaultProps={{lang}} />
     ))}
+    {LANGS.map((lang) => (
+      <Composition key={'film-ulugbek-' + lang} id={`Film-ulugbek-${lang}`} component={UlugbekFilm} width={1080} height={1920} fps={30}
+        durationInFrames={ULUGBEK[lang].durationInFrames} defaultProps={{lang}} />
+    ))}
+    <Composition id="UlugbekSheet" component={SheetComp} width={1080} height={1920} fps={30} durationInFrames={60} />
   </>
 );

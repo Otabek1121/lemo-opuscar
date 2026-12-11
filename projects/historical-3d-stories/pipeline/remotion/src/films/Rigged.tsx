@@ -6,6 +6,7 @@ import {GLTF, GLTFLoader} from 'three/examples/jsm/loaders/GLTFLoader.js';
 import {clone as cloneSkinned} from 'three/examples/jsm/utils/SkeletonUtils.js';
 import {continueRender, delayRender, staticFile} from 'remotion';
 import {V3} from './kit';
+import {addInk, toToon} from './Toon';
 
 const cache = new Map<string, Promise<GLTF>>();
 const loaded = new Map<string, GLTF>();
@@ -117,7 +118,8 @@ export type ClipMix = {name: string; t: number; w?: number; loop?: boolean};
 export const Rigged: React.FC<{
   src: string; animSrc?: string; clips: ClipMix[]; position?: V3; rotation?: V3 | number; scale?: number;
   tint?: Record<string, string>; outfit?: Outfit; garments?: Garment[]; shadow?: boolean; onBones?: (root: THREE.Object3D) => void;
-}> = ({src, animSrc, clips, position = [0, 0, 0], rotation = 0, scale = 1, tint, outfit, garments, shadow = true, onBones}) => {
+  toon?: boolean; dress?: (root: THREE.Object3D) => void; dressKey?: string;
+}> = ({src, animSrc, clips, position = [0, 0, 0], rotation = 0, scale = 1, tint, outfit, garments, shadow = true, onBones, toon, dress, dressKey}) => {
   const g = useGLTF(src);
   const ga = useGLTF(animSrc ?? src);
   const inst = useMemo(() => {
@@ -138,9 +140,12 @@ export const Rigged: React.FC<{
       }
     });
     for (const b of bodies) for (const gm of garments ?? []) b.parent!.add(garmentMesh(b, gm));
+    if (toon) root.traverse((o) => { const m = o as THREE.Mesh; if (m.isMesh) m.material = Array.isArray(m.material) ? m.material.map((x) => toToon(x)) : toToon(m.material); });
+    dress?.(root);
+    if (toon) { const ms: THREE.Mesh[] = []; root.traverse((o) => { if ((o as THREE.Mesh).isMesh) ms.push(o as THREE.Mesh); }); ms.forEach((m) => addInk(m, m.name.toLowerCase().includes('eye') ? 0 : 0.008)); }
     const mixer = new THREE.AnimationMixer(root);
     return {root, mixer, anims: ga.animations.length ? ga.animations : g.animations};
-  }, [g, ga, shadow, JSON.stringify(tint), outfit?.key, garments?.map((x) => x.key).join()]);
+  }, [g, ga, shadow, JSON.stringify(tint), outfit?.key, garments?.map((x) => x.key).join(), toon, dressKey]);
   useLayoutEffect(() => {
     if (!inst) return;
     inst.mixer.stopAllAction();

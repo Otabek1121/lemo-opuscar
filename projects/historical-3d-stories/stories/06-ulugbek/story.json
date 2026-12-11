@@ -1,0 +1,272 @@
+{
+ "id": "06-ulugbek",
+ "title": {
+  "uz": "Yulduzlar uchun o'ldirilgan shoh",
+  "ru": "Царь, убитый за звёзды",
+  "en": "The King Killed Over the Stars"
+ },
+ "logline": "Timur's grandson Ulugh Beg builds the greatest observatory of his age in Samarkand; his own son has him beheaded, the observatory is razed, and only in 1908 is it found again.",
+ "facts": [
+  "Ulugh Beg (1394-1449), grandson of Timur, governor of Samarkand from 1409, Timurid sultan in his last two years.",
+  "His observatory in Samarkand (1420s) held the Fakhri sextant with a radius of about 40 m.",
+  "His star catalogue (Zij-i Sultani, epoch 1437) lists 1018 stars, made without a telescope.",
+  "He measured the sidereal year as 365 d 6 h 10 min 8 s, about a minute off.",
+  "His son Abd al-Latif defeated him in 1449; Ulugh Beg was sent on pilgrimage and killed on the way (27 October 1449) by a hired assassin.",
+  "Abd al-Latif was himself killed about six months later (1450).",
+  "The observatory worked for little more than 30 years and was destroyed; archaeologist V. L. Vyatkin found the underground part of the sextant in 1908."
+ ],
+ "fact_framing": "No gore: cut to black before the blow. Religious figures not depicted.",
+ "sources": [
+  "https://islamsci.mcgill.ca/RASI/BEA/Ulugh_Beg_BEA.htm",
+  "https://en.wikipedia.org/wiki/Ulugh_Beg",
+  "https://en.wikipedia.org/wiki/Ulugh_Beg_Observatory"
+ ],
+ "youtube_evidence": [],
+ "characters": {
+  "ulugbek": "Timurid ruler-astronomer, 50s, grey short beard, white turban, deep blue silk robe with gold trim",
+  "son": "Abd al-Latif, young man, dark beard, steel helmet and armour, red cloak"
+ },
+ "locations": {
+  "night_road": "dark steppe road at night, campfire",
+  "sky": "night sky over Samarkand",
+  "samarkand": "Registan, turquoise domes",
+  "throne": "palace hall, lamps",
+  "observatory": "round three-storey tiled observatory on Kohak hill",
+  "sextant": "giant marble meridian arc going down into the earth",
+  "battlefield": "dusty plain with banners"
+ },
+ "music": "low drones, frame drum heartbeat, ney flute motif, swell at the stars",
+ "shots": [
+  {
+   "vo": {
+    "uz": "Bu odamning boshini o'z o'g'li kestirgan.",
+    "ru": "Этому человеку отрубили голову по приказу собственного сына.",
+    "en": "His own son ordered his head cut off."
+   },
+   "location": "night_road",
+   "chars": [
+    "ulugbek"
+   ],
+   "framing": "close",
+   "action": "a robed old man in a white turban kneels on a dark road at night, a blade glints above him",
+   "camera": "slow push-in, low angle",
+   "motion": "blade glint, wind",
+   "sfx": [
+    "wind",
+    "metal ring"
+   ]
+  },
+  {
+   "vo": {
+    "uz": "Uning aybi? U osmonni hammadan yaxshi bilardi.",
+    "ru": "Его вина? Он знал небо лучше всех.",
+    "en": "His crime? He knew the sky better than anyone."
+   },
+   "location": "sky",
+   "chars": [
+    "ulugbek"
+   ],
+   "framing": "wide",
+   "action": "the same man stands on a rooftop under a sky full of stars that slowly rotate",
+   "camera": "tilt up to the stars",
+   "motion": "stars wheel",
+   "sfx": [
+    "shimmer"
+   ]
+  },
+  {
+   "vo": {
+    "uz": "Samarqand, 1420-yillar. Temurning nabirasi Ulug'bek hukmdor edi.",
+    "ru": "Самарканд, 1420-е. Правителем был внук Тимура Улугбек.",
+    "en": "Samarkand, the 1420s. Timur's grandson Ulugh Beg was its ruler."
+   },
+   "location": "samarkand",
+   "chars": [
+    "ulugbek"
+   ],
+   "framing": "aerial",
+   "action": "turquoise domes and portals of Registan at golden hour, the ruler walks in the square",
+   "camera": "drone glide over the domes",
+   "motion": "banners flutter",
+   "sfx": [
+    "crowd",
+    "birds"
+   ]
+  },
+  {
+   "vo": {
+    "uz": "Lekin u qilichni emas, yulduzlarni tanladi.",
+    "ru": "Но он выбрал не меч, а звёзды.",
+    "en": "But he chose the stars, not the sword."
+   },
+   "location": "throne",
+   "chars": [
+    "ulugbek"
+   ],
+   "framing": "medium",
+   "action": "the ruler sets a sword down on a table and picks up a brass astrolabe",
+   "camera": "orbit",
+   "motion": "sword set down, astrolabe spins",
+   "sfx": [
+    "metal clank"
+   ]
+  },
+  {
+   "vo": {
+    "uz": "Shahar tepasida ulkan rasadxona qurdirdi.",
+    "ru": "Над городом он построил огромную обсерваторию.",
+    "en": "Above the city he built a giant observatory."
+   },
+   "location": "observatory",
+   "chars": [],
+   "framing": "wide",
+   "action": "a round three-storey tiled building rises on a hill at dusk",
+   "camera": "crane up as it rises",
+   "motion": "building assembles",
+   "sfx": [
+    "stone rumble"
+   ]
+  },
+  {
+   "vo": {
+    "uz": "Ichida — radiusi qirq metrli ulkan sekstant.",
+    "ru": "Внутри — гигантский секстант радиусом сорок метров.",
+    "en": "Inside: a gigantic sextant with a forty-metre radius."
+   },
+   "location": "sextant",
+   "chars": [
+    "ulugbek"
+   ],
+   "framing": "wide",
+   "action": "a vast marble arc descends into the earth, a tiny figure stands on its steps",
+   "camera": "dive down along the arc",
+   "motion": "moonlight sweeps along the rails",
+   "sfx": [
+    "echo"
+   ]
+  },
+  {
+   "vo": {
+    "uz": "Teleskopsiz, faqat ko'z bilan, u mingdan ortiq yulduzni jadvalga tushirdi.",
+    "ru": "Без телескопа, на глаз, он занёс в таблицы больше тысячи звёзд.",
+    "en": "Without a telescope, by eye alone, he catalogued over a thousand stars."
+   },
+   "location": "sky",
+   "chars": [
+    "ulugbek"
+   ],
+   "framing": "wide",
+   "action": "glowing star points connect into a table of numbers over the night sky",
+   "camera": "pull back",
+   "motion": "stars light up one by one",
+   "sfx": [
+    "ticks"
+   ]
+  },
+  {
+   "vo": {
+    "uz": "Yil uzunligini hisobladi: atigi bir daqiqa xato bilan.",
+    "ru": "Он вычислил длину года с ошибкой всего в минуту.",
+    "en": "He measured the length of the year, off by just one minute."
+   },
+   "location": "sky",
+   "chars": [],
+   "framing": "close",
+   "action": "a glowing number 365 d 6 h 10 m 8 s with a sun orbit ring",
+   "camera": "slow orbit",
+   "motion": "numbers tick",
+   "sfx": [
+    "clock"
+   ]
+  },
+  {
+   "vo": {
+    "uz": "Ammo o'g'li Abdullatif taxtni xohlardi.",
+    "ru": "Но его сын Абдуллатиф хотел трон.",
+    "en": "But his son Abd al-Latif wanted the throne."
+   },
+   "location": "throne",
+   "chars": [
+    "son"
+   ],
+   "framing": "medium",
+   "action": "a young man in armour in shadow, firelight on his face, his hand on a sword",
+   "camera": "slow push",
+   "motion": "fire flicker",
+   "sfx": [
+    "fire crackle"
+   ]
+  },
+  {
+   "vo": {
+    "uz": "1449-yil. Ota va o'g'il jangda to'qnashdi. Ulug'bek yutqazdi.",
+    "ru": "1449 год. Отец и сын сошлись в битве. Улугбек проиграл.",
+    "en": "1449. Father and son met in battle. Ulugh Beg lost."
+   },
+   "location": "battlefield",
+   "chars": [
+    "ulugbek",
+    "son"
+   ],
+   "framing": "wide",
+   "action": "two banners clash across a dusty plain, one falls",
+   "camera": "whip pan",
+   "motion": "banners, dust",
+   "sfx": [
+    "drums",
+    "clash"
+   ]
+  },
+  {
+   "vo": {
+    "uz": "Uni hajga jo'natishdi. Yo'lda yollangan qotil boshini kesdi.",
+    "ru": "Его отправили в хадж. По дороге наёмный убийца отрубил ему голову.",
+    "en": "He was sent on pilgrimage. On the road, a hired killer beheaded him."
+   },
+   "location": "night_road",
+   "chars": [
+    "ulugbek"
+   ],
+   "framing": "wide",
+   "action": "a small campfire on a dark road, a shadow raises a blade; cut to black before the blow",
+   "camera": "static, then cut",
+   "motion": "fire, shadow",
+   "sfx": [
+    "wind",
+    "cut to silence"
+   ]
+  },
+  {
+   "vo": {
+    "uz": "Abdullatif bor-yo'g'i olti oy hukm surdi. Rasadxona esa buzib tashlandi.",
+    "ru": "Абдуллатиф правил всего полгода. А обсерваторию разрушили.",
+    "en": "Abd al-Latif ruled just six months. The observatory was torn down."
+   },
+   "location": "observatory",
+   "chars": [],
+   "framing": "wide",
+   "action": "the tiled building crumbles into the hill, sand covers it, years pass",
+   "camera": "time-lapse",
+   "motion": "collapse, dust",
+   "sfx": [
+    "rumble"
+   ]
+  },
+  {
+   "vo": {
+    "uz": "1908-yilda uni yer ostidan topishdi. Qotillar unutildi, Ulug'bekning yulduzlari esa hamon osmonda.",
+    "ru": "В 1908-м её нашли под землёй. Убийц забыли, а звёзды Улугбека до сих пор на небе.",
+    "en": "In 1908 it was dug out of the earth. The killers are forgotten; Ulugh Beg's stars are still in the sky."
+   },
+   "location": "sextant",
+   "chars": [],
+   "framing": "wide",
+   "action": "the sextant arc revealed in an excavation, camera rises into a sky full of stars",
+   "camera": "crane up into stars",
+   "motion": "stars",
+   "sfx": [
+    "swell"
+   ]
+  }
+ ]
+}

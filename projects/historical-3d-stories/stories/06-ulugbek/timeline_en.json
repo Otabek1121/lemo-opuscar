@@ -1,0 +1,248 @@
+{
+ "id": "06-ulugbek",
+ "lang": "en",
+ "title": "The King Killed Over the Stars",
+ "fps": 30,
+ "durationInFrames": 1447,
+ "music": null,
+ "shots": [
+  {
+   "index": 1,
+   "start": 0.0,
+   "duration": 2.49,
+   "text": "His own son ordered his head cut off.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close",
+    "camera": "slow push-in, low angle",
+    "action": "a robed old man in a white turban kneels on a dark road at night, a blade glints above him"
+   },
+   "sfx": [
+    "wind",
+    "metal ring"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 2.49,
+   "duration": 3.04,
+   "text": "His crime? He knew the sky better than anyone.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "tilt up to the stars",
+    "action": "the same man stands on a rooftop under a sky full of stars that slowly rotate"
+   },
+   "sfx": [
+    "shimmer"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 5.53,
+   "duration": 4.07,
+   "text": "Samarkand, the 1420s. Timur's grandson Ulugh Beg was its ruler.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "aerial",
+    "camera": "drone glide over the domes",
+    "action": "turquoise domes and portals of Registan at golden hour, the ruler walks in the square"
+   },
+   "sfx": [
+    "crowd",
+    "birds"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 9.6,
+   "duration": 2.55,
+   "text": "But he chose the stars, not the sword.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "orbit",
+    "action": "the ruler sets a sword down on a table and picks up a brass astrolabe"
+   },
+   "sfx": [
+    "metal clank"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 12.15,
+   "duration": 2.92,
+   "text": "Above the city he built a giant observatory.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "crane up as it rises",
+    "action": "a round three-storey tiled building rises on a hill at dusk"
+   },
+   "sfx": [
+    "stone rumble"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 15.07,
+   "duration": 3.46,
+   "text": "Inside: a gigantic sextant with a forty-metre radius.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "dive down along the arc",
+    "action": "a vast marble arc descends into the earth, a tiny figure stands on its steps"
+   },
+   "sfx": [
+    "echo"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 18.53,
+   "duration": 4.55,
+   "text": "Without a telescope, by eye alone, he catalogued over a thousand stars.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "pull back",
+    "action": "glowing star points connect into a table of numbers over the night sky"
+   },
+   "sfx": [
+    "ticks"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 23.08,
+   "duration": 3.83,
+   "text": "He measured the length of the year, off by just one minute.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "close",
+    "camera": "slow orbit",
+    "action": "a glowing number 365 d 6 h 10 m 8 s with a sun orbit ring"
+   },
+   "sfx": [
+    "clock"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 26.91,
+   "duration": 2.86,
+   "text": "But his son Abd al-Latif wanted the throne.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "slow push",
+    "action": "a young man in armour in shadow, firelight on his face, his hand on a sword"
+   },
+   "sfx": [
+    "fire crackle"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 29.77,
+   "duration": 3.34,
+   "text": "1449. Father and son met in battle. Ulugh Beg lost.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "whip pan",
+    "action": "two banners clash across a dusty plain, one falls"
+   },
+   "sfx": [
+    "drums",
+    "clash"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 33.11,
+   "duration": 4.37,
+   "text": "He was sent on pilgrimage. On the road, a hired killer beheaded him.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "static, then cut",
+    "action": "a small campfire on a dark road, a shadow raises a blade; cut to black before the blow"
+   },
+   "sfx": [
+    "wind",
+    "cut to silence"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 37.48,
+   "duration": 4.25,
+   "text": "Abd al-Latif ruled just six months. The observatory was torn down.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "time-lapse",
+    "action": "the tiled building crumbles into the hill, sand covers it, years pass"
+   },
+   "sfx": [
+    "rumble"
+   ]
+  },
+  {
+   "index": 13,
+   "start": 41.73,
+   "duration": 6.49,
+   "text": "In 1908 it was dug out of the earth. The killers are forgotten; Ulugh Beg's stars are still in the sky.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "crane up into stars",
+    "action": "the sextant arc revealed in an excavation, camera rises into a sky full of stars"
+   },
+   "sfx": [
+    "swell"
+   ]
+  }
+ ]
+}
