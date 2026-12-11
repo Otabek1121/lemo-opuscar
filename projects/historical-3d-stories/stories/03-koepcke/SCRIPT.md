@@ -2,7 +2,7 @@
 
 > Lightning tears apart LANSA Flight 508 over the Amazon; 17-year-old Juliane Koepcke falls 3 km strapped to her seat and walks out of the jungle 11 days later.
 
-Длительность по оценке: UZ ≈ 51.6 c, RU ≈ 45.9 c, EN ≈ 49.9 c
+Длительность по оценке: UZ ≈ 52.5 c, RU ≈ 45.9 c, EN ≈ 49.9 c
 
 ## 1. Проверенные факты
 
@@ -89,18 +89,18 @@
 | # | Время (UZ) | План | Камера | Что в кадре |
 |---|---|---|---|---|
 | 1 | 0.0–3.8 | wide aerial | camera falls with her, rotating | a girl strapped into a row of airplane seats spins down through grey storm clouds toward the endless green canopy |
-| 2 | 3.8–9.2 | medium two-shot | slow push-in down the aisle | Juliane by the window and her mother beside her smile, a wrapped Christmas gift on Juliane's lap |
-| 3 | 9.2–12.7 | wide | chase cam behind the plane | a four-engine turboprop airliner flies into a wall of black storm clouds lit from within by lightning |
-| 4 | 12.7–15.7 | wide | slow-motion orbit | a bolt of lightning hits the wing, fire flashes, the wing tears away, fuselage pieces separate in the storm |
-| 5 | 15.7–18.7 | close-up | locked to her face while background spins | Juliane's face in free fall, eyes closed, seat belt across her lap, rain droplets streaming upward |
-| 6 | 18.7–23.4 | top-down to close-up | top-down descent ending on her eyes | Juliane lies on the jungle floor beside her seat row, opens her swollen eyes, rain drips from leaves |
-| 7 | 23.4–28.2 | medium | slow arc around her | Juliane kneels at a small creek, cups water in her hand, a warm memory overlay of a father pointing at a river |
-| 8 | 28.2–30.9 | wide | long tracking shot from the side | Juliane wades knee-deep down a jungle creek, one sandal, time-lapse light changes from day to night to day |
-| 9 | 30.9–34.6 | close-up | slow handheld push | exhausted Juliane sits on a root holding her bandaged arm, flies buzz around, she looks at a small bag of sweets, nearly empty |
-| 10 | 34.6–36.9 | wide reveal | over-the-shoulder push through leaves | Juliane parts large leaves and sees a hut and a boat on the riverbank, sunlight breaks through |
-| 11 | 36.9–41.7 | medium | slow lateral move | a logger kneels beside Juliane and carefully pours from a metal fuel can onto her arm, she clenches her teeth, shown from the side, no gore |
-| 12 | 41.7–46.4 | extreme wide aerial | drone rising high above | a small wooden boat carries her down a wide winding brown river through the endless rainforest |
-| 13 | 46.4–51.6 | medium wide | slow crane up revealing the canopy | an adult woman scientist with binoculars and a notebook stands in a sunlit clearing under giant trees, seen from behind |
+| 2 | 3.8–11.4 | medium two-shot | slow push-in down the aisle | Juliane by the window and her mother beside her smile, a wrapped Christmas gift on Juliane's lap |
+| 3 | 11.4–14.5 | wide | chase cam behind the plane | a four-engine turboprop airliner flies into a wall of black storm clouds lit from within by lightning |
+| 4 | 14.5–17.3 | wide | slow-motion orbit | a bolt of lightning hits the wing, fire flashes, the wing tears away, fuselage pieces separate in the storm |
+| 5 | 17.3–19.6 | close-up | locked to her face while background spins | Juliane's face in free fall, eyes closed, seat belt across her lap, rain droplets streaming upward |
+| 6 | 19.6–25.3 | top-down to close-up | top-down descent ending on her eyes | Juliane lies on the jungle floor beside her seat row, opens her swollen eyes, rain drips from leaves |
+| 7 | 25.3–30.7 | medium | slow arc around her | Juliane kneels at a small creek, cups water in her hand, a warm memory overlay of a father pointing at a river |
+| 8 | 30.7–33.0 | wide | long tracking shot from the side | Juliane wades knee-deep down a jungle creek, one sandal, time-lapse light changes from day to night to day |
+| 9 | 33.0–36.2 | close-up | slow handheld push | exhausted Juliane sits on a root holding her bandaged arm, flies buzz around, she looks at a small bag of sweets, nearly empty |
+| 10 | 36.2–38.3 | wide reveal | over-the-shoulder push through leaves | Juliane parts large leaves and sees a hut and a boat on the riverbank, sunlight breaks through |
+| 11 | 38.3–42.6 | medium | slow lateral move | a logger kneels beside Juliane and carefully pours from a metal fuel can onto her arm, she clenches her teeth, shown from the side, no gore |
+| 12 | 42.6–47.6 | extreme wide aerial | drone rising high above | a small wooden boat carries her down a wide winding brown river through the endless rainforest |
+| 13 | 47.6–52.6 | medium wide | slow crane up revealing the canopy | an adult woman scientist with binoculars and a notebook stands in a sunlit clearing under giant trees, seen from behind |
 
 ### Персонажи (одинаковые во всех кадрах)
 

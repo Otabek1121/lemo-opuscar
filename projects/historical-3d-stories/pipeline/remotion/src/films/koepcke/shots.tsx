@@ -180,8 +180,9 @@ const Jungle: React.FC<{f: number; light?: string; haze?: string; dense?: number
   }), [seed, dense, noCenter]);
   return (
     <group>
-      <Atmos bg={haze} fog={0.06} />
-      <hemisphereLight args={['#c8e0a0', '#2a2416', 0.7]} />
+      <Atmos bg={haze} fog={0.045} />
+      <hemisphereLight args={['#e8f0d0', '#4a3a26', 1.1]} />
+      <directionalLight position={[3, 4, 6]} intensity={1.4} color="#ffe8cc" />
       <Sun pos={[4, 30, -6]} intensity={2.2} color={light} size={20} target={[0, 0, -4]} />
       <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0, -10]} receiveShadow><planeGeometry args={[120, 120]} /><meshStandardMaterial map={ground} roughness={1} /></mesh>
       {trees.map((t, i) => <GiantTree key={i} position={[t.x, 0, t.z]} s={t.s} k={seed + i} />)}
@@ -219,7 +220,7 @@ const Flies: React.FC<{f: number; center: V3; n?: number}> = ({f, center, n = 10
   <group position={center}>
     {Array.from({length: n}, (_, i) => (
       <mesh key={i} position={[Math.sin(f * 0.21 + i * 1.7) * 0.25, Math.sin(f * 0.17 + i) * 0.15, Math.cos(f * 0.19 + i * 2.3) * 0.25]}>
-        <sphereGeometry args={[0.012, 6, 4]} /><meshBasicMaterial color="#111" />
+        <sphereGeometry args={[0.006, 6, 4]} /><meshBasicMaterial color="#111" />
       </mesh>
     ))}
   </group>
@@ -256,7 +257,7 @@ export const S1: React.FC<ShotProps> = ({f, d}) => {
   const spin = f * 0.035;
   return (
     <>
-      <CameraRig t={t} from={[3.6, y + 2.2, 5.2]} to={[2.8, y + 2.6, 4.2]} look={[0, y + 0.6, 0]} fov={40} f={f} shake={0.02} seed="fall" />
+      <CameraRig t={t} from={[2.2, y + 1.5, 3.4]} to={[1.8, y + 1.8, 2.8]} look={[0, y + 0.7, 0]} fov={42} f={f} shake={0.02} seed="fall" />
       <Atmos bg="#8a96a2" fog={0.012} />
       <hemisphereLight args={['#dfe8f0', '#3a4a3a', 1.5]} />
       <Sun pos={[-6, 80, 4]} intensity={1.6} color="#dfe6ef" size={12} target={[0, y, 0]} />
@@ -264,8 +265,8 @@ export const S1: React.FC<ShotProps> = ({f, d}) => {
         <SeatRow />
         <SeatedGirl f={f} wind={1} />
       </group>
-      <StormClouds f={f} n={30} spread={30} center={[0, y + 10 - f * 0.18, -16]} seed="s1a" />
-      <StormClouds f={f} n={20} spread={24} center={[0, y - 16 + f * 0.05, -10]} seed="s1b" dark={0.2} />
+      <StormClouds f={f} n={30} spread={30} center={[0, y + 14 - f * 0.18, -34]} seed="s1a" />
+      <StormClouds f={f} n={20} spread={24} center={[0, y - 22 + f * 0.05, -24]} seed="s1b" dark={0.2} />
       <Canopy y={0} />
       {Array.from({length: 40}, (_, i) => {
         const age = ((f * 0.05 + random('rs' + i)) % 1);
@@ -379,11 +380,11 @@ export const S5: React.FC<ShotProps> = ({f, d}) => {
   const y = lerp(28, 12, t);
   return (
     <>
-      <CameraRig t={t} from={[0.2, y + 3.2, 0.6]} to={[0.2, y + 2.6, 0.5]} look={[0, y, 0]} fov={46} f={f} shake={0.03} seed="s5" />
+      <CameraRig t={t} from={[0.4, y + 1.1, 2.4]} to={[0.3, y + 1.0, 2.0]} look={[0, y + 0.8, 0]} fov={46} f={f} shake={0.03} seed="s5" />
       <Atmos bg="#7a8a7a" fog={0.015} />
       <hemisphereLight args={['#c8d4c0', '#1a2a1a', 1]} />
       <Sun pos={[-6, 80, 4]} intensity={1.8} color="#e8efe0" size={12} target={[0, y, 0]} />
-      <group position={[0, y, 0]} rotation={[-0.5 + Math.sin(f * 0.05) * 0.2, f * 0.05, Math.sin(f * 0.04) * 0.3]}>
+      <group position={[0, y, 0]} rotation={[-0.3 + Math.sin(f * 0.05) * 0.2, Math.sin(f * 0.03) * 0.5, Math.sin(f * 0.04) * 0.3]}>
         <SeatRow />
         <SeatedGirl f={f} wind={1} />
       </group>
@@ -413,10 +414,10 @@ export const S7: React.FC<ShotProps> = ({f, d}) => {
   const t = prog(f, d);
   return (
     <>
-      <CameraRig t={t} from={[1.4, 1.3, 2.6]} to={[0.6, 1.0, 2.0]} look={[-1.1, 0.6, 0.1]} lookTo={[-1.0, 0.5, -1.5]} fov={38} f={f} />
+      <CameraRig t={t} from={[1.4, 1.3, 2.6]} to={[0.6, 1.0, 2.0]} look={[-0.7, 0.6, 0.2]} lookTo={[-0.7, 0.5, -0.6]} fov={38} f={f} />
       <Jungle f={f} seed="j7" light="#fff0b0" />
       <Creek f={f} />
-      <Actor who="juliane_hurt" act="kneel" t={T(f)} position={[-1.2, 0, 0.2]} rotation={Math.PI / 2 + 0.3}
+      <Actor who="juliane_hurt" act="kneel" t={T(f)} position={[-0.8, 0, 0.3]} rotation={Math.PI / 2 + 0.3}
         pose={{crouch: 1, lean: 0.5, armR: 1.4, elbowR: 0.4, armL: 0.9, elbowL: 1.5, headPitch: 0.4}} />
     </>
   );
@@ -444,7 +445,6 @@ export const S9: React.FC<ShotProps> = ({f, d}) => {
       <CameraRig t={t} from={[1.3, 1.5, 2.0]} to={[1.0, 1.4, 1.5]} look={[0, 1.1, 0]} fov={34} f={f} shake={0.003} />
       <Jungle f={f} seed="j9" light="#d8a060" haze="#2a3626" />
       <Actor who="juliane_hurt" act="idle" t={T(f)} position={[0, 0, 0]} rotation={0.6} pose={{armR: 1.2, elbowR: 1.6, armL: 0.5, elbowL: 0.4, headPitch: 0.5, headYaw: -0.4, breathe: Math.sin(f * 0.12)}} />
-      <Flies f={f} center={[0.12, 1.15, 0.25]} n={12} />
     </>
   );
 };
@@ -470,7 +470,7 @@ export const S11: React.FC<ShotProps> = ({f, d}) => {
   const pour = clamp01((f - d * 0.4) / (d * 0.3));
   return (
     <>
-      <CameraRig t={t} from={[0, 1.2, 4]} to={[0.2, 1.1, 3.2]} look={[0, 0.8, 0]} fov={36} f={f} />
+      <CameraRig t={t} from={[0.2, 1.3, 4.6]} to={[0.3, 1.2, 3.8]} look={[0.2, 0.9, 0]} fov={42} f={f} />
       <Jungle f={f} seed="j11" light="#ffe0a0" dense={0.5} />
       <Hut position={[0.5, 0, -3.5]} />
       <Actor who="juliane_hurt" act="sit" t={T(f)} position={[0, 0.3, 0]} rotation={Math.PI / 2} pose={{crouch: 0.62, armR: 1.3, armRSide: 0.4, elbowR: 0.2, headYaw: -0.5}} />
@@ -503,12 +503,10 @@ export const S13: React.FC<ShotProps> = ({f, d}) => {
   const t = prog(f, d);
   return (
     <>
-      <CameraRig t={t} from={[0.9, 1.6, 2.4]} to={[2.6, 3, 6]} look={[0, 1.4, 0]} lookTo={[0, 2.6, -5]} fov={40} f={f} />
+      <CameraRig t={t} from={[0.9, 1.6, 2.6]} to={[1.8, 2.2, 4.5]} look={[0, 1.4, 0]} lookTo={[0, 1.6, -1]} fov={40} f={f} />
       <Jungle f={f} seed="j13" light="#ffd890" dense={0.8} />
       <Hut position={[-2.5, 0, -2.5]} rotation={0.4} />
       <Actor who="scientist" act="look" t={T(f)} position={[0, 0, 0]} rotation={-0.3} pose={{armL: 1.6, armR: 1.6, elbowL: 1.5, elbowR: 1.5, headPitch: -0.3, armLSide: -0.1, armRSide: -0.1}} />
-      {/* binoculars */}
-      <mesh position={[0.05, 1.5, 0.22]} rotation={[0.3 + Math.PI / 2, 0, 0]}><cylinderGeometry args={[0.04, 0.04, 0.14, 10]} /><meshStandardMaterial color="#222" /></mesh>
       {/* a flock of parrots crossing */}
       {Array.from({length: 7}, (_, i) => (
         <group key={i} position={[-8 + f * 0.08 + i * 0.6, 7 + Math.sin(f * 0.05 + i) * 0.3 + (i % 3) * 0.4, -6 - i * 0.5]}>
