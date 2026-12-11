@@ -1,123 +1,103 @@
 1
-00:00:00,100 --> 00:00:02,020
-Bu odamning boshini o'z o'g'li
+00:00:00,100 --> 00:00:02,023
+Bu shohning boshini o'z o'g'li
 
 2
-00:00:02,020 --> 00:00:02,660
-kestirgan.
+00:00:02,023 --> 00:00:02,600
+kestirdi!
 
 3
-00:00:02,910 --> 00:00:04,823
-Uning aybi? U osmonni hammadan
+00:00:02,850 --> 00:00:04,400
+Nega? Hozir bilasiz.
 
 4
-00:00:04,823 --> 00:00:05,780
-yaxshi bilardi.
+00:00:04,650 --> 00:00:06,176
+Ulug'bek. Amir Temurning
 
 5
-00:00:06,030 --> 00:00:07,514
-Samarqand, 1420-yillar.
+00:00:06,176 --> 00:00:08,020
+nabirasi. Samarqand hukmdori.
 
 6
-00:00:07,514 --> 00:00:09,256
-Temurning nabirasi Ulug'bek
+00:00:08,270 --> 00:00:10,116
+Boshqa shohlar urush qildi. U
 
 7
-00:00:09,256 --> 00:00:10,030
-hukmdor edi.
+00:00:10,116 --> 00:00:11,580
+esa yulduzlarni sanadi.
 
 8
-00:00:10,280 --> 00:00:11,689
-Lekin u qilichni emas,
+00:00:11,830 --> 00:00:13,891
+Qirq metrlik sekstant qurdirdi —
 
 9
-00:00:11,689 --> 00:00:12,970
-yulduzlarni tanladi.
+00:00:13,891 --> 00:00:15,565
+o'sha davrda dunyodagi eng
 
 10
-00:00:13,220 --> 00:00:15,204
-Shahar tepasida ulkan rasadxona
+00:00:15,565 --> 00:00:16,080
+kattasi!
 
 11
-00:00:15,204 --> 00:00:15,780
-qurdirdi.
+00:00:16,330 --> 00:00:17,989
+Teleskop yo'q. Faqat ko'z.
 
 12
-00:00:16,030 --> 00:00:17,821
-Ichida — radiusi qirq metrli
+00:00:17,989 --> 00:00:19,520
+Natija — 1018 ta yulduz!
 
 13
-00:00:17,821 --> 00:00:18,780
-ulkan sekstant.
+00:00:19,770 --> 00:00:21,811
+Yil uzunligini hisobladi. Xatosi
 
 14
-00:00:19,030 --> 00:00:21,088
-Teleskopsiz, faqat ko'z bilan, u
+00:00:21,811 --> 00:00:22,640
+— bir daqiqa!
 
 15
-00:00:21,088 --> 00:00:23,081
-mingdan ortiq yulduzni jadvalga
-
-16
-00:00:23,081 --> 00:00:23,660
-tushirdi.
-
-17
-00:00:23,910 --> 00:00:25,881
-Yil uzunligini hisobladi: atigi
-
-18
-00:00:25,881 --> 00:00:27,280
-bir daqiqa xato bilan.
-
-19
-00:00:27,530 --> 00:00:29,392
+00:00:22,890 --> 00:00:24,752
 Ammo o'g'li Abdullatif taxtni
 
-20
-00:00:29,392 --> 00:00:29,970
+16
+00:00:24,752 --> 00:00:25,330
 xohlardi.
 
+17
+00:00:25,580 --> 00:00:27,130
+Jang. Ota yutqazdi.
+
+18
+00:00:27,380 --> 00:00:29,363
+Uni hajga jo'natishdi... Yo'lda
+
+19
+00:00:29,363 --> 00:00:30,130
+esa — qotil.
+
+20
+00:00:30,380 --> 00:00:32,168
+Rasadxonani buzib, yer bilan
+
 21
-00:00:30,220 --> 00:00:32,125
-1449-yil. Ota va o'g'il jangda
+00:00:32,168 --> 00:00:33,190
+yakson qilishdi.
 
 22
-00:00:32,125 --> 00:00:34,030
-to'qnashdi. Ulug'bek yutqazdi.
+00:00:33,440 --> 00:00:35,357
+O'g'il-chi? Olti oy o'tib, uni
 
 23
-00:00:34,280 --> 00:00:36,123
-Uni hajga jo'natishdi. Yo'lda
+00:00:35,357 --> 00:00:36,380
+ham o'ldirishdi.
 
 24
-00:00:36,123 --> 00:00:38,030
-yollangan qotil boshini kesdi.
+00:00:36,630 --> 00:00:38,556
+Qotillarni hech kim eslamaydi.
 
 25
-00:00:38,280 --> 00:00:40,144
-Abdullatif bor-yo'g'i olti oy
+00:00:38,556 --> 00:00:40,610
+Ulug'bekning yulduzlari esa hali
 
 26
-00:00:40,144 --> 00:00:42,137
-hukm surdi. Rasadxona esa buzib
-
-27
-00:00:42,137 --> 00:00:42,780
-tashlandi.
-
-28
-00:00:43,030 --> 00:00:44,708
-1908-yilda uni yer ostidan
-
-29
-00:00:44,708 --> 00:00:46,514
-topishdi. Qotillar unutildi,
-
-30
-00:00:46,514 --> 00:00:48,257
-Ulug'bekning yulduzlari esa
-
-31
-00:00:48,257 --> 00:00:49,160
-hamon osmonda.
+00:00:40,610 --> 00:00:41,380
+ham osmonda.

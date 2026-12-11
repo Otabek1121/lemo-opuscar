@@ -3,158 +3,124 @@
  "lang": "uz",
  "title": "Yulduzlar uchun o'ldirilgan shoh",
  "fps": 30,
- "durationInFrames": 1479,
+ "durationInFrames": 1246,
  "music": null,
  "shots": [
   {
    "index": 1,
    "start": 0.0,
-   "duration": 2.81,
-   "text": "Bu odamning boshini o'z o'g'li kestirgan.",
+   "duration": 2.75,
+   "text": "Bu shohning boshini o'z o'g'li kestirdi!",
    "clip": null,
    "keyframe": null,
    "voice": null,
    "sfxFiles": [],
    "card": {
     "framing": "close",
-    "camera": "slow push-in, low angle",
-    "action": "a robed old man in a white turban kneels on a dark road at night, a blade glints above him"
+    "camera": "",
+    "action": "robed old man in a white turban kneels on a dark road, a blade glints above"
    },
-   "sfx": [
-    "wind",
-    "metal ring"
-   ]
+   "sfx": []
   },
   {
    "index": 2,
-   "start": 2.81,
-   "duration": 3.12,
-   "text": "Uning aybi? U osmonni hammadan yaxshi bilardi.",
+   "start": 2.75,
+   "duration": 1.8,
+   "text": "Nega? Hozir bilasiz.",
    "clip": null,
    "keyframe": null,
    "voice": null,
    "sfxFiles": [],
    "card": {
-    "framing": "wide",
-    "camera": "tilt up to the stars",
-    "action": "the same man stands on a rooftop under a sky full of stars that slowly rotate"
+    "framing": "close",
+    "camera": "",
+    "action": "the blade freezes, camera whips away"
    },
-   "sfx": [
-    "shimmer"
-   ]
+   "sfx": []
   },
   {
    "index": 3,
-   "start": 5.93,
-   "duration": 4.25,
-   "text": "Samarqand, 1420-yillar. Temurning nabirasi Ulug'bek hukmdor edi.",
+   "start": 4.55,
+   "duration": 3.62,
+   "text": "Ulug'bek. Amir Temurning nabirasi. Samarqand hukmdori.",
    "clip": null,
    "keyframe": null,
    "voice": null,
    "sfxFiles": [],
    "card": {
     "framing": "aerial",
-    "camera": "drone glide over the domes",
-    "action": "turquoise domes and portals of Registan at golden hour, the ruler walks in the square"
+    "camera": "",
+    "action": "Registan domes at golden hour, the ruler walks across the square"
    },
-   "sfx": [
-    "crowd",
-    "birds"
-   ]
+   "sfx": []
   },
   {
    "index": 4,
-   "start": 10.18,
-   "duration": 2.94,
-   "text": "Lekin u qilichni emas, yulduzlarni tanladi.",
+   "start": 8.17,
+   "duration": 3.56,
+   "text": "Boshqa shohlar urush qildi. U esa yulduzlarni sanadi.",
    "clip": null,
    "keyframe": null,
    "voice": null,
    "sfxFiles": [],
    "card": {
     "framing": "medium",
-    "camera": "orbit",
-    "action": "the ruler sets a sword down on a table and picks up a brass astrolabe"
+    "camera": "",
+    "action": "sword laid down, astrolabe picked up"
    },
-   "sfx": [
-    "metal clank"
-   ]
+   "sfx": []
   },
   {
    "index": 5,
-   "start": 13.12,
-   "duration": 2.81,
-   "text": "Shahar tepasida ulkan rasadxona qurdirdi.",
+   "start": 11.73,
+   "duration": 4.5,
+   "text": "Qirq metrlik sekstant qurdirdi — o'sha davrda dunyodagi eng kattasi!",
    "clip": null,
    "keyframe": null,
    "voice": null,
    "sfxFiles": [],
    "card": {
     "framing": "wide",
-    "camera": "crane up as it rises",
-    "action": "a round three-storey tiled building rises on a hill at dusk"
+    "camera": "",
+    "action": "the observatory rises; camera dives along the giant marble arc"
    },
-   "sfx": [
-    "stone rumble"
-   ]
+   "sfx": []
   },
   {
    "index": 6,
-   "start": 15.93,
-   "duration": 3.0,
-   "text": "Ichida — radiusi qirq metrli ulkan sekstant.",
+   "start": 16.23,
+   "duration": 3.44,
+   "text": "Teleskop yo'q. Faqat ko'z. Natija — 1018 ta yulduz!",
    "clip": null,
    "keyframe": null,
    "voice": null,
    "sfxFiles": [],
    "card": {
     "framing": "wide",
-    "camera": "dive down along the arc",
-    "action": "a vast marble arc descends into the earth, a tiny figure stands on its steps"
+    "camera": "",
+    "action": "stars light up one by one, a constellation draws itself"
    },
-   "sfx": [
-    "echo"
-   ]
+   "sfx": []
   },
   {
    "index": 7,
-   "start": 18.93,
-   "duration": 4.88,
-   "text": "Teleskopsiz, faqat ko'z bilan, u mingdan ortiq yulduzni jadvalga tushirdi.",
-   "clip": null,
-   "keyframe": null,
-   "voice": null,
-   "sfxFiles": [],
-   "card": {
-    "framing": "wide",
-    "camera": "pull back",
-    "action": "glowing star points connect into a table of numbers over the night sky"
-   },
-   "sfx": [
-    "ticks"
-   ]
-  },
-  {
-   "index": 8,
-   "start": 23.81,
-   "duration": 3.62,
-   "text": "Yil uzunligini hisobladi: atigi bir daqiqa xato bilan.",
+   "start": 19.67,
+   "duration": 3.12,
+   "text": "Yil uzunligini hisobladi. Xatosi — bir daqiqa!",
    "clip": null,
    "keyframe": null,
    "voice": null,
    "sfxFiles": [],
    "card": {
     "framing": "close",
-    "camera": "slow orbit",
-    "action": "a glowing number 365 d 6 h 10 m 8 s with a sun orbit ring"
+    "camera": "",
+    "action": "glowing 365 d 6 h 10 m with a sun ring"
    },
-   "sfx": [
-    "clock"
-   ]
+   "sfx": []
   },
   {
-   "index": 9,
-   "start": 27.43,
+   "index": 8,
+   "start": 22.79,
    "duration": 2.69,
    "text": "Ammo o'g'li Abdullatif taxtni xohlardi.",
    "clip": null,
@@ -163,86 +129,90 @@
    "sfxFiles": [],
    "card": {
     "framing": "medium",
-    "camera": "slow push",
-    "action": "a young man in armour in shadow, firelight on his face, his hand on a sword"
+    "camera": "",
+    "action": "young man in armour in firelight, hand on sword"
    },
-   "sfx": [
-    "fire crackle"
-   ]
+   "sfx": []
+  },
+  {
+   "index": 9,
+   "start": 25.48,
+   "duration": 1.8,
+   "text": "Jang. Ota yutqazdi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "wide",
+    "camera": "",
+    "action": "two banners clash, one falls"
+   },
+   "sfx": []
   },
   {
    "index": 10,
-   "start": 30.12,
-   "duration": 4.06,
-   "text": "1449-yil. Ota va o'g'il jangda to'qnashdi. Ulug'bek yutqazdi.",
+   "start": 27.28,
+   "duration": 3.0,
+   "text": "Uni hajga jo'natishdi... Yo'lda esa — qotil.",
    "clip": null,
    "keyframe": null,
    "voice": null,
    "sfxFiles": [],
    "card": {
     "framing": "wide",
-    "camera": "whip pan",
-    "action": "two banners clash across a dusty plain, one falls"
+    "camera": "",
+    "action": "campfire, a shadow raises a blade; cut to black"
    },
-   "sfx": [
-    "drums",
-    "clash"
-   ]
+   "sfx": []
   },
   {
    "index": 11,
-   "start": 34.18,
-   "duration": 4.0,
-   "text": "Uni hajga jo'natishdi. Yo'lda yollangan qotil boshini kesdi.",
+   "start": 30.28,
+   "duration": 3.06,
+   "text": "Rasadxonani buzib, yer bilan yakson qilishdi.",
    "clip": null,
    "keyframe": null,
    "voice": null,
    "sfxFiles": [],
    "card": {
     "framing": "wide",
-    "camera": "static, then cut",
-    "action": "a small campfire on a dark road, a shadow raises a blade; cut to black before the blow"
+    "camera": "",
+    "action": "the drum crumbles into the hill"
    },
-   "sfx": [
-    "wind",
-    "cut to silence"
-   ]
+   "sfx": []
   },
   {
    "index": 12,
-   "start": 38.18,
-   "duration": 4.75,
-   "text": "Abdullatif bor-yo'g'i olti oy hukm surdi. Rasadxona esa buzib tashlandi.",
+   "start": 33.34,
+   "duration": 3.19,
+   "text": "O'g'il-chi? Olti oy o'tib, uni ham o'ldirishdi.",
    "clip": null,
    "keyframe": null,
    "voice": null,
    "sfxFiles": [],
    "card": {
-    "framing": "wide",
-    "camera": "time-lapse",
-    "action": "the tiled building crumbles into the hill, sand covers it, years pass"
+    "framing": "medium",
+    "camera": "",
+    "action": "the empty throne, the son's helmet rolls on the floor"
    },
-   "sfx": [
-    "rumble"
-   ]
+   "sfx": []
   },
   {
    "index": 13,
-   "start": 42.93,
-   "duration": 6.38,
-   "text": "1908-yilda uni yer ostidan topishdi. Qotillar unutildi, Ulug'bekning yulduzlari esa hamon osmonda.",
+   "start": 36.53,
+   "duration": 5.0,
+   "text": "Qotillarni hech kim eslamaydi. Ulug'bekning yulduzlari esa hali ham osmonda.",
    "clip": null,
    "keyframe": null,
    "voice": null,
    "sfxFiles": [],
    "card": {
     "framing": "wide",
-    "camera": "crane up into stars",
-    "action": "the sextant arc revealed in an excavation, camera rises into a sky full of stars"
+    "camera": "",
+    "action": "the excavated arc, camera rises into a sky full of stars"
    },
-   "sfx": [
-    "swell"
-   ]
+   "sfx": []
   }
  ]
 }

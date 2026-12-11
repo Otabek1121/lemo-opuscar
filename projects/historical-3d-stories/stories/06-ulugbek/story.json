@@ -13,7 +13,8 @@
   "He measured the sidereal year as 365 d 6 h 10 min 8 s, about a minute off.",
   "His son Abd al-Latif defeated him in 1449; Ulugh Beg was sent on pilgrimage and killed on the way (27 October 1449) by a hired assassin.",
   "Abd al-Latif was himself killed about six months later (1450).",
-  "The observatory worked for little more than 30 years and was destroyed; archaeologist V. L. Vyatkin found the underground part of the sextant in 1908."
+  "The observatory worked for little more than 30 years and was destroyed; archaeologist V. L. Vyatkin found the underground part of the sextant in 1908.",
+  "Abd al-Latif was killed about six months after his father's death (May 1450)."
  ],
  "fact_framing": "No gore: cut to black before the blow. Religious figures not depicted.",
  "sources": [
@@ -39,145 +40,115 @@
  "shots": [
   {
    "vo": {
-    "uz": "Bu odamning boshini o'z o'g'li kestirgan.",
-    "ru": "Этому человеку отрубили голову по приказу собственного сына.",
-    "en": "His own son ordered his head cut off."
+    "uz": "Bu shohning boshini o'z o'g'li kestirdi!",
+    "ru": "Этому царю отрубили голову по приказу собственного сына!",
+    "en": "His own son had this king beheaded!"
    },
    "location": "night_road",
    "chars": [
     "ulugbek"
    ],
    "framing": "close",
-   "action": "a robed old man in a white turban kneels on a dark road at night, a blade glints above him",
-   "camera": "slow push-in, low angle",
-   "motion": "blade glint, wind",
-   "sfx": [
-    "wind",
-    "metal ring"
-   ]
+   "action": "robed old man in a white turban kneels on a dark road, a blade glints above",
+   "camera": "",
+   "motion": "",
+   "sfx": []
   },
   {
    "vo": {
-    "uz": "Uning aybi? U osmonni hammadan yaxshi bilardi.",
-    "ru": "Его вина? Он знал небо лучше всех.",
-    "en": "His crime? He knew the sky better than anyone."
+    "uz": "Nega? Hozir bilasiz.",
+    "ru": "За что? Сейчас узнаете.",
+    "en": "Why? You're about to find out."
    },
-   "location": "sky",
+   "location": "night_road",
    "chars": [
     "ulugbek"
    ],
-   "framing": "wide",
-   "action": "the same man stands on a rooftop under a sky full of stars that slowly rotate",
-   "camera": "tilt up to the stars",
-   "motion": "stars wheel",
-   "sfx": [
-    "shimmer"
-   ]
+   "framing": "close",
+   "action": "the blade freezes, camera whips away",
+   "camera": "",
+   "motion": "",
+   "sfx": []
   },
   {
    "vo": {
-    "uz": "Samarqand, 1420-yillar. Temurning nabirasi Ulug'bek hukmdor edi.",
-    "ru": "Самарканд, 1420-е. Правителем был внук Тимура Улугбек.",
-    "en": "Samarkand, the 1420s. Timur's grandson Ulugh Beg was its ruler."
+    "uz": "Ulug'bek. Amir Temurning nabirasi. Samarqand hukmdori.",
+    "ru": "Улугбек. Внук Амира Тимура. Правитель Самарканда.",
+    "en": "Ulugh Beg. Grandson of Timur. Ruler of Samarkand."
    },
    "location": "samarkand",
    "chars": [
     "ulugbek"
    ],
    "framing": "aerial",
-   "action": "turquoise domes and portals of Registan at golden hour, the ruler walks in the square",
-   "camera": "drone glide over the domes",
-   "motion": "banners flutter",
-   "sfx": [
-    "crowd",
-    "birds"
-   ]
+   "action": "Registan domes at golden hour, the ruler walks across the square",
+   "camera": "",
+   "motion": "",
+   "sfx": []
   },
   {
    "vo": {
-    "uz": "Lekin u qilichni emas, yulduzlarni tanladi.",
-    "ru": "Но он выбрал не меч, а звёзды.",
-    "en": "But he chose the stars, not the sword."
+    "uz": "Boshqa shohlar urush qildi. U esa yulduzlarni sanadi.",
+    "ru": "Другие цари воевали. А он считал звёзды.",
+    "en": "Other kings made war. He counted stars."
    },
    "location": "throne",
    "chars": [
     "ulugbek"
    ],
    "framing": "medium",
-   "action": "the ruler sets a sword down on a table and picks up a brass astrolabe",
-   "camera": "orbit",
-   "motion": "sword set down, astrolabe spins",
-   "sfx": [
-    "metal clank"
-   ]
+   "action": "sword laid down, astrolabe picked up",
+   "camera": "",
+   "motion": "",
+   "sfx": []
   },
   {
    "vo": {
-    "uz": "Shahar tepasida ulkan rasadxona qurdirdi.",
-    "ru": "Над городом он построил огромную обсерваторию.",
-    "en": "Above the city he built a giant observatory."
-   },
-   "location": "observatory",
-   "chars": [],
-   "framing": "wide",
-   "action": "a round three-storey tiled building rises on a hill at dusk",
-   "camera": "crane up as it rises",
-   "motion": "building assembles",
-   "sfx": [
-    "stone rumble"
-   ]
-  },
-  {
-   "vo": {
-    "uz": "Ichida — radiusi qirq metrli ulkan sekstant.",
-    "ru": "Внутри — гигантский секстант радиусом сорок метров.",
-    "en": "Inside: a gigantic sextant with a forty-metre radius."
+    "uz": "Qirq metrlik sekstant qurdirdi — o'sha davrda dunyodagi eng kattasi!",
+    "ru": "Построил секстант в сорок метров, самый большой в мире того времени!",
+    "en": "He built a forty-metre sextant, the largest in the world at the time!"
    },
    "location": "sextant",
    "chars": [
     "ulugbek"
    ],
    "framing": "wide",
-   "action": "a vast marble arc descends into the earth, a tiny figure stands on its steps",
-   "camera": "dive down along the arc",
-   "motion": "moonlight sweeps along the rails",
-   "sfx": [
-    "echo"
-   ]
+   "action": "the observatory rises; camera dives along the giant marble arc",
+   "camera": "",
+   "motion": "",
+   "sfx": []
   },
   {
    "vo": {
-    "uz": "Teleskopsiz, faqat ko'z bilan, u mingdan ortiq yulduzni jadvalga tushirdi.",
-    "ru": "Без телескопа, на глаз, он занёс в таблицы больше тысячи звёзд.",
-    "en": "Without a telescope, by eye alone, he catalogued over a thousand stars."
+    "uz": "Teleskop yo'q. Faqat ko'z. Natija — 1018 ta yulduz!",
+    "ru": "Ни телескопа. Только глаза. Итог: 1018 звёзд!",
+    "en": "No telescope. Just his eyes. Result: 1,018 stars!"
    },
    "location": "sky",
    "chars": [
     "ulugbek"
    ],
    "framing": "wide",
-   "action": "glowing star points connect into a table of numbers over the night sky",
-   "camera": "pull back",
-   "motion": "stars light up one by one",
-   "sfx": [
-    "ticks"
-   ]
+   "action": "stars light up one by one, a constellation draws itself",
+   "camera": "",
+   "motion": "",
+   "sfx": []
   },
   {
    "vo": {
-    "uz": "Yil uzunligini hisobladi: atigi bir daqiqa xato bilan.",
-    "ru": "Он вычислил длину года с ошибкой всего в минуту.",
-    "en": "He measured the length of the year, off by just one minute."
+    "uz": "Yil uzunligini hisobladi. Xatosi — bir daqiqa!",
+    "ru": "Он вычислил длину года. Ошибка — одна минута!",
+    "en": "He measured the length of the year. Off by one minute!"
    },
    "location": "sky",
-   "chars": [],
+   "chars": [
+    "ulugbek"
+   ],
    "framing": "close",
-   "action": "a glowing number 365 d 6 h 10 m 8 s with a sun orbit ring",
-   "camera": "slow orbit",
-   "motion": "numbers tick",
-   "sfx": [
-    "clock"
-   ]
+   "action": "glowing 365 d 6 h 10 m with a sun ring",
+   "camera": "",
+   "motion": "",
+   "sfx": []
   },
   {
    "vo": {
@@ -187,86 +158,93 @@
    },
    "location": "throne",
    "chars": [
-    "son"
+    "ulugbek"
    ],
    "framing": "medium",
-   "action": "a young man in armour in shadow, firelight on his face, his hand on a sword",
-   "camera": "slow push",
-   "motion": "fire flicker",
-   "sfx": [
-    "fire crackle"
-   ]
+   "action": "young man in armour in firelight, hand on sword",
+   "camera": "",
+   "motion": "",
+   "sfx": []
   },
   {
    "vo": {
-    "uz": "1449-yil. Ota va o'g'il jangda to'qnashdi. Ulug'bek yutqazdi.",
-    "ru": "1449 год. Отец и сын сошлись в битве. Улугбек проиграл.",
-    "en": "1449. Father and son met in battle. Ulugh Beg lost."
+    "uz": "Jang. Ota yutqazdi.",
+    "ru": "Битва. Отец проиграл.",
+    "en": "Battle. The father lost."
    },
    "location": "battlefield",
    "chars": [
-    "ulugbek",
-    "son"
+    "ulugbek"
    ],
    "framing": "wide",
-   "action": "two banners clash across a dusty plain, one falls",
-   "camera": "whip pan",
-   "motion": "banners, dust",
-   "sfx": [
-    "drums",
-    "clash"
-   ]
+   "action": "two banners clash, one falls",
+   "camera": "",
+   "motion": "",
+   "sfx": []
   },
   {
    "vo": {
-    "uz": "Uni hajga jo'natishdi. Yo'lda yollangan qotil boshini kesdi.",
-    "ru": "Его отправили в хадж. По дороге наёмный убийца отрубил ему голову.",
-    "en": "He was sent on pilgrimage. On the road, a hired killer beheaded him."
+    "uz": "Uni hajga jo'natishdi... Yo'lda esa — qotil.",
+    "ru": "Его отправили в хадж... А по дороге — убийца.",
+    "en": "He was sent on pilgrimage... and on the road, a killer."
    },
    "location": "night_road",
    "chars": [
     "ulugbek"
    ],
    "framing": "wide",
-   "action": "a small campfire on a dark road, a shadow raises a blade; cut to black before the blow",
-   "camera": "static, then cut",
-   "motion": "fire, shadow",
-   "sfx": [
-    "wind",
-    "cut to silence"
-   ]
+   "action": "campfire, a shadow raises a blade; cut to black",
+   "camera": "",
+   "motion": "",
+   "sfx": []
   },
   {
    "vo": {
-    "uz": "Abdullatif bor-yo'g'i olti oy hukm surdi. Rasadxona esa buzib tashlandi.",
-    "ru": "Абдуллатиф правил всего полгода. А обсерваторию разрушили.",
-    "en": "Abd al-Latif ruled just six months. The observatory was torn down."
+    "uz": "Rasadxonani buzib, yer bilan yakson qilishdi.",
+    "ru": "Обсерваторию разрушили и сровняли с землёй.",
+    "en": "The observatory was torn down and razed."
    },
    "location": "observatory",
-   "chars": [],
+   "chars": [
+    "ulugbek"
+   ],
    "framing": "wide",
-   "action": "the tiled building crumbles into the hill, sand covers it, years pass",
-   "camera": "time-lapse",
-   "motion": "collapse, dust",
-   "sfx": [
-    "rumble"
-   ]
+   "action": "the drum crumbles into the hill",
+   "camera": "",
+   "motion": "",
+   "sfx": []
   },
   {
    "vo": {
-    "uz": "1908-yilda uni yer ostidan topishdi. Qotillar unutildi, Ulug'bekning yulduzlari esa hamon osmonda.",
-    "ru": "В 1908-м её нашли под землёй. Убийц забыли, а звёзды Улугбека до сих пор на небе.",
-    "en": "In 1908 it was dug out of the earth. The killers are forgotten; Ulugh Beg's stars are still in the sky."
+    "uz": "O'g'il-chi? Olti oy o'tib, uni ham o'ldirishdi.",
+    "ru": "А сын? Через полгода убили и его.",
+    "en": "And the son? Six months later, he was killed too."
+   },
+   "location": "throne",
+   "chars": [
+    "ulugbek"
+   ],
+   "framing": "medium",
+   "action": "the empty throne, the son's helmet rolls on the floor",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "Qotillarni hech kim eslamaydi. Ulug'bekning yulduzlari esa hali ham osmonda.",
+    "ru": "Убийц никто не помнит. А звёзды Улугбека до сих пор на небе.",
+    "en": "No one remembers the killers. Ulugh Beg's stars are still in the sky."
    },
    "location": "sextant",
-   "chars": [],
+   "chars": [
+    "ulugbek"
+   ],
    "framing": "wide",
-   "action": "the sextant arc revealed in an excavation, camera rises into a sky full of stars",
-   "camera": "crane up into stars",
-   "motion": "stars",
-   "sfx": [
-    "swell"
-   ]
+   "action": "the excavated arc, camera rises into a sky full of stars",
+   "camera": "",
+   "motion": "",
+   "sfx": []
   }
  ]
 }

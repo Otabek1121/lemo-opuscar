@@ -98,7 +98,33 @@ const headGear = (body: THREE.SkinnedMesh, s: Spec) => {
   return part(body, geo, toon(false, s.headColor), () => [['Head', 1]]);
 };
 
-export const Character: React.FC<{who: Who; act?: Act; t?: number; clip?: string; position?: V3; rotation?: number; scale?: number}> = ({who, act = 'idle', t = 0, clip, position, rotation, scale = 1}) => {
+export type Held = 'sword' | 'astrolabe' | 'banner' | 'torch';
+/** Props held in a hand, built in bind space (T-pose: right hand at x≈-0.79, y≈1.44; left at +0.79) and skinned to the hand bone. */
+const heldPart = (body: THREE.SkinnedMesh, h: Held, color: string) => {
+  const g: THREE.BufferGeometry[] = []; let c = '#c9ccd2'; let bone = 'hand_r';
+  if (h === 'sword') {
+    const blade = new THREE.BoxGeometry(0.045, 0.012, 0.85); blade.translate(-0.8, 1.44, 0.5); g.push(blade);
+    const guard = new THREE.BoxGeometry(0.2, 0.03, 0.03); guard.translate(-0.8, 1.44, 0.07); g.push(guard);
+    const grip = new THREE.CylinderGeometry(0.018, 0.018, 0.16, 8); grip.rotateX(Math.PI / 2); grip.translate(-0.8, 1.44, -0.02); g.push(grip);
+  } else if (h === 'astrolabe') {
+    bone = 'hand_l'; c = '#d9a640';
+    const d = new THREE.CylinderGeometry(0.13, 0.13, 0.015, 32); d.rotateX(Math.PI / 2); d.translate(0.84, 1.3, 0.04); g.push(d);
+    const r = new THREE.TorusGeometry(0.03, 0.01, 6, 12); r.translate(0.84, 1.45, 0.04); g.push(r);
+  } else if (h === 'banner') {
+    c = color;
+    const pole = new THREE.CylinderGeometry(0.02, 0.02, 2.4, 8); pole.translate(-0.8, 1.6, 0.02); g.push(pole);
+    const flag = new THREE.BoxGeometry(0.01, 0.6, 0.8); flag.translate(-0.8, 2.45, 0.44); g.push(flag);
+  } else {
+    c = '#5a3a20';
+    const st = new THREE.CylinderGeometry(0.025, 0.02, 0.6, 8); st.rotateX(Math.PI / 2); st.translate(-0.8, 1.44, 0.15); g.push(st);
+  }
+  const geo = mergeGeometries(g.map((x) => x.toNonIndexed()));
+  const m = part(body, geo, toon(false, c), () => [[bone, 1]]);
+  if (h === 'sword') (m.material as THREE.MeshToonMaterial).emissive = new THREE.Color('#222');
+  return m;
+};
+
+export const Character: React.FC<{who: Who; act?: Act; t?: number; clip?: string; position?: V3; rotation?: number; scale?: number; held?: Held}> = ({who, act = 'idle', t = 0, clip, position, rotation, scale = 1, held}) => {
   const s = SPECS[who];
   const c = clip ? {name: clip, once: false} : CLIPS[act];
   const clips = [{name: c.name, t, loop: !c.once}];
@@ -108,11 +134,12 @@ export const Character: React.FC<{who: Who; act?: Act; t?: number; clip?: string
     root.traverse((o) => { const m = o as THREE.SkinnedMesh; if (m.isSkinnedMesh && (m.material as THREE.Material).name === 'MI_Superhero_Male') body = m; });
     if (!body) return;
     body.parent!.add(skirt(body, s), coat(body, s), sash(body, s), headGear(body, s));
+    if (held) body.parent!.add(heldPart(body, held, s.skirt));
   };
   return (
     <group>
       <Rigged src={BODY} animSrc={UAL} clips={clips} position={position} rotation={rotation} scale={scale} toon
-        outfit={{mesh: 'MI_Superhero_Male', key: s.key, paint}} garments={s.garments} dress={dress} dressKey={who} />
+        outfit={{mesh: 'MI_Superhero_Male', key: s.key, paint}} garments={s.garments} dress={dress} dressKey={who + (held ?? '')} />
       {s.head !== 'hood' ? <Rigged src={hair('Hair_Beard')} animSrc={UAL} clips={clips} position={position} rotation={rotation} scale={scale} toon tint={{MI_Hair_1: s.beard, MI_Hair_2: s.beard}} /> : null}
     </group>
   );

@@ -13,8 +13,7 @@ export const TIMELINES: Record<string, Timeline> = {uz: timelineUz as Timeline, 
 
 const STAMPS: Record<number, Record<string, string>> = {
   3: {uz: 'Samarqand · 1420-yillar', ru: 'Самарканд · 1420-е', en: 'Samarkand · 1420s'},
-  10: {uz: '1449-yil', ru: '1449 год', en: '1449'},
-  13: {uz: '1908-yil', ru: '1908 год', en: '1908'},
+  9: {uz: '1449-yil', ru: '1449 год', en: '1449'},
 };
 const FLASH: Record<number, (f: number, d: number) => number> = {};
 const INSERTS: Record<number, (lang: string) => Insert[]> = {};
