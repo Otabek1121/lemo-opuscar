@@ -3,7 +3,7 @@
 import React, {useLayoutEffect, useRef} from 'react';
 import {AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 
-export type Country = 'jp' | 'us' | 'ussr' | 'uz' | 'de' | 'cn' | 'gb';
+export type Country = 'jp' | 'us' | 'ussr' | 'uz' | 'de' | 'cn' | 'gb' | 'pe';
 export type Insert =
   | {type: 'flag'; country: Country; label?: string; at?: number; dur?: number; pos?: 'tl' | 'tr' | 'bl' | 'br'}
   | {type: 'photo'; src: string; label?: string; at?: number; dur?: number; pos?: 'tl' | 'tr' | 'center'; tilt?: number}
@@ -26,6 +26,7 @@ const drawFlag = (c: CanvasRenderingContext2D, w: number, h: number, k: Country)
   }
   if (k === 'ussr') { r('#cc0000', 0, 0, w, h); star(w * 0.12, h * 0.16, h * 0.06, '#ffd700'); c.strokeStyle = '#ffd700'; c.lineWidth = h * 0.04; c.beginPath(); c.arc(w * 0.12, h * 0.36, h * 0.1, Math.PI * 0.1, Math.PI * 1.1); c.stroke(); }
   if (k === 'uz') { r('#0099b5', 0, 0, w, h / 3); r('#ffffff', 0, h / 3, w, h / 3); r('#1eb53a', 0, (2 * h) / 3, w, h / 3); r('#ce1126', 0, h / 3 - h * 0.02, w, h * 0.02); r('#ce1126', 0, (2 * h) / 3, w, h * 0.02); c.fillStyle = '#fff'; c.beginPath(); c.arc(w * 0.14, h * 0.16, h * 0.11, 0, Math.PI * 2); c.fill(); c.fillStyle = '#0099b5'; c.beginPath(); c.arc(w * 0.17, h * 0.16, h * 0.1, 0, Math.PI * 2); c.fill(); }
+  if (k === 'pe') { r('#d91023', 0, 0, w / 3, h); r('#ffffff', w / 3, 0, w / 3, h); r('#d91023', (2 * w) / 3, 0, w / 3 + 1, h); }
   if (k === 'de') { r('#000', 0, 0, w, h / 3); r('#dd0000', 0, h / 3, w, h / 3); r('#ffce00', 0, (2 * h) / 3, w, h / 3); }
   if (k === 'cn') { r('#de2910', 0, 0, w, h); star(w * 0.17, h * 0.25, h * 0.15, '#ffde00'); [[0.33, 0.1], [0.4, 0.2], [0.4, 0.35], [0.33, 0.45]].forEach(([x, y]) => star(w * x, h * y, h * 0.05, '#ffde00')); }
   if (k === 'gb') { r('#012169', 0, 0, w, h); c.strokeStyle = '#fff'; c.lineWidth = h * 0.2; c.beginPath(); c.moveTo(0, 0); c.lineTo(w, h); c.moveTo(w, 0); c.lineTo(0, h); c.stroke(); c.strokeStyle = '#c8102e'; c.lineWidth = h * 0.07; c.stroke(); r('#fff', w * 0.42, 0, w * 0.16, h); r('#fff', 0, h * 0.37, w, h * 0.26); r('#c8102e', w * 0.45, 0, w * 0.1, h); r('#c8102e', 0, h * 0.4, w, h * 0.2); }
