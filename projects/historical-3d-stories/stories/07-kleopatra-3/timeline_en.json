@@ -1,0 +1,202 @@
+{
+ "id": "07-kleopatra-3",
+ "lang": "en",
+ "title": "Cleopatra. Part 3: The Asp",
+ "fps": 30,
+ "durationInFrames": 1486,
+ "music": null,
+ "shots": [
+  {
+   "index": 1,
+   "start": 0.0,
+   "duration": 5.4,
+   "text": "Part 3. Cleopatra loved Rome's mightiest general — and that love destroyed them both!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": ""
+   },
+   "sfx": []
+  },
+  {
+   "index": 2,
+   "start": 5.4,
+   "duration": 4.49,
+   "text": "41 BC. She sailed to Mark Antony on a golden barge under purple sails!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": ""
+   },
+   "sfx": []
+  },
+  {
+   "index": 3,
+   "start": 9.89,
+   "duration": 3.4,
+   "text": "Antony fell for her the first night. They had twins.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": ""
+   },
+   "sfx": []
+  },
+  {
+   "index": 4,
+   "start": 13.29,
+   "duration": 4.37,
+   "text": "But Rome had a new master — Octavian. He swore to destroy them both.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": ""
+   },
+   "sfx": []
+  },
+  {
+   "index": 5,
+   "start": 17.66,
+   "duration": 3.16,
+   "text": "31 BC. Actium. Hundreds of ships clashed at sea!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": ""
+   },
+   "sfx": []
+  },
+  {
+   "index": 6,
+   "start": 20.82,
+   "duration": 4.07,
+   "text": "At the height of battle Cleopatra turned her ships... and fled!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": ""
+   },
+   "sfx": []
+  },
+  {
+   "index": 7,
+   "start": 24.89,
+   "duration": 3.22,
+   "text": "And Antony abandoned the battle and followed her!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": ""
+   },
+   "sfx": []
+  },
+  {
+   "index": 8,
+   "start": 28.11,
+   "duration": 4.49,
+   "text": "Octavian entered Alexandria. Antony got false news: Cleopatra is dead.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": ""
+   },
+   "sfx": []
+  },
+  {
+   "index": 9,
+   "start": 32.6,
+   "duration": 3.46,
+   "text": "He fell on his sword... and died in Cleopatra's arms.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": ""
+   },
+   "sfx": []
+  },
+  {
+   "index": 10,
+   "start": 36.06,
+   "duration": 3.34,
+   "text": "Cleopatra was to be paraded through Rome in chains.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": ""
+   },
+   "sfx": []
+  },
+  {
+   "index": 11,
+   "start": 39.4,
+   "duration": 4.73,
+   "text": "But one day a basket of figs was brought to her. Among the figs — a snake.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": ""
+   },
+   "sfx": []
+  },
+  {
+   "index": 12,
+   "start": 44.13,
+   "duration": 5.4,
+   "text": "Egypt's last queen chose her own fate. With her, three thousand years of Egypt ended.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": ""
+   },
+   "sfx": []
+  }
+ ]
+}

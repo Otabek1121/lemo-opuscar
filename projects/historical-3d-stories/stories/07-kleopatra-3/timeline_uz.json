@@ -1,0 +1,202 @@
+{
+ "id": "07-kleopatra-3",
+ "lang": "uz",
+ "title": "Kleopatra. 3-qism: Ilon",
+ "fps": 30,
+ "durationInFrames": 1789,
+ "music": null,
+ "shots": [
+  {
+   "index": 1,
+   "start": 0.0,
+   "duration": 6.31,
+   "text": "3-qism. Kleopatra Rimning eng kuchli sarkardasini sevdi — va bu sevgi ikkalasini ham halok qildi!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": ""
+   },
+   "sfx": []
+  },
+  {
+   "index": 2,
+   "start": 6.31,
+   "duration": 6.12,
+   "text": "Miloddan avvalgi 41-yil. U Mark Antoniy oldiga oltin kemada keldi — binafsha yelkanlar ostida!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": ""
+   },
+   "sfx": []
+  },
+  {
+   "index": 3,
+   "start": 12.43,
+   "duration": 4.75,
+   "text": "Antoniy birinchi kechadayoq unga oshiq bo'ldi. Ular egizaklar ko'rishdi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": ""
+   },
+   "sfx": []
+  },
+  {
+   "index": 4,
+   "start": 17.18,
+   "duration": 5.75,
+   "text": "Ammo Rimda yangi hukmdor bor edi — Oktavian. U ikkalasini ham yo'q qilishga qasam ichdi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": ""
+   },
+   "sfx": []
+  },
+  {
+   "index": 5,
+   "start": 22.93,
+   "duration": 4.44,
+   "text": "Miloddan avvalgi 31-yil. Aksiy. Dengizda yuzlab kemalar to'qnashdi!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": ""
+   },
+   "sfx": []
+  },
+  {
+   "index": 6,
+   "start": 27.37,
+   "duration": 4.19,
+   "text": "Jang qizigan paytda Kleopatra kemalarini burib... qochib ketdi!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": ""
+   },
+   "sfx": []
+  },
+  {
+   "index": 7,
+   "start": 31.56,
+   "duration": 3.19,
+   "text": "Va Antoniy jangni tashlab, uning ortidan ketdi!",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": ""
+   },
+   "sfx": []
+  },
+  {
+   "index": 8,
+   "start": 34.75,
+   "duration": 5.06,
+   "text": "Oktavian Iskandariyaga kirdi. Antoniyga yolg'on xabar keldi: Kleopatra o'ldi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": ""
+   },
+   "sfx": []
+  },
+  {
+   "index": 9,
+   "start": 39.81,
+   "duration": 4.44,
+   "text": "U o'z qilichiga tashlandi... va Kleopatraning quchog'ida jon berdi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": ""
+   },
+   "sfx": []
+  },
+  {
+   "index": 10,
+   "start": 44.25,
+   "duration": 4.44,
+   "text": "Kleopatrani esa zanjirband qilib, Rimda ko'z-ko'z qilmoqchi edilar.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": ""
+   },
+   "sfx": []
+  },
+  {
+   "index": 11,
+   "start": 48.69,
+   "duration": 4.81,
+   "text": "Ammo bir kuni unga anjir savatini olib kelishdi. Anjirlar orasida — ilon.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": ""
+   },
+   "sfx": []
+  },
+  {
+   "index": 12,
+   "start": 53.5,
+   "duration": 6.12,
+   "text": "Misrning so'nggi malikasi o'z taqdirini o'zi tanladi. Uning bilan uch ming yillik Misr tugadi.",
+   "clip": null,
+   "keyframe": null,
+   "voice": null,
+   "sfxFiles": [],
+   "card": {
+    "framing": "medium",
+    "camera": "",
+    "action": ""
+   },
+   "sfx": []
+  }
+ ]
+}

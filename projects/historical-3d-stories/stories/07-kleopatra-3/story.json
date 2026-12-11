@@ -1,0 +1,235 @@
+{
+ "id": "07-kleopatra-3",
+ "series": "kleopatra",
+ "episode": 3,
+ "title": {
+  "uz": "Kleopatra. 3-qism: Ilon",
+  "ru": "Клеопатра. Серия 3: Змея",
+  "en": "Cleopatra. Part 3: The Asp"
+ },
+ "logline": "Antony, the golden barge, Octavian, Actium, Antony's death and the asp.",
+ "facts": [
+  "41 BC Tarsus: Cleopatra sailed to Antony on a barge with a gilded stern and purple sails (Plutarch).",
+  "Antony and Cleopatra had twins, Alexander Helios and Cleopatra Selene (40 BC).",
+  "Octavian declared war on Cleopatra in 32 BC.",
+  "Battle of Actium, 2 September 31 BC: Cleopatra's squadron broke away and Antony followed.",
+  "30 BC: Octavian took Alexandria; Antony, told Cleopatra was dead, fell on his sword and died with her (Plutarch).",
+  "Octavian meant to show her in his triumph; she died, by tradition from an asp brought in a basket of figs (Plutarch notes doubt), aged 39.",
+  "Egypt became a Roman province; she was the last active Ptolemaic ruler."
+ ],
+ "fact_framing": "The asp is told as the traditional account; no gore.",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Cleopatra",
+  "https://en.wikipedia.org/wiki/Battle_of_Actium",
+  "https://en.wikipedia.org/wiki/Death_of_Cleopatra"
+ ],
+ "youtube_evidence": [],
+ "characters": {
+  "kleopatra": "as before",
+  "antony": "Roman general, red cloak, short dark hair",
+  "octavian": "young Roman, white toga",
+  "servant": "servant with a fig basket"
+ },
+ "locations": {
+  "palace": "Ptolemaic hall",
+  "river": "golden barge, purple sails",
+  "rome": "Roman forum",
+  "sea": "Actium sea battle",
+  "tomb": "Cleopatra's mausoleum"
+ },
+ "music": "none (Otabek adds his own)",
+ "shots": [
+  {
+   "vo": {
+    "uz": "3-qism. Kleopatra Rimning eng kuchli sarkardasini sevdi — va bu sevgi ikkalasini ham halok qildi!",
+    "ru": "Серия 3. Клеопатра полюбила сильнейшего полководца Рима — и эта любовь погубила обоих!",
+    "en": "Part 3. Cleopatra loved Rome's mightiest general — and that love destroyed them both!"
+   },
+   "location": "palace",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "medium",
+   "action": "",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "Miloddan avvalgi 41-yil. U Mark Antoniy oldiga oltin kemada keldi — binafsha yelkanlar ostida!",
+    "ru": "41 г. до н. э. Она приплыла к Марку Антонию на золотом корабле под пурпурными парусами!",
+    "en": "41 BC. She sailed to Mark Antony on a golden barge under purple sails!"
+   },
+   "location": "river",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "medium",
+   "action": "",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "Antoniy birinchi kechadayoq unga oshiq bo'ldi. Ular egizaklar ko'rishdi.",
+    "ru": "Антоний влюбился в первую же ночь. У них родились близнецы.",
+    "en": "Antony fell for her the first night. They had twins."
+   },
+   "location": "palace",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "medium",
+   "action": "",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "Ammo Rimda yangi hukmdor bor edi — Oktavian. U ikkalasini ham yo'q qilishga qasam ichdi.",
+    "ru": "Но в Риме был новый правитель — Октавиан. Он поклялся уничтожить обоих.",
+    "en": "But Rome had a new master — Octavian. He swore to destroy them both."
+   },
+   "location": "rome",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "medium",
+   "action": "",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "Miloddan avvalgi 31-yil. Aksiy. Dengizda yuzlab kemalar to'qnashdi!",
+    "ru": "31 г. до н. э. Акций. Сотни кораблей сошлись в море!",
+    "en": "31 BC. Actium. Hundreds of ships clashed at sea!"
+   },
+   "location": "sea",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "medium",
+   "action": "",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "Jang qizigan paytda Kleopatra kemalarini burib... qochib ketdi!",
+    "ru": "В разгар битвы Клеопатра развернула корабли... и ушла!",
+    "en": "At the height of battle Cleopatra turned her ships... and fled!"
+   },
+   "location": "sea",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "medium",
+   "action": "",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "Va Antoniy jangni tashlab, uning ortidan ketdi!",
+    "ru": "А Антоний бросил битву и поплыл за ней!",
+    "en": "And Antony abandoned the battle and followed her!"
+   },
+   "location": "sea",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "medium",
+   "action": "",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "Oktavian Iskandariyaga kirdi. Antoniyga yolg'on xabar keldi: Kleopatra o'ldi.",
+    "ru": "Октавиан вошёл в Александрию. Антонию принесли ложную весть: Клеопатра мертва.",
+    "en": "Octavian entered Alexandria. Antony got false news: Cleopatra is dead."
+   },
+   "location": "palace",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "medium",
+   "action": "",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "U o'z qilichiga tashlandi... va Kleopatraning quchog'ida jon berdi.",
+    "ru": "Он бросился на свой меч... и умер на руках у Клеопатры.",
+    "en": "He fell on his sword... and died in Cleopatra's arms."
+   },
+   "location": "tomb",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "medium",
+   "action": "",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "Kleopatrani esa zanjirband qilib, Rimda ko'z-ko'z qilmoqchi edilar.",
+    "ru": "А Клеопатру хотели в цепях провести по Риму.",
+    "en": "Cleopatra was to be paraded through Rome in chains."
+   },
+   "location": "tomb",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "medium",
+   "action": "",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "Ammo bir kuni unga anjir savatini olib kelishdi. Anjirlar orasida — ilon.",
+    "ru": "Но однажды ей принесли корзину инжира. Среди инжира — змея.",
+    "en": "But one day a basket of figs was brought to her. Among the figs — a snake."
+   },
+   "location": "tomb",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "medium",
+   "action": "",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  },
+  {
+   "vo": {
+    "uz": "Misrning so'nggi malikasi o'z taqdirini o'zi tanladi. Uning bilan uch ming yillik Misr tugadi.",
+    "ru": "Последняя царица Египта сама выбрала свою судьбу. С ней закончился трёхтысячелетний Египет.",
+    "en": "Egypt's last queen chose her own fate. With her, three thousand years of Egypt ended."
+   },
+   "location": "tomb",
+   "chars": [
+    "kleopatra"
+   ],
+   "framing": "medium",
+   "action": "",
+   "camera": "",
+   "motion": "",
+   "sfx": []
+  }
+ ]
+}

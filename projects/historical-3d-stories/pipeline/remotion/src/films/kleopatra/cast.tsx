@@ -14,7 +14,7 @@ const BODY = {f: Q + 'ubc/body/Superhero_Female_FullBody.gltf', m: Q + 'ubc/body
 const MAT = {f: 'MI_Superhero_Female', m: 'MI_Superhero_Male'};
 const hair = (n: string) => Q + 'ubc/hair/' + n + '.gltf';
 
-export type Who = 'kleopatra' | 'ptolemy' | 'ptolemyGold' | 'caesar' | 'guard' | 'servant' | 'adviser' | 'senator';
+export type Who = 'kleopatra' | 'ptolemy' | 'ptolemyGold' | 'caesar' | 'guard' | 'servant' | 'adviser' | 'senator' | 'antony' | 'octavian' | 'legion';
 export type Act = 'swim' | 'idle' | 'walk' | 'formal' | 'talk' | 'look' | 'point' | 'crouch' | 'rise' | 'push' | 'sword' | 'swing' | 'torch' | 'jog' | 'hit' | 'interact';
 const CLIPS: Record<Act, {name: string; once?: boolean}> = {
   idle: {name: 'Idle_Loop'}, walk: {name: 'Walk_Loop'}, formal: {name: 'Walk_Formal_Loop'}, talk: {name: 'Idle_Talking_Loop'}, look: {name: 'Spell_Simple_Idle_Loop'},
@@ -38,6 +38,9 @@ const SPECS: Record<Who, Spec> = {
   ptolemyGold: {sex: 'm', skin: '#c28a60', key: 'ptg', top: GOLD, trim: '#a07020', skirt: GOLD, skirtLen: 0.5, skirtFlare: 0.1, head: 'nemes', hairColor: '#111', collar: true, cloak: null, garments: [sandals]},
   adviser: {sex: 'm', skin: '#b07c56', key: 'adv', top: '#3a2440', trim: GOLD, skirt: '#3a2440', skirtLen: 0.08, skirtFlare: 0.14, head: 'none', hairColor: '#0c0a08', collar: true, cloak: null, garments: [sandals]},
   senator: {sex: 'm', skin: '#d2a682', key: 'sen', top: '#efeadc', trim: '#8a1a1a', skirt: '#efeadc', skirtLen: 0.1, skirtFlare: 0.14, head: 'short', hairColor: '#5a4a3a', collar: false, cloak: '#efeadc', garments: [sandals]},
+  antony: {sex: 'm', skin: '#c89468', key: 'ant', top: '#5a3a22', trim: '#e0b04a', skirt: '#7a1010', skirtLen: 0.55, skirtFlare: 0.12, head: 'short', hairColor: '#2a1a10', collar: false, cloak: '#7a1010', garments: [{key: 'boot', color: '#3a2412', on: (x, y) => y <= 0.3, offset: 0.015}]},
+  octavian: {sex: 'm', skin: '#dcb090', key: 'oct', top: '#f2eee2', trim: '#5a1a6a', skirt: '#f2eee2', skirtLen: 0.1, skirtFlare: 0.14, head: 'short', hairColor: '#a07a4a', collar: false, cloak: '#5a1a6a', garments: [sandals]},
+  legion: {sex: 'm', skin: '#c08a60', key: 'leg', top: '#8a8f98', trim: '#c9a24a', skirt: '#9b1c1c', skirtLen: 0.55, skirtFlare: 0.1, head: 'short', hairColor: '#2a1a10', collar: false, cloak: '#9b1c1c', garments: [{key: 'boot', color: '#3a2412', on: (x, y) => y <= 0.3, offset: 0.015}]},
   servant: {sex: 'm', skin: '#b07850', key: 'srv', top: '#d8cdb0', trim: '#8a6a3a', skirt: '#d8cdb0', skirtLen: 0.4, skirtFlare: 0.1, head: 'none', hairColor: '#111', collar: false, cloak: null, garments: [sandals]},
 };
 

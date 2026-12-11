@@ -203,7 +203,7 @@ const S8: React.FC<ShotProps> = ({f, d}) => {
 };
 
 /** Rome: a forum of white columns and a temple front. */
-const Forum: React.FC<{night?: boolean}> = ({night}) => (
+export const Forum: React.FC<{night?: boolean}> = ({night}) => (
   <>
     <mesh rotation={[-Math.PI / 2, 0, 0]} receiveShadow><planeGeometry args={[60, 60]} /><T c={night ? '#5a5650' : '#c8c0b0'} /></mesh>
     <group position={[0, 0, -9]}>
