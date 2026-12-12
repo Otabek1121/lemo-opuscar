@@ -26,13 +26,13 @@ const Minaret: React.FC<{position: V3; h?: number}> = ({position, h = 7}) => (
     <mesh position={[0, h + 0.3, 0]}><cylinderGeometry args={[0.5, 0.35, 0.6, 14]} /><T c="#c89a5a" /></mesh>
   </group>
 );
-const Town: React.FC = () => (<>
+export const Town: React.FC = () => (<>
   <Dome position={[-4, 0, -6]} /><Dome position={[3.5, 0, -8]} s={1.3} /><Dome position={[0, 0, -14]} s={1.6} c="#1f6a8a" />
   <Minaret position={[-1.6, 0, -10]} /><Minaret position={[6, 0, -12]} h={6} />
   {[-7, 7].map((x) => <mesh key={x} position={[x, 1, -4]}><boxGeometry args={[3, 2, 3]} /><T c={SAND} /></mesh>)}
 </>);
 /** Hall of the House of Wisdom: arches, shelves of books, carpet. */
-const Hall: React.FC = () => (<>
+export const Hall: React.FC = () => (<>
   <hemisphereLight args={['#ffe8c0', '#2a1a0a', 0.7]} /><spotLight position={[0, 7, 4]} angle={0.6} penumbra={0.6} intensity={80} color="#ffe0b0" />
   <mesh rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[30, 30]} /><T c="#c8a878" /></mesh>
   <mesh position={[0, 0.01, 0]} rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[3, 8]} /><T c="#8a1a2a" /></mesh>
@@ -49,7 +49,7 @@ const Phone: React.FC<{position: V3; rot?: V3; s?: number; glow?: number}> = ({p
     <mesh position={[0, 0, 0.03]} userData={{noInk: true}}><planeGeometry args={[0.44, 0.9]} /><meshBasicMaterial color={glow > 0.5 ? '#5ac8ff' : '#203040'} toneMapped={false} /></mesh>
   </group>
 );
-const Dark: React.FC = () => (<><hemisphereLight args={['#8a9ad0', '#0a0a12', 0.5]} /><mesh rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[30, 30]} /><T c="#1a1a24" /></mesh></>);
+export const Dark: React.FC = () => (<><hemisphereLight args={['#8a9ad0', '#0a0a12', 0.5]} /><mesh rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[30, 30]} /><T c="#1a1a24" /></mesh></>);
 const pop = (f: number, at: number) => smooth(clamp01((sec(f) - at) * 3));
 
 const S1: React.FC<ShotProps> = ({f, d}) => (<>
@@ -108,8 +108,8 @@ const S7: React.FC<ShotProps> = ({f, d}) => (<>
   <CameraRig t={prog(f, d)} from={[0.2, 1.5, 5.0]} to={[0.1, 1.5, 4.4]} look={[0, 1.5, 0]} fov={42} f={f} />
   <Post bloom={1.0} threshold={0.6} />
 </>);
-const Book: React.FC<{position: V3; open?: number}> = ({position, open = 1}) => (
-  <group position={position}>
+export const Book: React.FC<{position: V3; open?: number; s?: number}> = ({position, open = 1, s: sc = 1}) => (
+  <group position={position} scale={sc}>
     {[-1, 1].map((sgn) => <group key={sgn} rotation={[0, 0, sgn * (1 - open) * 1.4]}><mesh position={[sgn * 0.42, 0.03, 0]} rotation={[0, 0, -sgn * 0.08]}><boxGeometry args={[0.82, 0.04, 1.1]} /><T c="#f0e4c4" /></mesh></group>)}
     <mesh position={[0, -0.02, 0]}><boxGeometry args={[1.76, 0.04, 1.16]} /><T c="#6a2a1a" /></mesh>
   </group>

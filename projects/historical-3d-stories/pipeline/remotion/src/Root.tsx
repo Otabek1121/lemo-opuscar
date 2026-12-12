@@ -23,6 +23,7 @@ import {KATANA} from './films/seriya/katana';
 import {TSUNAMI} from './films/seriya/tsunami';
 import {JALOLIDDIN} from './films/seriya/jaloliddin';
 import {XORAZMIY} from './films/seriya/xorazmiy';
+import {IBNSINO} from './films/seriya/ibnsino';
 import {YamaguchiFilm, TIMELINES as YAMA} from './films/yamaguchi/Film';
 
 const calculateMetadata: CalculateMetadataFunction<ShortProps> = async ({props}) => {
@@ -88,6 +89,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Seriya-tsunami" component={() => <SeriesFilm story={TSUNAMI} />} width={1080} height={1920} fps={30} durationInFrames={TSUNAMI.timeline.durationInFrames} />
     <Composition id="Seriya-jaloliddin" component={() => <SeriesFilm story={JALOLIDDIN} />} width={1080} height={1920} fps={30} durationInFrames={JALOLIDDIN.timeline.durationInFrames} />
     <Composition id="Seriya-xorazmiy" component={() => <SeriesFilm story={XORAZMIY} />} width={1080} height={1920} fps={30} durationInFrames={XORAZMIY.timeline.durationInFrames} />
+    <Composition id="Seriya-ibnsino" component={() => <SeriesFilm story={IBNSINO} />} width={1080} height={1920} fps={30} durationInFrames={IBNSINO.timeline.durationInFrames} />
     <Composition id="KleopatraSheet" component={KSheetComp} width={1080} height={1920} fps={30} durationInFrames={60} />
   </>
 );
