@@ -96,6 +96,8 @@ export const SeriesFilm: React.FC<{story: Story}> = ({story}) => {
             <Local first={i === 0} render={(f) => <ThreeCanvas width={width} height={height} shadows><Shot f={f} d={frames} /></ThreeCanvas>} />
             <Finish />
             {ov ? <Ov fn={ov} d={frames} /> : null}
+            {i === 0 ? <Brand /> : null}
+            {i === tl.shots.length - 1 ? <Sub /> : null}
             {s.voice ? <Audio src={staticFile(s.voice)} /> : null}
             <Captions text={s.text} frames={frames} />
           </Sequence>
@@ -104,4 +106,16 @@ export const SeriesFilm: React.FC<{story: Story}> = ({story}) => {
     </AbsoluteFill>
   );
 };
+/** Series brand tag on the first shot (same on every episode). */
+const Brand: React.FC = () => (
+  <AbsoluteFill style={{alignItems: 'center', paddingTop: 70}}>
+    <div style={{fontFamily: FONT, fontWeight: 800, fontSize: 38, letterSpacing: 3, color: '#120c08', background: '#ffcf4a', borderRadius: 40, padding: '8px 28px'}}>BUNCHA QIZIQ</div>
+  </AbsoluteFill>
+);
+/** Subscribe button on the last shot (same on every episode). */
+const Sub: React.FC = () => { const f = useCurrentFrame(); const s = pop(f, 6); return (
+  <AbsoluteFill style={{alignItems: 'center', paddingTop: 1690}}>
+    <div style={{transform: `scale(${s})`, fontFamily: FONT, fontWeight: 900, fontSize: 54, color: '#fff', background: '#e0302a', borderRadius: 18, padding: '14px 40px', boxShadow: '0 10px 30px rgba(0,0,0,.5)'}}>+ OBUNA BO'LING</div>
+  </AbsoluteFill>
+); };
 const Ov: React.FC<{fn: Overlay; d: number}> = ({fn, d}) => { const f = useCurrentFrame(); return <>{fn(f, d)}</>; };
