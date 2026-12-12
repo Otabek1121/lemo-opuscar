@@ -15,6 +15,14 @@ import {ThreeCanvas} from '@remotion/three';
 import {useCurrentFrame} from 'remotion';
 const SheetComp: React.FC = () => { const f = useCurrentFrame(); return <ThreeCanvas width={1080} height={1920} shadows><Sheet f={f} d={60} /></ThreeCanvas>; };
 const KSheetComp: React.FC = () => { const f = useCurrentFrame(); return <ThreeCanvas width={1080} height={1920} shadows><KSheet f={f} d={60} /></ThreeCanvas>; };
+import {SeriesFilm} from './films/seriya/Film';
+import {FUGU} from './films/seriya/fugu';
+import {OKINAVA} from './films/seriya/okinava';
+import {NINJA} from './films/seriya/ninja';
+import {KATANA} from './films/seriya/katana';
+import {TSUNAMI} from './films/seriya/tsunami';
+import {JALOLIDDIN} from './films/seriya/jaloliddin';
+import {XORAZMIY} from './films/seriya/xorazmiy';
 import {YamaguchiFilm, TIMELINES as YAMA} from './films/yamaguchi/Film';
 
 const calculateMetadata: CalculateMetadataFunction<ShortProps> = async ({props}) => {
@@ -73,6 +81,13 @@ export const RemotionRoot: React.FC = () => (
       <Composition key={'film-kleopatra3-' + lang} id={`Film-kleopatra3-${lang}`} component={Kleopatra3Film} width={1080} height={1920} fps={30}
         durationInFrames={KLEO3[lang].durationInFrames} defaultProps={{lang}} />
     ))}
+    <Composition id="Seriya-fugu" component={() => <SeriesFilm story={FUGU} />} width={1080} height={1920} fps={30} durationInFrames={FUGU.timeline.durationInFrames} />
+    <Composition id="Seriya-okinava" component={() => <SeriesFilm story={OKINAVA} />} width={1080} height={1920} fps={30} durationInFrames={OKINAVA.timeline.durationInFrames} />
+    <Composition id="Seriya-ninja" component={() => <SeriesFilm story={NINJA} />} width={1080} height={1920} fps={30} durationInFrames={NINJA.timeline.durationInFrames} />
+    <Composition id="Seriya-katana" component={() => <SeriesFilm story={KATANA} />} width={1080} height={1920} fps={30} durationInFrames={KATANA.timeline.durationInFrames} />
+    <Composition id="Seriya-tsunami" component={() => <SeriesFilm story={TSUNAMI} />} width={1080} height={1920} fps={30} durationInFrames={TSUNAMI.timeline.durationInFrames} />
+    <Composition id="Seriya-jaloliddin" component={() => <SeriesFilm story={JALOLIDDIN} />} width={1080} height={1920} fps={30} durationInFrames={JALOLIDDIN.timeline.durationInFrames} />
+    <Composition id="Seriya-xorazmiy" component={() => <SeriesFilm story={XORAZMIY} />} width={1080} height={1920} fps={30} durationInFrames={XORAZMIY.timeline.durationInFrames} />
     <Composition id="KleopatraSheet" component={KSheetComp} width={1080} height={1920} fps={30} durationInFrames={60} />
   </>
 );
