@@ -24,6 +24,10 @@ import {TSUNAMI} from './films/seriya/tsunami';
 import {JALOLIDDIN} from './films/seriya/jaloliddin';
 import {XORAZMIY} from './films/seriya/xorazmiy';
 import {IBNSINO} from './films/seriya/ibnsino';
+import {MUMIYA} from './films/seriya/mumiya';
+import {FIRAVN} from './films/seriya/firavn';
+import {LANAT} from './films/seriya/lanat';
+import {PIRAMIDA} from './films/seriya/piramida';
 import {YamaguchiFilm, TIMELINES as YAMA} from './films/yamaguchi/Film';
 
 const calculateMetadata: CalculateMetadataFunction<ShortProps> = async ({props}) => {
@@ -84,6 +88,10 @@ export const RemotionRoot: React.FC = () => (
     ))}
     <Composition id="Seriya-fugu" component={() => <SeriesFilm story={FUGU} />} width={1080} height={1920} fps={30} durationInFrames={FUGU.timeline.durationInFrames} />
     <Composition id="Seriya-okinava" component={() => <SeriesFilm story={OKINAVA} />} width={1080} height={1920} fps={30} durationInFrames={OKINAVA.timeline.durationInFrames} />
+    <Composition id="Seriya-piramida" component={() => <SeriesFilm story={PIRAMIDA} />} width={1080} height={1920} fps={30} durationInFrames={PIRAMIDA.timeline.durationInFrames} />
+    <Composition id="Seriya-lanat" component={() => <SeriesFilm story={LANAT} />} width={1080} height={1920} fps={30} durationInFrames={LANAT.timeline.durationInFrames} />
+    <Composition id="Seriya-firavn" component={() => <SeriesFilm story={FIRAVN} />} width={1080} height={1920} fps={30} durationInFrames={FIRAVN.timeline.durationInFrames} />
+    <Composition id="Seriya-mumiya" component={() => <SeriesFilm story={MUMIYA} />} width={1080} height={1920} fps={30} durationInFrames={MUMIYA.timeline.durationInFrames} />
     <Composition id="Seriya-ninja" component={() => <SeriesFilm story={NINJA} />} width={1080} height={1920} fps={30} durationInFrames={NINJA.timeline.durationInFrames} />
     <Composition id="Seriya-katana" component={() => <SeriesFilm story={KATANA} />} width={1080} height={1920} fps={30} durationInFrames={KATANA.timeline.durationInFrames} />
     <Composition id="Seriya-tsunami" component={() => <SeriesFilm story={TSUNAMI} />} width={1080} height={1920} fps={30} durationInFrames={TSUNAMI.timeline.durationInFrames} />

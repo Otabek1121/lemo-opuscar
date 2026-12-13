@@ -7,7 +7,7 @@ const [comp = 'Film-temur-uz', lang = 'uz', scale = '0.4', only] = process.argv.
 const storyDir = fs.readdirSync(path.resolve('../../stories')).find((d) => d.includes(comp.split('-')[1])) || '01-temur-tomb';
 const tl = JSON.parse(fs.readFileSync(path.resolve('../../stories/' + storyDir + '/timeline_' + lang + '.json')));
 const serveUrl = await bundle({entryPoint: path.resolve('src/index.ts'), publicDir: path.resolve('../..')});
-const opts = {serveUrl, id: comp, chromiumOptions: {gl: 'swiftshader'}, browserExecutable: process.env.REMOTION_CHROME || null};
+const opts = {serveUrl, id: comp, chromiumOptions: {gl: 'swiftshader'}, timeoutInMilliseconds: 240000, browserExecutable: process.env.REMOTION_CHROME || null};
 const composition = await selectComposition(opts);
 fs.mkdirSync('/tmp/stills', {recursive: true});
 for (const s of tl.shots) {

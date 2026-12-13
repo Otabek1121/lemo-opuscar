@@ -47,6 +47,8 @@ for bi in bounds[1:]:
     st = t_at(bi, True); en = t_at(bi - 1, False)
     cuts.append((st + en) / 2 if st is not None and en is not None and st >= en else (st or en))
 cuts.append(total)
+cj = d / 'el' / 'cuts.json'
+if cj.exists(): cuts = [0.0] + json.loads(cj.read_text()) + [total]  # manual line cuts (from EL word times)
 print(sid, 'cuts', [round(c, 2) for c in cuts])
 shots = []; t = 0
 for i in range(len(spoken)):
