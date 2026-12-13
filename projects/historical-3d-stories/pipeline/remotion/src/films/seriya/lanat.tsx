@@ -78,7 +78,7 @@ const S1: React.FC<ShotProps> = ({f, d}) => (<>
   <Toonify w={0.014}><Tomb f={f} fire={0.8} /><Sarcophagus position={[0, 0, -1.6]} />
     <Modern who="modern" act="torch" t={sec(f)} position={[0.3, 0, 0]} rotation={-0.3} held="torch" />
   </Toonify>
-  <Mosquito position={[0.75, 1.75, 1.2]} f={f} s={3.5} />
+  <Mosquito position={[0.55, 1.72, 0.7]} f={f} s={1.6} />
   <CameraRig t={prog(f, d)} from={[1.4, 1.7, 2.6]} to={[0.9, 1.65, 1.6]} look={[0.2, 1.55, 0]} fov={42} f={f} />
   <Post bloom={1.0} threshold={0.6} />
 </>);
