@@ -14,7 +14,7 @@ const BODY = {f: Q + 'ubc/body/Superhero_Female_FullBody.gltf', m: Q + 'ubc/body
 const MAT = {f: 'MI_Superhero_Female', m: 'MI_Superhero_Male'};
 const hair = (n: string) => Q + 'ubc/hair/' + n + '.gltf';
 
-export type Who = 'chef' | 'kimonoM' | 'kimonoF' | 'kabuki' | 'elderM' | 'elderF' | 'fisher' | 'ninja' | 'samurai' | 'smith' | 'villager' | 'jaloliddin' | 'mongol' | 'warrior' | 'scholar' | 'student' | 'sino' | 'sultan' | 'modern' | 'modernF';
+export type Who = 'chef' | 'kimonoM' | 'kimonoF' | 'kabuki' | 'elderM' | 'elderF' | 'fisher' | 'ninja' | 'samurai' | 'smith' | 'villager' | 'jaloliddin' | 'mongol' | 'warrior' | 'scholar' | 'student' | 'sino' | 'sultan' | 'modern' | 'modernF' | 'pilot' | 'soldier' | 'suit' | 'farmer';
 export type Act = 'swim' | 'idle' | 'walk' | 'formal' | 'talk' | 'look' | 'point' | 'crouch' | 'rise' | 'push' | 'sword' | 'swing' | 'torch' | 'jog' | 'hit' | 'interact';
 const CLIPS: Record<Act, {name: string; once?: boolean}> = {
   idle: {name: 'Idle_Loop'}, walk: {name: 'Walk_Loop'}, formal: {name: 'Walk_Formal_Loop'}, talk: {name: 'Idle_Talking_Loop'}, look: {name: 'Spell_Simple_Idle_Loop'},
@@ -51,6 +51,10 @@ const SPECS: Record<Who, Spec> = {
   sultan: {sex: 'm', skin: '#d0a07a', key: 'slt', top: '#7a1a4a', trim: '#e0b04a', skirt: '#7a1a4a', skirtLen: 0.08, skirtFlare: 0.14, head: 'turban', hairColor: '#2a1a10', collar: true, cloak: '#e0b04a', garments: [sandals]},
   modern: {sex: 'm', skin: '#d8aa82', key: 'mod', top: '#2f4f7a', trim: '#1a1a1a', skirt: '#2a2a32', skirtLen: 0.35, skirtFlare: 0.02, head: 'short', hairColor: '#2a1a10', collar: false, cloak: null, garments: [{key: 'shoe', color: '#1a1a1a', on: (x, y) => y <= 0.1, offset: 0.012}]},
   modernF: {sex: 'f', skin: '#e8c0a0', key: 'mdf', top: '#c8604a', trim: '#2a2a2a', skirt: '#2a2a32', skirtLen: 0.35, skirtFlare: 0.04, head: 'bob', hairColor: '#3a2416', collar: false, cloak: null, garments: [{key: 'shoe', color: '#1a1a1a', on: (x, y) => y <= 0.1, offset: 0.012}]},
+  pilot: {sex: 'm', skin: '#d8aa82', key: 'plt', top: '#6a7050', trim: '#2a2a1a', skirt: '#5f6648', skirtLen: 0.35, skirtFlare: 0.02, head: 'short', hairColor: '#3a2a1a', collar: false, cloak: null, garments: [{key: 'pboot', color: '#1a1a1a', on: (x, y) => y <= 0.12, offset: 0.012}]},
+  soldier: {sex: 'm', skin: '#d0a07a', key: 'sld', top: '#7a7a4a', trim: '#3a3a1a', skirt: '#6a6a40', skirtLen: 0.35, skirtFlare: 0.02, head: 'short', hairColor: '#1a1a1a', collar: false, cloak: null, garments: [{key: 'sboot', color: '#2a1a0a', on: (x, y) => y <= 0.12, offset: 0.012}]},
+  suit: {sex: 'm', skin: '#e0b494', key: 'sut', top: '#2a2a34', trim: '#a01818', skirt: '#24242c', skirtLen: 0.35, skirtFlare: 0.02, head: 'short', hairColor: '#d0ccc4', collar: false, cloak: null, garments: [{key: 'shoe', color: '#111', on: (x, y) => y <= 0.1, offset: 0.012}]},
+  farmer: {sex: 'm', skin: '#c8946a', key: 'frm', top: '#a8503a', trim: '#2a3a6a', skirt: '#3a4a7a', skirtLen: 0.35, skirtFlare: 0.03, head: 'short', hairColor: '#4a3020', collar: false, cloak: null, garments: [{key: 'fboot', color: '#4a2a12', on: (x, y) => y <= 0.12, offset: 0.012}]},
 };
 
 /** Male-coordinate geometry → female proportions. */

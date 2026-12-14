@@ -27,6 +27,11 @@ import {IBNSINO} from './films/seriya/ibnsino';
 import {MUMIYA} from './films/seriya/mumiya';
 import {FIRAVN} from './films/seriya/firavn';
 import {LANAT} from './films/seriya/lanat';
+import {NIMITZ} from './films/seriya/nimitz';
+import {ROSWELL} from './films/seriya/roswell';
+import {FENIKS} from './films/seriya/feniks';
+import {WOW} from './films/seriya/wow';
+import {KELSA} from './films/seriya/kelsa';
 import {PIRAMIDA} from './films/seriya/piramida';
 import {YamaguchiFilm, TIMELINES as YAMA} from './films/yamaguchi/Film';
 
@@ -98,6 +103,11 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Seriya-jaloliddin" component={() => <SeriesFilm story={JALOLIDDIN} />} width={1080} height={1920} fps={30} durationInFrames={JALOLIDDIN.timeline.durationInFrames} />
     <Composition id="Seriya-xorazmiy" component={() => <SeriesFilm story={XORAZMIY} />} width={1080} height={1920} fps={30} durationInFrames={XORAZMIY.timeline.durationInFrames} />
     <Composition id="Seriya-ibnsino" component={() => <SeriesFilm story={IBNSINO} />} width={1080} height={1920} fps={30} durationInFrames={IBNSINO.timeline.durationInFrames} />
+    <Composition id="Seriya-nimitz" component={() => <SeriesFilm story={NIMITZ} />} width={1080} height={1920} fps={30} durationInFrames={NIMITZ.timeline.durationInFrames} />
+    <Composition id="Seriya-roswell" component={() => <SeriesFilm story={ROSWELL} />} width={1080} height={1920} fps={30} durationInFrames={ROSWELL.timeline.durationInFrames} />
+    <Composition id="Seriya-feniks" component={() => <SeriesFilm story={FENIKS} />} width={1080} height={1920} fps={30} durationInFrames={FENIKS.timeline.durationInFrames} />
+    <Composition id="Seriya-wow" component={() => <SeriesFilm story={WOW} />} width={1080} height={1920} fps={30} durationInFrames={WOW.timeline.durationInFrames} />
+    <Composition id="Seriya-kelsa" component={() => <SeriesFilm story={KELSA} />} width={1080} height={1920} fps={30} durationInFrames={KELSA.timeline.durationInFrames} />
     <Composition id="KleopatraSheet" component={KSheetComp} width={1080} height={1920} fps={30} durationInFrames={60} />
   </>
 );
