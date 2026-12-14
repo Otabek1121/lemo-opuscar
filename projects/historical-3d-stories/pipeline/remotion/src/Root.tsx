@@ -33,6 +33,11 @@ import {FENIKS} from './films/seriya/feniks';
 import {WOW} from './films/seriya/wow';
 import {KELSA} from './films/seriya/kelsa';
 import {PIRAMIDA} from './films/seriya/piramida';
+import {QIN} from './films/seriya/qin';
+import {POMPEY} from './films/seriya/pompey';
+import {BERMUDA} from './films/seriya/bermuda';
+import {VOYNICH} from './films/seriya/voynich';
+import {MOAI} from './films/seriya/moai';
 import {YamaguchiFilm, TIMELINES as YAMA} from './films/yamaguchi/Film';
 
 const calculateMetadata: CalculateMetadataFunction<ShortProps> = async ({props}) => {
@@ -107,6 +112,11 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Seriya-roswell" component={() => <SeriesFilm story={ROSWELL} />} width={1080} height={1920} fps={30} durationInFrames={ROSWELL.timeline.durationInFrames} />
     <Composition id="Seriya-feniks" component={() => <SeriesFilm story={FENIKS} />} width={1080} height={1920} fps={30} durationInFrames={FENIKS.timeline.durationInFrames} />
     <Composition id="Seriya-wow" component={() => <SeriesFilm story={WOW} />} width={1080} height={1920} fps={30} durationInFrames={WOW.timeline.durationInFrames} />
+    <Composition id="Seriya-qin" component={() => <SeriesFilm story={QIN} />} width={1080} height={1920} fps={30} durationInFrames={QIN.timeline.durationInFrames} />
+    <Composition id="Seriya-pompey" component={() => <SeriesFilm story={POMPEY} />} width={1080} height={1920} fps={30} durationInFrames={POMPEY.timeline.durationInFrames} />
+    <Composition id="Seriya-bermuda" component={() => <SeriesFilm story={BERMUDA} />} width={1080} height={1920} fps={30} durationInFrames={BERMUDA.timeline.durationInFrames} />
+    <Composition id="Seriya-voynich" component={() => <SeriesFilm story={VOYNICH} />} width={1080} height={1920} fps={30} durationInFrames={VOYNICH.timeline.durationInFrames} />
+    <Composition id="Seriya-moai" component={() => <SeriesFilm story={MOAI} />} width={1080} height={1920} fps={30} durationInFrames={MOAI.timeline.durationInFrames} />
     <Composition id="Seriya-kelsa" component={() => <SeriesFilm story={KELSA} />} width={1080} height={1920} fps={30} durationInFrames={KELSA.timeline.durationInFrames} />
     <Composition id="KleopatraSheet" component={KSheetComp} width={1080} height={1920} fps={30} durationInFrames={60} />
   </>
